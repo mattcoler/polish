@@ -63,7 +63,7 @@
     },
     "pojade": {
       "form": "pojadę", "lemma": "pojechać", "gloss": "to go (by vehicle), set off",
-      "tags": "verb · perfective · future · 1st person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 1st person singular",
       "parts": [["po", "prefix: setting off"], ["jad", "root of jechać (jech-/jad-)"], ["ę", "1st sg. ending"]],
       "why": "Perfective: one trip, seen as a whole, so the simple future pojadę. Compare będę sprzątać in the same sentence, an activity in progress.",
       "patterns": ["pf_future"]
@@ -84,7 +84,7 @@
     },
     "zrobisz": {
       "form": "Zrobisz", "lemma": "zrobić", "gloss": "to do, get done",
-      "tags": "verb · perfective · future · 2nd person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 2nd person singular",
       "parts": [["z", "perfective prefix"], ["robi", "verb stem"], ["sz", "2nd sg. ending"]],
       "why": "Perfective future: Tomek is talking about the result, getting it done, not the activity.",
       "patterns": ["pf_future"]
@@ -105,7 +105,7 @@
     },
     "pracowal": {
       "form": "pracował", "lemma": "pracować", "gloss": "to work",
-      "tags": "verb · imperfective · l-participle · masculine (in the future with będziesz)",
+      "tags": "verb · imperfective · l-participle · masculine (future with będziesz)",
       "parts": [["pracowa", "verb stem"], ["ł", "past suffix -ł- (l-participle)"]],
       "why": "The other way to form the imperfective future is będę plus the l-participle, which shows gender: będziesz pracował to a man, będziesz pracowała to a woman. It means the same as będziesz pracować.",
       "you": { "m": "Asked of you: Będziesz pracował?", "f": "Asked of you: Będziesz pracowała?" },
@@ -136,7 +136,7 @@
     },
     "pojdziemy": {
       "form": "pójdziemy", "lemma": "pójść", "gloss": "to go (on foot), set off",
-      "tags": "verb · perfective · future · 1st person plural",
+      "tags": "verb · perfective · non-past (future meaning) · 1st person plural",
       "parts": [["pó", "prefix po-, spelled pó in this verb"], ["jdzi", "root of iść (d → dź, spelled dzi)"], ["emy", "1st pl. ending"]],
       "why": "Perfective future: one outing, as a whole.",
       "patterns": ["pf_future"]
@@ -164,7 +164,7 @@
     },
     "napiszesz": {
       "form": "Napiszesz", "lemma": "napisać", "gloss": "to write (and send)",
-      "tags": "verb · perfective · future · 2nd person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 2nd person singular",
       "parts": [["na", "perfective prefix"], ["pisz", "stem (s → sz in the present)"], ["esz", "2nd sg. ending"]],
       "why": "A question in the perfective future works as a friendly request: napiszesz mi?, “will you text me?” The s of pisać alternates with sz: piszę, napiszesz.",
       "patterns": ["pf_future"]
@@ -178,14 +178,14 @@
     },
     "zadzwonie": {
       "form": "Zadzwonię", "lemma": "zadzwonić", "gloss": "to call, phone",
-      "tags": "verb · perfective · future · 1st person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 1st person singular",
       "parts": [["za", "perfective prefix"], ["dzwoni", "verb stem"], ["ę", "1st sg. ending"]],
       "why": "Perfective future: a single call.",
       "patterns": ["pf_future"]
     },
     "wrocisz": {
       "form": "wrócisz", "lemma": "wrócić", "gloss": "to return, come back",
-      "tags": "verb · perfective · future · 2nd person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 2nd person singular",
       "parts": [["wróci", "verb stem"], ["sz", "2nd sg. ending"]],
       "why": "After jak or kiedy meaning “when”, Polish uses the future where English uses the present: jak wrócisz, “when you get back.”",
       "patterns": ["pf_future"]

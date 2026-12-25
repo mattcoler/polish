@@ -140,7 +140,7 @@
     },
     "zostawie": {
       "form": "zostawię", "lemma": "zostawić", "gloss": "to leave",
-      "tags": "verb · perfective · future · 1st person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 1st person singular",
       "parts": [["zostawi", "verb stem"], ["ę", "1st sg. ending"]],
       "why": "Perfective, so the present form is future: “I’ll leave.” Zostawić miejsce na…, “to save room for…”",
       "patterns": ["future"]
@@ -267,14 +267,14 @@
     },
     "zje": {
       "form": "zje", "lemma": "zjeść", "gloss": "to eat (up)",
-      "tags": "verb · perfective · future · 3rd person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 3rd person singular",
       "parts": [["z", "perfective prefix"], ["je", "present stem of jeść; 3rd sg. has no further ending"]],
       "why": "Kto…, ten… means “whoever…, (they)…”. Perfective, because it’s about finishing the food.",
       "patterns": ["future"]
     },
     "dostanie": {
       "form": "dostanie", "lemma": "dostać", "gloss": "to get, receive",
-      "tags": "verb · perfective · future · 3rd person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 3rd person singular",
       "parts": [["do", "prefix"], ["stani", "future stem dostan- (n softened before e)"], ["e", "3rd sg. ending"]],
       "why": "Dostać has the future stem dostan-: dostanę, dostaniesz, dostanie.",
       "patterns": ["future"]
@@ -295,7 +295,7 @@
     },
     "umrze": {
       "form": "umrze", "lemma": "umrzeć", "gloss": "to die",
-      "tags": "verb · perfective · future · 3rd person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 3rd person singular",
       "parts": [["u", "perfective prefix"], ["mrz", "stem"], ["e", "3rd sg. ending"]],
       "why": "Umrzeć is irregular: umrę, umrzesz, umrze; past umarł, umarła.",
       "patterns": ["future"]

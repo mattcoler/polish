@@ -70,7 +70,7 @@
     },
     "otworzysz": {
       "form": "otworzysz", "lemma": "otworzyć", "gloss": "to open",
-      "tags": "verb · perfective · future · 2nd person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 2nd person singular",
       "parts": [["o", "prefix"], ["tworzy", "verb stem"], ["sz", "2nd sg. ending"]],
       "why": "A question in the perfective future works as a friendly request: otworzysz?, “will you open it?”",
       "patterns": ["future"]

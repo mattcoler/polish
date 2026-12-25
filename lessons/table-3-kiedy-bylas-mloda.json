@@ -221,7 +221,7 @@
     },
     "wezmie": {
       "form": "weźmie", "lemma": "wziąć", "gloss": "to take, pick up",
-      "tags": "verb · perfective · future · 3rd person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 3rd person singular",
       "parts": [["weźmi", "future stem of wziąć (weźm-)"], ["e", "3rd sg. ending"]],
       "why": "Wziąć is irregular: future wezmę, weźmiesz, weźmie; past wziął, wzięła. Wziąć do ręki, “to pick up.”",
       "patterns": ["future"]

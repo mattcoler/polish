@@ -154,7 +154,7 @@
     },
     "pojawi": {
       "form": "pojawi", "lemma": "pojawić się", "gloss": "to appear",
-      "tags": "verb · perfective · future · 3rd person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 3rd person singular",
       "parts": [["po", "prefix"], ["jawi", "stem (cf. jawny, “open, visible”)"]],
       "why": "After kiedy, “when”, referring to the future, Polish uses the future: kiedy pojawi się gwiazdka, “when the star appears.”",
       "patterns": []
@@ -175,7 +175,7 @@
     },
     "zjem": {
       "form": "zjem", "lemma": "zjeść", "gloss": "to eat (up)",
-      "tags": "verb · perfective · future · 1st person singular",
+      "tags": "verb · perfective · non-past (future meaning) · 1st person singular",
       "parts": [["z", "perfective prefix"], ["je", "stem of jeść"], ["m", "1st sg. ending"]],
       "why": "Perfective future: eating the whole lot. Jeść is irregular in the present: jem, jesz, je.",
       "patterns": []
