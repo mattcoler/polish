@@ -78,6 +78,24 @@
       }
     },
     {
+      "id": "aspect-future",
+      "status": "ready",
+      "title": "Aspect and the future",
+      "titlePl": "Aspekt i czas przyszły",
+      "summary": "Imperfective and perfective verbs, the two futures (będę robić / zrobię), how to choose between them, aspect in the past, and how aspect pairs are formed.",
+      "match": {
+        "tags": "\\bfuture\\b",
+        "patterns": [
+          "future",
+          "impf_future",
+          "pf_future",
+          "aspect",
+          "perfective",
+          "imperfective"
+        ]
+      }
+    },
+    {
       "id": "vocative",
       "status": "planned",
       "title": "The vocative",
@@ -88,12 +106,6 @@
       "status": "planned",
       "title": "Formal address: pan, pani, państwo",
       "titlePl": "Formy grzecznościowe"
-    },
-    {
-      "id": "aspect-future",
-      "status": "planned",
-      "title": "Aspect and the future",
-      "titlePl": "Aspekt i czas przyszły"
     },
     {
       "id": "numerals",

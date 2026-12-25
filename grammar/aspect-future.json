@@ -1,0 +1,253 @@
+{
+  "id": "aspect-future",
+  "title": "Aspect and the future",
+  "titlePl": "Aspekt i czas przyszły",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Almost every Polish verb comes in two versions. The imperfective (*robić, pisać, czytać*) presents an action as a process, a state or a habit. The perfective (*zrobić, napisać, przeczytać*) presents it as a single whole, usually with an end point or a result. Dictionaries list them as aspect pairs."
+    },
+    {
+      "type": "p",
+      "text": "Aspect runs through the whole verb system, and it is what decides how the future is formed. Polish has two futures, one for each aspect."
+    },
+    {
+      "type": "h",
+      "text": "The perfective future"
+    },
+    {
+      "type": "p",
+      "text": "A perfective verb has no present tense. Its forms take present-tense endings but mean the future: *robię* is “I do, I’m doing,” while *zrobię* is “I’ll do it, I’ll get it done.” Grammars call these forms non-past, which is the label you’ll see on words like *dojdę* in the lessons."
+    },
+    {
+      "type": "breakdown",
+      "parts": [
+        [
+          "za",
+          "perfective prefix"
+        ],
+        [
+          "dzwoni",
+          "verb stem"
+        ],
+        [
+          "ę",
+          "ending: I"
+        ]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Zadzwonię w niedzielę, jak wrócisz od rodziców.",
+          "en": "I’ll call on Sunday, when you’re back from your parents’."
+        },
+        {
+          "pl": "Zrobisz to w dwie godziny!",
+          "en": "You’ll get it done in two hours!"
+        },
+        {
+          "pl": "Kto nie zje, ten nie dostanie kompotu!",
+          "en": "Anyone who doesn’t finish their plate gets no kompot!"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Note *jak wrócisz*: after *jak*, *kiedy* and *gdy*, Polish uses the future where English uses the present (“when you’re back”)."
+    },
+    {
+      "type": "h",
+      "text": "The imperfective future"
+    },
+    {
+      "type": "p",
+      "text": "An imperfective verb builds its future with *będę*, the future of *być*, plus either the infinitive or the l-participle. *Będę* conjugates *będę, będziesz, będzie, będziemy, będziecie, będą*. The two are interchangeable: *będę pisać* and *będę pisał* (a woman says *będę pisała*) both mean “I’ll be writing.”"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "+ infinitive",
+        "+ l-participle"
+      ],
+      "rows": [
+        [
+          "I",
+          "*będę robić*",
+          "*będę robił / robiła*"
+        ],
+        [
+          "you (sg.)",
+          "*będziesz robić*",
+          "*będziesz robił / robiła*"
+        ],
+        [
+          "he, she, it",
+          "*będzie robić*",
+          "*będzie robił / robiła / robiło*"
+        ],
+        [
+          "we",
+          "*będziemy robić*",
+          "*będziemy robili / robiły*"
+        ],
+        [
+          "you (pl.)",
+          "*będziecie robić*",
+          "*będziecie robili / robiły*"
+        ],
+        [
+          "they",
+          "*będą robić*",
+          "*będą robili / robiły*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The l-participle here is the past-tense form without its person marker, agreeing in gender and number (*robili* for groups with a man, *robiły* otherwise). With *musieć*, *móc* and *chcieć*, the l-participle is much more common: *będę musiał*, *będziesz mogła*."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Co będziesz robić w weekend?",
+          "en": "What are you doing at the weekend?"
+        },
+        {
+          "pl": "W sobotę będę sprzątać mieszkanie.",
+          "en": "On Saturday I’ll be cleaning the flat."
+        },
+        {
+          "pl": "Będę pisał raport do poniedziałku.",
+          "en": "I’ll be writing a report until Monday."
+        },
+        {
+          "pl": "Od jutra będę biegał trzy razy w tygodniu.",
+          "en": "From tomorrow I’m going to run three times a week."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Perfective verbs never take *będę*: *będę zrobić* and *będę zrobił* are both wrong. *Być* itself has only the one future, *będę*."
+    },
+    {
+      "type": "h",
+      "text": "Which future?"
+    },
+    {
+      "type": "p",
+      "text": "One exchange in the lessons shows the difference. Ania says *W sobotę będę sprzątać mieszkanie*, presenting the cleaning as something that will fill her Saturday. Tomek answers *Zrobisz to w dwie godziny!*, “you’ll have it done in two hours,” because he’s talking about the result."
+    },
+    {
+      "type": "table",
+      "head": [
+        "imperfective: będę + verb",
+        "perfective: simple form"
+      ],
+      "rows": [
+        [
+          "*Będę pisał list.* I’ll be writing a letter (that’s what I’ll be busy with).",
+          "*Napiszę list.* I’ll write the letter (and it will be done)."
+        ],
+        [
+          "*Będę dzwonić codziennie.* I’ll call every day.",
+          "*Zadzwonię jutro.* I’ll call tomorrow."
+        ],
+        [
+          "*Co będziesz robić?* What will you be doing?",
+          "*Co zrobisz?* What will you do (about it)?"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Repeated actions and activities spread over time take the imperfective. A single action, a decision or a promise takes the perfective, which is why promises and offers are nearly always perfective: *Pomogę ci*, *Przyniosę wino*."
+    },
+    {
+      "type": "h",
+      "text": "Aspect in the past"
+    },
+    {
+      "type": "p",
+      "text": "The same split works in the past tense, where it does the work of English “was doing”, “used to do” and “did”. Tomek’s weekend puts both aspects of one verb in a single sentence:"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Przez cały weekend malowałem kuchnię i w końcu ją pomalowałem.",
+          "en": "I spent the whole weekend painting the kitchen, and I finally got it done."
+        },
+        {
+          "pl": "Szukałem przez godzinę, ale nie znalazłem.",
+          "en": "I looked for an hour, but I didn’t find it."
+        },
+        {
+          "pl": "Siedziałem w pociągu, czytałem książkę i nagle zasnąłem.",
+          "en": "I was sitting on the train, reading a book, and suddenly I fell asleep."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The imperfective sets the scene or describes an effort (*szukałem*, “I was looking”). The perfective moves the story forward or reports the result (*znalazłem*, “I found it”). A chain of events, one after another, is perfective: *Najpierw weszłyśmy na Gubałówkę, potem zjadłyśmy oscypki.*"
+    },
+    {
+      "type": "p",
+      "text": "The imperfective is also used when what matters is whether something happened at all: *Mówiłeś to samo w zeszłym roku*, “you said the same thing last year.” The perfective *wytrzymałeś* that follows reports how it ended."
+    },
+    {
+      "type": "h",
+      "text": "How the pairs are formed"
+    },
+    {
+      "type": "table",
+      "head": [
+        "added",
+        "imperfective",
+        "perfective"
+      ],
+      "rows": [
+        [
+          "prefix",
+          "*robić, pisać, czytać, jeść*",
+          "*zrobić, napisać, przeczytać, zjeść*"
+        ],
+        [
+          "suffix",
+          "*kupować, dawać, otwierać*",
+          "*kupić, dać, otworzyć*"
+        ],
+        [
+          "none: different stems",
+          "*brać, mówić, oglądać*",
+          "*wziąć, powiedzieć, obejrzeć*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A prefix usually makes the perfective, and a suffix the imperfective. There’s no rule for which prefix a verb takes (*z-*, *na-*, *prze-*, *po-*, *u-*, *wy-*), so each pair has to be learnt. A prefix can also change the meaning: *pisać → przepisać* is “to copy, rewrite,” not just “to write.” Such a verb then gets a new imperfective with a suffix: *przepisywać*."
+    },
+    {
+      "type": "h",
+      "text": "A few more points"
+    },
+    {
+      "type": "p",
+      "text": "The present tense often stands in for plans, as in English: *Jutro jadę do Krakowa*, “I’m going to Kraków tomorrow.”"
+    },
+    {
+      "type": "p",
+      "text": "Some perfective futures are used as polite present-tense requests: *Poproszę dwa kilo* means “two kilos, please,” and nobody hears it as a future."
+    },
+    {
+      "type": "p",
+      "text": "With *iść* and *jechać*, the perfective future comes from *pójść* and *pojechać*: *pójdę*, *pojadę*. *Pójdziemy na koncert* is “we’re going to the concert.”"
+    }
+  ]
+}
