@@ -1,0 +1,87 @@
+{
+  "id": "dative",
+  "title": "The dative",
+  "titlePl": "Celownik",
+  "blocks": [
+    { "type": "p", "text": "The dative answers *komu? czemu?*, “to whom? for whom?” Its core job is the person who receives something or benefits from an action: *podaj mi sól*, “pass me the salt.” It also marks the person who experiences a feeling or sensation (*zimno mi*, “I’m cold”; *miło mi*, “pleased to meet you”), and it follows a small set of verbs and prepositions." },
+    { "type": "p", "text": "In conversation you’ll meet it mostly as short pronouns: *mi, ci, mu, jej, nam, wam, im*." },
+
+    { "type": "h", "text": "Endings: singular" },
+    { "type": "table", "head": ["", "ending", "examples"], "rows": [
+      ["masculine (most)", "*-owi*", "*Tomkowi, Markowi, sąsiadowi*"],
+      ["masculine (a few)", "*-u*", "*panu, bratu, ojcu, chłopcu, psu, kotu*"],
+      ["masculine in *-a*", "like feminine nouns", "*koledze, mężczyźnie*"],
+      ["neuter", "*-u*", "*dziecku, miastu, oknu*"],
+      ["feminine, hard stem", "*-e* + stem change", "*mamie, siostrze, Krystynie, koleżance*"],
+      ["feminine, soft stem or *c, cz, sz, rz, ż*", "*-i* / *-y*", "*pani, babci, Kasi, Ani, ulicy*"],
+      ["adjectives (m./n.)", "*-emu*", "*mojemu, dobremu, nowemu*"],
+      ["adjectives (f.)", "*-ej*", "*mojej, dobrej, nowej*"]
+    ] },
+    { "type": "p", "text": "The feminine dative is identical to the feminine locative, including the stem changes before *-e* (*siostra → siostrze*, *koleżanka → koleżance*, *droga → drodze*); see the locative page. *Panu*, the dative of *pan*, is also its locative: *dziękuję panu*, *o panu*." },
+
+    { "type": "h", "text": "Endings: plural" },
+    { "type": "p", "text": "Every noun takes *-om*, and every adjective *-ym* or *-im*: *rodzicom, dzieciom, gościom, moim kolegom, polskim studentom*." },
+
+    { "type": "h", "text": "Pronouns" },
+    { "type": "table", "head": ["nominative", "dative", "stressed / after a preposition"], "rows": [
+      ["*ja*", "*mi*", "*mnie*"],
+      ["*ty*", "*ci*", "*tobie*"],
+      ["*on, ono*", "*mu*", "*jemu* / *niemu*"],
+      ["*ona*", "*jej*", "*jej* / *niej*"],
+      ["*my / wy*", "*nam / wam*", "*nam / wam*"],
+      ["*oni / one*", "*im*", "*im* / *nim*"],
+      ["reflexive", "*sobie*", "*sobie*"]
+    ] },
+    { "type": "p", "text": "The short forms are the default. The long forms carry emphasis (*Tobie to powiem, ale nikomu innemu*, “I’ll tell you, but nobody else”) or follow a preposition (*dzięki tobie*, *przeciwko niemu*). *Pani*, *pan* and *państwo* take the dative like nouns: *pani*, *panu*, *państwu*." },
+
+    { "type": "h", "text": "Use 1: giving, showing, telling" },
+    { "type": "p", "text": "With verbs of giving and communicating, the thing is accusative and the person is dative:" },
+    { "type": "examples", "items": [
+      { "pl": "Podaj mi sól.", "en": "Pass me the salt." },
+      { "pl": "Chciałabym przedstawić pani mojego kolegę.", "en": "I’d like to introduce my colleague to you." },
+      { "pl": "Zostawcie jej trochę!", "en": "Leave her some!" },
+      { "pl": "Kupiłem sobie nowe buty.", "en": "I bought myself new shoes." }
+    ] },
+    { "type": "p", "text": "Other verbs that work this way: *dać, pokazać, powiedzieć, wysłać, opowiedzieć, pożyczyć, obiecać*. *Życzyć* combines the dative of the person with the genitive of the wish: *Życzę ci zdrowia.*" },
+
+    { "type": "h", "text": "Use 2: verbs that take only a dative" },
+    { "type": "p", "text": "Some verbs that take a direct object in English take the dative in Polish:" },
+    { "type": "table", "head": ["verb", "example"], "rows": [
+      ["*pomagać / pomóc*, to help", "*Pomogę ci.*"],
+      ["*dziękować*, to thank", "*Dziękuję panu.*"],
+      ["*wierzyć*, to believe", "*Nie wierzę mu.*"],
+      ["*ufać*, to trust", "*Ufam jej.*"],
+      ["*przeszkadzać*, to disturb, bother", "*Nie przeszkadzam panu?*"],
+      ["*zazdrościć*, to envy", "*Zazdroszczę ci!*"]
+    ] },
+
+    { "type": "h", "text": "Use 3: the person who feels or experiences" },
+    { "type": "p", "text": "Many everyday expressions of feeling have no grammatical subject. The person who feels is in the dative:" },
+    { "type": "table", "head": ["Polish", "English"], "rows": [
+      ["*Miło mi.*", "Pleased to meet you. (literally “it’s pleasant to me”)"],
+      ["*Zimno mi. / Gorąco mi.*", "I’m cold. / I’m hot."],
+      ["*Przykro mi.*", "I’m sorry."],
+      ["*Wstyd mi.*", "I’m ashamed."],
+      ["*Chce mi się pić.*", "I’m thirsty. (literally “it wants itself to me to drink”)"],
+      ["*Wydaje mi się, że…*", "It seems to me that…"]
+    ] },
+    { "type": "p", "text": "Two common verbs turn the English sentence around. With *podobać się* (“to appeal to”) and *smakować* (“to taste good to”), the thing liked is the subject and the person is dative: *Podoba mi się ten film*, “I like this film”; *Podobają mi się te buty*, “I like these shoes” (plural verb, agreeing with *buty*); *Smakuje ci?*, “Do you like it (the food)?”" },
+
+    { "type": "h", "text": "Use 4: the person affected" },
+    { "type": "p", "text": "The dative can mark the person something happens to, where English uses “my” or “your”:" },
+    { "type": "examples", "items": [
+      { "pl": "Ukradziono ci rower!", "en": "Your bike was stolen! (literally “a bike was stolen on you”)" },
+      { "pl": "Zepsuł mi się telefon.", "en": "My phone broke." },
+      { "pl": "Spadła mi łyżka.", "en": "I dropped my spoon. (literally “the spoon fell on me”)" }
+    ] },
+
+    { "type": "h", "text": "Use 5: prepositions" },
+    { "type": "table", "head": ["preposition", "meaning", "examples"], "rows": [
+      ["*dzięki*", "thanks to", "*dzięki tobie, dzięki pomocy sąsiada*"],
+      ["*przeciw*, *przeciwko*", "against", "*przeciwko wojnie, przeciwko niemu*"],
+      ["*wbrew*", "contrary to, despite", "*wbrew zasadom*"],
+      ["*ku*", "towards (formal)", "*ku morzu, ku zaskoczeniu wszystkich*"]
+    ] },
+    { "type": "p", "text": "These are few, and apart from *dzięki* and *przeciwko* fairly formal. Most prepositions take the genitive, accusative, locative or instrumental." }
+  ]
+}

@@ -65,10 +65,23 @@
       }
     },
     {
-      "id": "dative-vocative",
+      "id": "dative",
+      "status": "ready",
+      "title": "The dative",
+      "titlePl": "Celownik",
+      "summary": "The person who receives or benefits, verbs like pomagać and dziękować, feelings like zimno mi and podoba mi się, and the prepositions dzięki, przeciwko, wbrew, ku.",
+      "match": {
+        "tags": "\\bdative\\b",
+        "patterns": [
+          "dative"
+        ]
+      }
+    },
+    {
+      "id": "vocative",
       "status": "planned",
-      "title": "The dative and the vocative",
-      "titlePl": "Celownik i wołacz"
+      "title": "The vocative",
+      "titlePl": "Wołacz"
     },
     {
       "id": "formal-address",
