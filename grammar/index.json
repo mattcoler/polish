@@ -104,7 +104,8 @@
       "match": {
         "tags": "\\bimperative\\b",
         "patterns": [
-          "imperative"
+          "imperative",
+          "polite"
         ]
       }
     },
@@ -130,7 +131,8 @@
       "match": {
         "tags": "\\bformal\\b",
         "patterns": [
-          "formal"
+          "formal",
+          "polite"
         ]
       }
     },

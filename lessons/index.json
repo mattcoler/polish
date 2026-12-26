@@ -63,6 +63,14 @@
           "title": "Poproszę dwa kilo ziemniaków",
           "titleEn": "Two kilos of potatoes, please",
           "focus": "numbers and the case of the noun; comparatives"
+        },
+        {
+          "id": "shopping-3-czy-moge-przymierzyc",
+          "level": 3,
+          "cefr": "B1",
+          "title": "Czy mogę przymierzyć?",
+          "titleEn": "Can I try it on?",
+          "focus": "the dative with podobać się and pasować, comparatives, demonstratives"
         }
       ]
     },
@@ -141,6 +149,20 @@
       ]
     },
     {
+      "title": "Health",
+      "titlePl": "Zdrowie",
+      "lessons": [
+        {
+          "id": "health-2-co-panu-dolega",
+          "level": 2,
+          "cefr": "B1",
+          "title": "Co panu dolega?",
+          "titleEn": "What seems to be the trouble?",
+          "focus": "the person affected in the dative and accusative, polite instructions with proszę and niech"
+        }
+      ]
+    },
+    {
       "title": "Holidays and celebrations",
       "titlePl": "Święta i uroczystości",
       "lessons": [
@@ -159,6 +181,14 @@
           "title": "Szczęśliwego Nowego Roku!",
           "titleEn": "Happy New Year!",
           "focus": "New Year’s Eve: telling the time, resolutions, aspect and the conditional"
+        },
+        {
+          "id": "holidays-4-wesolego-alleluja",
+          "level": 4,
+          "cefr": "B1–B2",
+          "title": "Wesołego Alleluja!",
+          "titleEn": "Happy Easter!",
+          "focus": "Easter customs; the animate accusative; habits and one-off events; wishes"
         }
       ]
     }

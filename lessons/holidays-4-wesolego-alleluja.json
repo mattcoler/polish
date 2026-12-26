@@ -1,0 +1,932 @@
+{
+  "id": "holidays-4-wesolego-alleluja",
+  "unit": "Holidays and celebrations",
+  "level": 4,
+  "cefr": "B1–B2",
+  "title": "Wesołego Alleluja!",
+  "titleEn": "Happy Easter!",
+  "focus": "Easter customs; the animate accusative; habits and one-off events; wishes",
+  "defaultWord": "baranka",
+  "patterns": {
+    "determinate": "Iść: one trip in one direction",
+    "prefix": "Prefixes: po-, przy-",
+    "future": "Perfective non-past = future",
+    "instrumental": "Instrumental case",
+    "genitive": "Genitive case",
+    "accusative": "Accusative case",
+    "dative": "Dative: sobie",
+    "aspect": "Aspect: habits and customs against one-off events",
+    "impersonal": "Impersonal się: what people do",
+    "comparative": "Superlative adverbs",
+    "wishes": "Wishes in the genitive",
+    "zeby": "Żeby + infinitive: in order to"
+  },
+  "lines": [
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Jutro rano idziemy|idziemy z mamą|mama ze święconką|swieconka do kościoła|kosciola. Pójdziesz|pojdziesz z nami|nami?",
+      "en": "Tomorrow morning Mum and I are taking the Easter basket to church. Will you come with us?"
+    },
+    {
+      "speaker": "Tomek",
+      "gender": "m",
+      "pl": "Chętnie. A co się wkłada|wklada do koszyka|koszyka?",
+      "en": "Gladly. And what do you put in the basket?"
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Jajka|jajka, chleb, sól, kawałek kiełbasy|kielbasy i baranka|baranka z cukru|cukru. Ksiądz wszystko święci|swieci, a w niedzielę zjadamy|zjadamy to na śniadanie|sniadanie.",
+      "en": "Eggs, bread, salt, a piece of sausage and a sugar lamb. The priest blesses it all, and on Sunday we eat it for breakfast."
+    },
+    {
+      "speaker": "Tomek",
+      "gender": "m",
+      "pl": "A w poniedziałek jest śmigus-dyngus, prawda? Mam|mam się bać|bac?",
+      "en": "And on Monday it’s śmigus-dyngus, right? Should I be scared?"
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Trochę! Mój brat zawsze leje|leje wszystkich|wszystkich wodą|woda. W zeszłym roku oblał|oblal nawet sąsiadkę|sasiadke.",
+      "en": "A little! My brother always soaks everyone with water. Last year he even drenched the neighbour."
+    },
+    {
+      "speaker": "Tomek",
+      "gender": "m",
+      "pl": "To przyniosę|przyniose parasol! A jak się składa|sklada życzenia|zyczenia na Wielkanoc|wielkanoc?",
+      "en": "Then I’ll bring an umbrella! And how do you wish people a happy Easter?"
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Najprościej|najprosciej: Wesołych|wesolych Świąt! Albo: Zdrowych i spokojnych|spokojnych Świąt Wielkanocnych|wielkanocnych!",
+      "en": "The simplest is Wesołych Świąt! Or: Zdrowych i spokojnych Świąt Wielkanocnych!"
+    },
+    {
+      "speaker": "Tomek",
+      "gender": "m",
+      "pl": "Zdrowych i spokojnych… Zapiszę|zapisze to sobie|sobie, żeby|zeby nie zapomnieć|zapomniec!",
+      "en": "Zdrowych i spokojnych… I’ll write that down so I don’t forget!"
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "I jeszcze jedno, najbardziej świąteczne: Wesołego|wesolego Alleluja!",
+      "en": "And one more, the most festive of all: Wesołego Alleluja!"
+    }
+  ],
+  "words": {
+    "idziemy": {
+      "form": "idziemy",
+      "lemma": "iść",
+      "gloss": "to go (on foot)",
+      "tags": "verb · imperfective · determinate · present · 1st person plural",
+      "parts": [
+        [
+          "idzi",
+          "root id- (d → dź before e, spelled dzi)"
+        ],
+        [
+          "emy",
+          "1st pl. ending"
+        ]
+      ],
+      "why": "The present of a determinate verb for a planned trip: jutro idziemy, “tomorrow we’re going.” It’s iść because the church is within walking distance.",
+      "patterns": [
+        "determinate"
+      ]
+    },
+    "mama": {
+      "form": "mamą",
+      "lemma": "mama",
+      "gloss": "mum",
+      "tags": "noun · feminine · instrumental singular",
+      "parts": [
+        [
+          "mam",
+          "stem"
+        ],
+        [
+          "ą",
+          "instrumental ending"
+        ]
+      ],
+      "why": "Idziemy z mamą usually means “Mum and I are going”: the “we” in idziemy includes the speaker, and z + instrumental names the other person.",
+      "patterns": [
+        "instrumental"
+      ]
+    },
+    "swieconka": {
+      "form": "święconką",
+      "lemma": "święconka",
+      "gloss": "Easter basket (taken to church to be blessed)",
+      "tags": "noun · feminine · instrumental singular",
+      "parts": [
+        [
+          "święc",
+          "stem (święcić, “to bless”)"
+        ],
+        [
+          "onk",
+          "noun suffix"
+        ],
+        [
+          "ą",
+          "instrumental ending"
+        ]
+      ],
+      "why": "Święconka is the basket of food blessed in church on Holy Saturday, from święcić, “to bless.” Z becomes ze before ś plus another consonant: ze święconką, like ze szkoły.",
+      "patterns": [
+        "instrumental"
+      ]
+    },
+    "kosciola": {
+      "form": "kościoła",
+      "lemma": "kościół",
+      "gloss": "church",
+      "tags": "noun · masculine inanimate · genitive singular",
+      "parts": [
+        [
+          "kościoł",
+          "stem (ó becomes o before an ending)"
+        ],
+        [
+          "a",
+          "genitive ending"
+        ]
+      ],
+      "why": "Do + genitive. The ó of kościół becomes o in the other forms: kościoła, w kościele. The same happens in stół → stołu.",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "pojdziesz": {
+      "form": "Pójdziesz",
+      "lemma": "pójść",
+      "gloss": "to go (once), set off",
+      "tags": "verb · perfective · non-past (future meaning) · 2nd person singular",
+      "parts": [
+        [
+          "Pó",
+          "perfective prefix po- (o → ó before jd)"
+        ],
+        [
+          "jdzi",
+          "root of iść (id- → jd- after a prefix)"
+        ],
+        [
+          "esz",
+          "2nd sg. ending"
+        ]
+      ],
+      "why": "Pójść is the perfective of iść: one trip, as a whole. Pójdziesz z nami? “Will you come with us?” Polish says “go” here where English says “come.”",
+      "patterns": [
+        "future",
+        "prefix"
+      ]
+    },
+    "nami": {
+      "form": "nami",
+      "lemma": "my",
+      "gloss": "us",
+      "tags": "pronoun · instrumental",
+      "parts": [
+        [
+          "nami",
+          "instrumental of my"
+        ]
+      ],
+      "why": "Z + instrumental: z nami, “with us,” z tobą, “with you,” z nim, “with him.”",
+      "patterns": [
+        "instrumental"
+      ]
+    },
+    "wklada": {
+      "form": "wkłada",
+      "lemma": "wkładać",
+      "gloss": "to put in",
+      "tags": "verb · imperfective · present · 3rd person singular",
+      "parts": [
+        [
+          "w",
+          "prefix: into"
+        ],
+        [
+          "kład",
+          "stem (kłaść, “to put”)"
+        ],
+        [
+          "a",
+          "3rd sg. ending"
+        ]
+      ],
+      "why": "Co się wkłada? “What do you put in?” Się with a third-person singular verb makes an impersonal statement about what people generally do. The imperfective suits a custom.",
+      "patterns": [
+        "impersonal",
+        "aspect"
+      ]
+    },
+    "koszyka": {
+      "form": "koszyka",
+      "lemma": "koszyk",
+      "gloss": "basket",
+      "tags": "noun · masculine inanimate · genitive singular",
+      "parts": [
+        [
+          "koszyk",
+          "stem"
+        ],
+        [
+          "a",
+          "genitive ending"
+        ]
+      ],
+      "why": "Do + genitive for “into”: wkładać do koszyka. Inanimate masculine nouns take either -a or -u in the genitive (koszyka but czasu), so it’s learnt with each word.",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "jajka": {
+      "form": "Jajka",
+      "lemma": "jajko",
+      "gloss": "egg",
+      "tags": "noun · neuter · accusative plural",
+      "parts": [
+        [
+          "Jajk",
+          "stem"
+        ],
+        [
+          "a",
+          "neuter plural ending"
+        ]
+      ],
+      "why": "This list answers co się wkłada?, so everything in it is the object, in the accusative. Neuter nouns take -a in the plural.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "kielbasy": {
+      "form": "kiełbasy",
+      "lemma": "kiełbasa",
+      "gloss": "sausage",
+      "tags": "noun · feminine · genitive singular",
+      "parts": [
+        [
+          "kiełbas",
+          "stem"
+        ],
+        [
+          "y",
+          "genitive ending"
+        ]
+      ],
+      "why": "A word for a quantity is followed by the genitive: kawałek kiełbasy, “a piece of sausage,” like szklanka wody or dwadzieścia procent zniżki.",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "baranka": {
+      "form": "baranka",
+      "lemma": "baranek",
+      "gloss": "lamb (here, a sugar lamb)",
+      "tags": "noun · masculine animate · accusative singular",
+      "parts": [
+        [
+          "barank",
+          "stem (the e drops)"
+        ],
+        [
+          "a",
+          "animate accusative ending (= genitive)"
+        ]
+      ],
+      "why": "A baranek is a lamb. This one is made of sugar, but grammatically it’s still animate, and masculine animate nouns have an accusative like the genitive: baranka. Chleb, which is inanimate, stays chleb.",
+      "compare": "Inanimate: wkładam chleb. Animate: wkładam baranka.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "cukru": {
+      "form": "cukru",
+      "lemma": "cukier",
+      "gloss": "sugar",
+      "tags": "noun · masculine inanimate · genitive singular",
+      "parts": [
+        [
+          "cukr",
+          "stem (the e drops)"
+        ],
+        [
+          "u",
+          "genitive ending"
+        ]
+      ],
+      "why": "Z + genitive gives the material something is made of: baranek z cukru, “a lamb made of sugar,” sweter z wełny, “a wool sweater.”",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "swieci": {
+      "form": "święci",
+      "lemma": "święcić",
+      "gloss": "to bless, consecrate",
+      "tags": "verb · imperfective · present · 3rd person singular",
+      "parts": [
+        [
+          "święc",
+          "stem"
+        ],
+        [
+          "i",
+          "3rd sg. ending"
+        ]
+      ],
+      "why": "Święcić, “to bless,” comes from święty, “holy.” Święta, “holidays,” and święconka share the root.",
+      "patterns": []
+    },
+    "zjadamy": {
+      "form": "zjadamy",
+      "lemma": "zjadać",
+      "gloss": "to eat up",
+      "tags": "verb · imperfective · present · 1st person plural",
+      "parts": [
+        [
+          "z",
+          "prefix"
+        ],
+        [
+          "jada",
+          "stem"
+        ],
+        [
+          "my",
+          "1st pl. ending"
+        ]
+      ],
+      "why": "Zjadać is the imperfective partner of zjeść, “to eat up.” The present describes what happens every year, so it has to be imperfective.",
+      "patterns": [
+        "aspect"
+      ]
+    },
+    "sniadanie": {
+      "form": "śniadanie",
+      "lemma": "śniadanie",
+      "gloss": "breakfast",
+      "tags": "noun · neuter · accusative singular",
+      "parts": [
+        [
+          "śniadani",
+          "stem"
+        ],
+        [
+          "e",
+          "neuter ending"
+        ]
+      ],
+      "why": "Na + accusative for a meal: na śniadanie, na obiad, na kolację, “for breakfast, lunch, dinner.”",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "mam": {
+      "form": "Mam",
+      "lemma": "mieć",
+      "gloss": "to have; mieć + infinitive, “to be supposed to”",
+      "tags": "verb · imperfective · present · 1st person singular",
+      "parts": [
+        [
+          "Ma",
+          "stem"
+        ],
+        [
+          "m",
+          "1st sg. ending"
+        ]
+      ],
+      "why": "Mieć + infinitive asks what’s expected of you: Mam się bać? “Should I be scared?”",
+      "patterns": []
+    },
+    "bac": {
+      "form": "bać",
+      "lemma": "bać się",
+      "gloss": "to be afraid",
+      "tags": "verb · imperfective · infinitive",
+      "parts": [
+        [
+          "ba",
+          "stem"
+        ],
+        [
+          "ć",
+          "infinitive ending"
+        ]
+      ],
+      "why": "Bać się, “to be afraid,” always takes się, and what you’re afraid of goes in the genitive: boję się psów. Present: boję się, boisz się.",
+      "patterns": []
+    },
+    "leje": {
+      "form": "leje",
+      "lemma": "lać",
+      "gloss": "to pour; to soak",
+      "tags": "verb · imperfective · present · 3rd person singular",
+      "parts": [
+        [
+          "lej",
+          "stem (lać: leję, lejesz)"
+        ],
+        [
+          "e",
+          "3rd sg. ending"
+        ]
+      ],
+      "why": "Lać, “to pour,” has the present leję, leje. With zawsze, “always,” it describes a habit, so it’s imperfective. On Easter Monday people throw water over each other: that’s śmigus-dyngus.",
+      "patterns": [
+        "aspect"
+      ]
+    },
+    "wszystkich": {
+      "form": "wszystkich",
+      "lemma": "wszyscy",
+      "gloss": "everyone",
+      "tags": "pronoun · virile accusative plural",
+      "parts": [
+        [
+          "wszystk",
+          "stem"
+        ],
+        [
+          "ich",
+          "accusative = genitive (virile)"
+        ]
+      ],
+      "why": "Wszyscy, “everyone,” has an accusative like the genitive, as virile plurals do: leje wszystkich, “he soaks everyone.”",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "woda": {
+      "form": "wodą",
+      "lemma": "woda",
+      "gloss": "water",
+      "tags": "noun · feminine · instrumental singular",
+      "parts": [
+        [
+          "wod",
+          "stem"
+        ],
+        [
+          "ą",
+          "instrumental ending"
+        ]
+      ],
+      "why": "The instrumental names the tool or substance: lać wodą, “to soak with water,” pisać długopisem, “to write with a pen.”",
+      "patterns": [
+        "instrumental"
+      ]
+    },
+    "oblal": {
+      "form": "oblał",
+      "lemma": "oblać",
+      "gloss": "to drench",
+      "tags": "verb · perfective · past · 3rd person singular · masculine",
+      "parts": [
+        [
+          "ob",
+          "prefix: around, all over"
+        ],
+        [
+          "la",
+          "stem"
+        ],
+        [
+          "ł",
+          "past suffix -ł-"
+        ]
+      ],
+      "why": "Ob- means “all over”: oblać, “to drench.” It’s perfective for one completed event last year, against the habitual imperfective leje.",
+      "compare": "Oblać egzamin is slang for “to fail an exam.”",
+      "patterns": [
+        "aspect"
+      ]
+    },
+    "sasiadke": {
+      "form": "sąsiadkę",
+      "lemma": "sąsiadka",
+      "gloss": "(female) neighbour",
+      "tags": "noun · feminine · accusative singular",
+      "parts": [
+        [
+          "sąsiad",
+          "stem (sąsiad, “neighbour”)"
+        ],
+        [
+          "k",
+          "feminine suffix"
+        ],
+        [
+          "ę",
+          "accusative ending"
+        ]
+      ],
+      "why": "-ka makes the feminine of many nouns for people: sąsiad → sąsiadka, Polak → Polka.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "przyniose": {
+      "form": "przyniosę",
+      "lemma": "przynieść",
+      "gloss": "to bring",
+      "tags": "verb · perfective · non-past (future meaning) · 1st person singular",
+      "parts": [
+        [
+          "przy",
+          "prefix: towards"
+        ],
+        [
+          "nios",
+          "stem (nieść: niosę)"
+        ],
+        [
+          "ę",
+          "1st sg. ending"
+        ]
+      ],
+      "why": "Przy- + nieść means “to bring.” Przyniosę parasol, “I’ll bring an umbrella,” is Tomek’s joke about śmigus-dyngus.",
+      "patterns": [
+        "future",
+        "prefix"
+      ]
+    },
+    "sklada": {
+      "form": "składa",
+      "lemma": "składać",
+      "gloss": "to put together; składać życzenia, “to offer wishes”",
+      "tags": "verb · imperfective · present · 3rd person singular",
+      "parts": [
+        [
+          "s",
+          "prefix"
+        ],
+        [
+          "kład",
+          "stem (kłaść, “to put”)"
+        ],
+        [
+          "a",
+          "3rd sg. ending"
+        ]
+      ],
+      "why": "Składać życzenia, literally “to put together wishes,” is the set phrase for offering good wishes. Again it’s impersonal się: jak się składa…? “how does one…?”",
+      "patterns": [
+        "impersonal"
+      ]
+    },
+    "zyczenia": {
+      "form": "życzenia",
+      "lemma": "życzenie",
+      "gloss": "wish",
+      "tags": "noun · neuter · accusative plural",
+      "parts": [
+        [
+          "życzeni",
+          "stem (życzyć, “to wish”)"
+        ],
+        [
+          "a",
+          "plural ending"
+        ]
+      ],
+      "why": "Życzenia, “wishes,” is normally used in the plural: składać życzenia, najlepsze życzenia.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "wielkanoc": {
+      "form": "Wielkanoc",
+      "lemma": "Wielkanoc",
+      "gloss": "Easter",
+      "tags": "noun · feminine · accusative singular",
+      "parts": [
+        [
+          "Wielka",
+          "“great”"
+        ],
+        [
+          "noc",
+          "“night”"
+        ]
+      ],
+      "why": "Na + accusative for an occasion: na Wielkanoc, na święta, na urodziny. The name means “Great Night,” after the Easter vigil.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "najprosciej": {
+      "form": "Najprościej",
+      "lemma": "prosto",
+      "gloss": "most simply; the simplest is…",
+      "tags": "adverb · superlative",
+      "parts": [
+        [
+          "Naj",
+          "superlative prefix"
+        ],
+        [
+          "prości",
+          "stem (st softens to ść, spelled ści)"
+        ],
+        [
+          "ej",
+          "comparative adverb ending"
+        ]
+      ],
+      "why": "A superlative adverb is naj- + the comparative: prosto → prościej → najprościej. At the start of a sentence it means “the simplest (way) is…”",
+      "patterns": [
+        "comparative"
+      ]
+    },
+    "wesolych": {
+      "form": "Wesołych",
+      "lemma": "wesoły",
+      "gloss": "merry, happy",
+      "tags": "adjective · genitive plural",
+      "parts": [
+        [
+          "Wesoł",
+          "stem"
+        ],
+        [
+          "ych",
+          "genitive plural ending"
+        ]
+      ],
+      "why": "Wishes are in the genitive, because they stand for (życzę) Wesołych Świąt. Święta exists only in the plural, and its genitive is Świąt.",
+      "patterns": [
+        "wishes",
+        "genitive"
+      ]
+    },
+    "spokojnych": {
+      "form": "spokojnych",
+      "lemma": "spokojny",
+      "gloss": "peaceful",
+      "tags": "adjective · genitive plural",
+      "parts": [
+        [
+          "spokojn",
+          "stem"
+        ],
+        [
+          "ych",
+          "genitive plural ending"
+        ]
+      ],
+      "why": "Every adjective in the wish agrees with Świąt in the genitive plural: zdrowych, spokojnych, wielkanocnych.",
+      "patterns": [
+        "wishes",
+        "genitive"
+      ]
+    },
+    "wielkanocnych": {
+      "form": "Wielkanocnych",
+      "lemma": "wielkanocny",
+      "gloss": "Easter (adjective)",
+      "tags": "adjective · genitive plural",
+      "parts": [
+        [
+          "Wielkanocn",
+          "stem"
+        ],
+        [
+          "ych",
+          "genitive plural ending"
+        ]
+      ],
+      "why": "The adjective from Wielkanoc. It’s capitalized as part of the holiday’s name, Święta Wielkanocne, but not elsewhere: jajko wielkanocne.",
+      "patterns": [
+        "wishes",
+        "genitive"
+      ]
+    },
+    "zapisze": {
+      "form": "Zapiszę",
+      "lemma": "zapisać",
+      "gloss": "to write down, note",
+      "tags": "verb · perfective · non-past (future meaning) · 1st person singular",
+      "parts": [
+        [
+          "Za",
+          "prefix"
+        ],
+        [
+          "pisz",
+          "stem (s → sz)"
+        ],
+        [
+          "ę",
+          "1st sg. ending"
+        ]
+      ],
+      "why": "Za- + pisać means “to write down, note”: zapiszę to sobie, “I’ll note that down.”",
+      "patterns": [
+        "future"
+      ]
+    },
+    "sobie": {
+      "form": "sobie",
+      "lemma": "się",
+      "gloss": "(for) oneself",
+      "tags": "reflexive pronoun · dative",
+      "parts": [
+        [
+          "sobie",
+          "dative of się"
+        ]
+      ],
+      "why": "Sobie, “for myself,” is common with verbs of doing something for your own benefit: zapisać sobie, kupić sobie. It refers back to the subject, whoever that is.",
+      "patterns": [
+        "dative"
+      ]
+    },
+    "zeby": {
+      "form": "żeby",
+      "lemma": "żeby",
+      "gloss": "so that, in order to",
+      "tags": "conjunction",
+      "parts": [
+        [
+          "że",
+          "that"
+        ],
+        [
+          "by",
+          "conditional particle"
+        ]
+      ],
+      "why": "Żeby + infinitive means “in order to” when the subject is the same: żeby nie zapomnieć, “so as not to forget.”",
+      "patterns": [
+        "zeby"
+      ]
+    },
+    "wesolego": {
+      "form": "Wesołego",
+      "lemma": "wesoły",
+      "gloss": "merry, happy",
+      "tags": "adjective · neuter · genitive singular",
+      "parts": [
+        [
+          "Wesoł",
+          "stem"
+        ],
+        [
+          "ego",
+          "genitive singular ending"
+        ]
+      ],
+      "why": "Another wish in the genitive. Alleluja is a neuter noun that never changes its form, so the adjective shows the case: Wesołego Alleluja!, the traditional Easter greeting.",
+      "patterns": [
+        "wishes",
+        "genitive"
+      ]
+    },
+    "zapomniec": {
+      "form": "zapomnieć",
+      "lemma": "zapomnieć",
+      "gloss": "to forget",
+      "tags": "verb · perfective · infinitive",
+      "parts": [
+        [
+          "za",
+          "prefix"
+        ],
+        [
+          "pomnie",
+          "stem (the root of pamięć, “memory”)"
+        ],
+        [
+          "ć",
+          "infinitive ending"
+        ]
+      ],
+      "why": "Perfective, because forgetting is a single event. The imperfective is zapominać: Zawsze zapominam, “I always forget.”",
+      "patterns": [
+        "aspect"
+      ]
+    }
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "model": "baranka",
+      "prompt": "Say: “I’m putting a chocolate bunny in the basket.” (zajączek) Wkładam do koszyka ___ z czekolady.",
+      "answer": [
+        "zajączk",
+        "a"
+      ],
+      "tiles": [
+        "zajączek",
+        "zajączk",
+        "a",
+        "u",
+        "ę"
+      ],
+      "explain": "Zajączek, “little hare,” is animate, so its accusative is like the genitive: zajączk + a, with the e dropped.",
+      "hint": "Compare baranka in line 3: animate, and the e drops."
+    },
+    {
+      "id": "e2",
+      "model": "swieconka",
+      "prompt": "Say: “We’re going to church with the basket.” Idziemy z ___ do kościoła.",
+      "answer": [
+        "koszyk",
+        "iem"
+      ],
+      "tiles": [
+        "koszyk",
+        "iem",
+        "em",
+        "a",
+        "ą"
+      ],
+      "explain": "The masculine instrumental is -em, written -iem after k and g: koszykiem.",
+      "hint": "Koszyk is masculine. What is the masculine instrumental ending after k?"
+    },
+    {
+      "id": "e3",
+      "model": "oblal",
+      "prompt": "Say about yourself: “Last year I drenched my brother” (ob- + lać). W zeszłym roku ___ brata.",
+      "answer": {
+        "m": [
+          "ob",
+          "la",
+          "ł",
+          "e",
+          "m"
+        ],
+        "f": [
+          "ob",
+          "la",
+          "ł",
+          "a",
+          "m"
+        ]
+      },
+      "tiles": [
+        "ob",
+        "w",
+        "la",
+        "le",
+        "ł",
+        "a",
+        "e",
+        "m"
+      ],
+      "explain": {
+        "m": "Ob + la + ł + e + m: the masculine inserts e before the person marker.",
+        "f": "Ob + la + ł + a + m."
+      },
+      "hint": "Start from oblał in Ania’s line, then add the person marker. Check the learner setting at the top."
+    },
+    {
+      "id": "e4",
+      "model": "wesolych",
+      "prompt": "Wish someone a peaceful New Year: ___ Nowego Roku! (spokojny)",
+      "answer": [
+        "spokojn",
+        "ego"
+      ],
+      "tiles": [
+        "spokojn",
+        "ego",
+        "ych",
+        "y",
+        "ej"
+      ],
+      "explain": "Wishes are in the genitive. Rok is masculine singular, so spokojn + ego, as in Szczęśliwego Nowego Roku.",
+      "hint": "Świąt is plural, but Roku is singular."
+    },
+    {
+      "id": "e5",
+      "model": "najprosciej",
+      "prompt": "Say: “The quickest way is by tram.” (szybko) ___ tramwajem.",
+      "answer": [
+        "naj",
+        "szybci",
+        "ej"
+      ],
+      "tiles": [
+        "naj",
+        "szybci",
+        "szybk",
+        "ej",
+        "o"
+      ],
+      "explain": "Szybko → szybciej → najszybciej: the k softens to c, spelled ci before e.",
+      "hint": "Najprościej is naj + prości + ej. Build szybko the same way."
+    }
+  ]
+}

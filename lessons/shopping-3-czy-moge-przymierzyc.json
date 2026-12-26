@@ -1,0 +1,722 @@
+{
+  "id": "shopping-3-czy-moge-przymierzyc",
+  "unit": "Shopping and numbers",
+  "level": 3,
+  "cefr": "B1",
+  "title": "Czy mogę przymierzyć?",
+  "titleEn": "Can I try it on?",
+  "focus": "the dative with podobać się and pasować, comparatives, demonstratives",
+  "defaultWord": "podoba",
+  "patterns": {
+    "dative": "Dative of the person: podoba ci się, pasuje pani",
+    "comparative": "Comparative adjectives and adverbs",
+    "accusative": "Accusative case",
+    "locative": "Locative case",
+    "genitive": "Genitive case",
+    "numbers": "Numbers and prices",
+    "imperative": "Imperative",
+    "vocative": "Vocative",
+    "formal": "Formal you: pan / pani + 3rd person verb",
+    "future": "Perfective non-past = future"
+  },
+  "lines": [
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Przepraszam, czy mogę przymierzyć|przymierzyc tę|te kurtkę|kurtke?",
+      "en": "Excuse me, can I try on this jacket?"
+    },
+    {
+      "speaker": "Sprzedawczyni",
+      "gender": "f",
+      "pl": "Oczywiście. Przymierzalnie|przymierzalnie są z tyłu, po lewej|lewej stronie. Jaki rozmiar pani nosi|nosi?",
+      "en": "Of course. The fitting rooms are at the back, on the left. What size do you wear?"
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Zwykle M, ale ta jest chyba trochę za|za mała|mala. Ma pani większą|wieksza?",
+      "en": "Usually M, but this one seems a bit too small. Do you have a bigger one?"
+    },
+    {
+      "speaker": "Sprzedawczyni",
+      "gender": "f",
+      "pl": "Proszę, tu jest L. Pasuje|pasuje pani|pani_dat?",
+      "en": "Here you are, this is an L. Does it fit you?"
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Tak, ta jest idealna. Kasiu|kasiu, podoba|podoba ci|ci się?",
+      "en": "Yes, this one’s perfect. Kasia, do you like it?"
+    },
+    {
+      "speaker": "Kasia",
+      "gender": "f",
+      "pl": "Bardzo! Ale w tym|tym kolorze|kolorze wyglądasz|wygladasz poważniej|powazniej. Przymierz|przymierz jeszcze czerwoną|czerwona.",
+      "en": "Very much! But in that colour you look more serious. Try the red one too."
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Masz rację, czerwona jest weselsza|weselsza. Ile kosztuje|kosztuje?",
+      "en": "You’re right, the red one is more cheerful. How much is it?"
+    },
+    {
+      "speaker": "Sprzedawczyni",
+      "gender": "f",
+      "pl": "Czterysta|czterysta złotych|zlotych, ale dziś mamy dwadzieścia procent|procent zniżki|znizki.",
+      "en": "Four hundred złoty, but today there’s twenty percent off."
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "To ją|ja wezmę|wezme!",
+      "en": "Then I’ll take it!"
+    }
+  ],
+  "words": {
+    "przymierzyc": {
+      "form": "przymierzyć",
+      "lemma": "przymierzyć",
+      "gloss": "to try on",
+      "tags": "verb · perfective · infinitive",
+      "parts": [
+        [
+          "przy",
+          "prefix: up against"
+        ],
+        [
+          "mierz",
+          "root of mierzyć, “to measure”"
+        ],
+        [
+          "yć",
+          "infinitive ending"
+        ]
+      ],
+      "why": "Móc + infinitive: czy mogę przymierzyć…? “can I try on…?” The verb is mierzyć, “to measure,” with przy-, “against”: holding a garment up against yourself. It’s perfective because it’s one try.",
+      "compare": "Imperfective: przymierzać. Mierzyć alone is also used for trying on: Mogę zmierzyć?",
+      "patterns": []
+    },
+    "te": {
+      "form": "tę",
+      "lemma": "ten",
+      "gloss": "this, that",
+      "tags": "demonstrative · feminine · accusative singular",
+      "parts": [
+        [
+          "tę",
+          "feminine accusative of ten"
+        ]
+      ],
+      "why": "Kurtka is feminine, so “this” in the accusative is tę. You’ll often hear tą in speech, but tę is the standard form.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "kurtke": {
+      "form": "kurtkę",
+      "lemma": "kurtka",
+      "gloss": "jacket",
+      "tags": "noun · feminine · accusative singular",
+      "parts": [
+        [
+          "kurtk",
+          "stem"
+        ],
+        [
+          "ę",
+          "accusative ending"
+        ]
+      ],
+      "why": "Przymierzyć takes the accusative, and feminine -a becomes -ę.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "przymierzalnie": {
+      "form": "Przymierzalnie",
+      "lemma": "przymierzalnia",
+      "gloss": "fitting room",
+      "tags": "noun · feminine · nominative plural",
+      "parts": [
+        [
+          "Przymierz",
+          "stem of przymierzyć"
+        ],
+        [
+          "alni",
+          "place suffix -alnia"
+        ],
+        [
+          "e",
+          "plural ending"
+        ]
+      ],
+      "why": "Nouns in -alnia or -elnia name a place for an activity: przymierzalnia (przymierzać), sypialnia (sypiać, “bedroom”), czytelnia (czytać, “reading room”).",
+      "patterns": []
+    },
+    "lewej": {
+      "form": "lewej",
+      "lemma": "lewy",
+      "gloss": "left",
+      "tags": "adjective · feminine · locative singular",
+      "parts": [
+        [
+          "lew",
+          "stem"
+        ],
+        [
+          "ej",
+          "feminine locative ending"
+        ]
+      ],
+      "why": "Po lewej stronie, “on the left side,” is po + locative. Strona is feminine, so lewy becomes lewej. People often shorten it to po lewej.",
+      "patterns": [
+        "locative"
+      ]
+    },
+    "nosi": {
+      "form": "nosi",
+      "lemma": "nosić",
+      "gloss": "to carry; to wear",
+      "tags": "verb · imperfective · indeterminate · present · 3rd person singular",
+      "parts": [
+        [
+          "nos",
+          "stem"
+        ],
+        [
+          "i",
+          "3rd sg. ending"
+        ]
+      ],
+      "why": "Nosić is the indeterminate partner of nieść, “to carry,” and it also means “to wear” habitually. Jaki rozmiar pani nosi? “What size do you (usually) wear?” The subject is pani, so the verb is third person.",
+      "patterns": [
+        "formal"
+      ]
+    },
+    "za": {
+      "form": "za",
+      "lemma": "za",
+      "gloss": "too (before an adjective or adverb)",
+      "tags": "particle",
+      "parts": [
+        [
+          "za",
+          "invariable"
+        ]
+      ],
+      "why": "Before an adjective or adverb, za means “too”: za mała, “too small,” za drogo, “too expensive.” It’s the same word as the preposition za, “behind; for.”",
+      "patterns": []
+    },
+    "mala": {
+      "form": "mała",
+      "lemma": "mały",
+      "gloss": "small",
+      "tags": "adjective · feminine · nominative singular",
+      "parts": [
+        [
+          "mał",
+          "stem"
+        ],
+        [
+          "a",
+          "feminine ending"
+        ]
+      ],
+      "why": "After być the adjective stays in the nominative and agrees with the subject: (kurtka) jest za mała.",
+      "patterns": []
+    },
+    "wieksza": {
+      "form": "większą",
+      "lemma": "duży",
+      "gloss": "bigger",
+      "tags": "adjective · comparative · feminine · accusative singular",
+      "parts": [
+        [
+          "więk",
+          "comparative stem (irregular, from duży)"
+        ],
+        [
+          "sz",
+          "comparative suffix"
+        ],
+        [
+          "ą",
+          "feminine accusative ending"
+        ]
+      ],
+      "why": "Duży has an irregular comparative: większy, “bigger.” Here it’s the object of mieć, feminine because kurtkę is understood: Ma pani większą (kurtkę)?",
+      "compare": "The opposite: mniejszą, “a smaller one.”",
+      "patterns": [
+        "comparative",
+        "accusative"
+      ]
+    },
+    "pasuje": {
+      "form": "Pasuje",
+      "lemma": "pasować",
+      "gloss": "to fit, to suit",
+      "tags": "verb · imperfective · present · 3rd person singular",
+      "parts": [
+        [
+          "Pas",
+          "stem"
+        ],
+        [
+          "uje",
+          "3rd sg. ending (-ować verbs: -uje)"
+        ]
+      ],
+      "why": "Like podobać się, pasować has the thing as subject and the person in the dative: (kurtka) pasuje pani, “the jacket fits you.” Verbs in -ować take -uje in the present.",
+      "patterns": [
+        "dative"
+      ]
+    },
+    "pani_dat": {
+      "form": "pani",
+      "lemma": "pani",
+      "gloss": "you (to a woman, formal)",
+      "tags": "formal pronoun · feminine · dative singular",
+      "parts": [
+        [
+          "pani",
+          "same form in the genitive, dative and locative"
+        ]
+      ],
+      "why": "Pani is the person the jacket fits, so it’s dative. The form doesn’t change, but the jacket is the subject of the sentence.",
+      "patterns": [
+        "formal",
+        "dative"
+      ]
+    },
+    "kasiu": {
+      "form": "Kasiu",
+      "lemma": "Kasia",
+      "gloss": "Kasia (name)",
+      "tags": "proper noun · feminine · vocative singular",
+      "parts": [
+        [
+          "Kasi",
+          "stem"
+        ],
+        [
+          "u",
+          "vocative ending (-ia → -iu)"
+        ]
+      ],
+      "why": "Names in -ia have a vocative in -iu: Kasia → Kasiu, Ania → Aniu, Zosia → Zosiu.",
+      "patterns": [
+        "vocative"
+      ]
+    },
+    "podoba": {
+      "form": "podoba",
+      "lemma": "podobać się",
+      "gloss": "to appeal to; podoba mi się, “I like it”",
+      "tags": "verb · imperfective · present · 3rd person singular",
+      "parts": [
+        [
+          "podob",
+          "stem"
+        ],
+        [
+          "a",
+          "3rd sg. ending"
+        ]
+      ],
+      "why": "With podobać się, the thing liked is the subject and the person is in the dative: (kurtka) podoba ci się? “Do you like it?”, literally “does it appeal to you?”",
+      "compare": "With a plural subject: Podobają ci się te buty?",
+      "patterns": [
+        "dative"
+      ]
+    },
+    "ci": {
+      "form": "ci",
+      "lemma": "ty",
+      "gloss": "(to) you",
+      "tags": "pronoun · dative · short form",
+      "parts": [
+        [
+          "ci",
+          "short dative of ty"
+        ]
+      ],
+      "why": "The person who likes something goes in the dative: mi, ci, mu, jej… Ania uses ty with her friend, so it’s ci, not pani.",
+      "patterns": [
+        "dative"
+      ]
+    },
+    "tym": {
+      "form": "tym",
+      "lemma": "ten",
+      "gloss": "this, that",
+      "tags": "demonstrative · masculine · locative singular",
+      "parts": [
+        [
+          "tym",
+          "locative of ten"
+        ]
+      ],
+      "why": "W + locative: w tym kolorze, “in that colour.” Ten and to share the form tym in the locative and the instrumental.",
+      "patterns": [
+        "locative"
+      ]
+    },
+    "kolorze": {
+      "form": "kolorze",
+      "lemma": "kolor",
+      "gloss": "colour",
+      "tags": "noun · masculine inanimate · locative singular",
+      "parts": [
+        [
+          "kolorz",
+          "stem (r → rz before e)"
+        ],
+        [
+          "e",
+          "locative ending"
+        ]
+      ],
+      "why": "Masculine nouns take -e in the locative, softening the consonant before it: kolor → w kolorze, like Piotr → o Piotrze.",
+      "patterns": [
+        "locative"
+      ]
+    },
+    "wygladasz": {
+      "form": "wyglądasz",
+      "lemma": "wyglądać",
+      "gloss": "to look (appear)",
+      "tags": "verb · imperfective · present · 2nd person singular",
+      "parts": [
+        [
+          "wygląd",
+          "stem"
+        ],
+        [
+          "asz",
+          "2nd sg. ending"
+        ]
+      ],
+      "why": "Wyglądać, “to look,” takes an adverb: wyglądasz dobrze, wyglądasz poważniej. English uses an adjective here (“you look serious”).",
+      "patterns": []
+    },
+    "powazniej": {
+      "form": "poważniej",
+      "lemma": "poważnie",
+      "gloss": "more serious(ly)",
+      "tags": "adverb · comparative",
+      "parts": [
+        [
+          "poważni",
+          "stem (poważny, “serious”)"
+        ],
+        [
+          "ej",
+          "comparative adverb ending"
+        ]
+      ],
+      "why": "Comparative adverbs end in -ej: poważnie → poważniej, ładnie → ładniej. Because wyglądać takes an adverb, it’s poważniej, not poważniejsza.",
+      "patterns": [
+        "comparative"
+      ]
+    },
+    "przymierz": {
+      "form": "Przymierz",
+      "lemma": "przymierzyć",
+      "gloss": "try on!",
+      "tags": "verb · perfective · imperative · 2nd person singular",
+      "parts": [
+        [
+          "Przy",
+          "prefix"
+        ],
+        [
+          "mierz",
+          "imperative stem (przymierzą → przymierz)"
+        ]
+      ],
+      "why": "The imperative is przymierzą minus -ą. It’s perfective because Kasia means one specific try. Between friends a plain imperative is perfectly polite.",
+      "patterns": [
+        "imperative"
+      ]
+    },
+    "czerwona": {
+      "form": "czerwoną",
+      "lemma": "czerwony",
+      "gloss": "red",
+      "tags": "adjective · feminine · accusative singular",
+      "parts": [
+        [
+          "czerwon",
+          "stem"
+        ],
+        [
+          "ą",
+          "feminine accusative ending"
+        ]
+      ],
+      "why": "The object of przymierz, agreeing with an understood kurtkę: przymierz czerwoną (kurtkę).",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "weselsza": {
+      "form": "weselsza",
+      "lemma": "wesoły",
+      "gloss": "more cheerful",
+      "tags": "adjective · comparative · feminine · nominative singular",
+      "parts": [
+        [
+          "wesel",
+          "comparative stem (o → e, ł → l)"
+        ],
+        [
+          "sz",
+          "comparative suffix"
+        ],
+        [
+          "a",
+          "feminine ending"
+        ]
+      ],
+      "why": "Wesoły, “cheerful,” makes weselszy: o becomes e and ł becomes l before -szy, as in miły → milszy.",
+      "patterns": [
+        "comparative"
+      ]
+    },
+    "kosztuje": {
+      "form": "kosztuje",
+      "lemma": "kosztować",
+      "gloss": "to cost",
+      "tags": "verb · imperfective · present · 3rd person singular",
+      "parts": [
+        [
+          "koszt",
+          "stem"
+        ],
+        [
+          "uje",
+          "3rd sg. ending (-ować → -uje)"
+        ]
+      ],
+      "why": "Ile kosztuje? “How much is it?” For several items: Ile kosztują? Verbs in -ować drop -owa- and take -uje in the present.",
+      "patterns": []
+    },
+    "czterysta": {
+      "form": "Czterysta",
+      "lemma": "czterysta",
+      "gloss": "four hundred",
+      "tags": "numeral · nominative/accusative",
+      "parts": [
+        [
+          "Czter",
+          "four"
+        ],
+        [
+          "ysta",
+          "“hundreds” (an old plural of sto)"
+        ]
+      ],
+      "why": "The hundreds are sto, dwieście, trzysta, czterysta, then pięćset, sześćset… All take the genitive plural: czterysta złotych.",
+      "patterns": [
+        "numbers"
+      ]
+    },
+    "zlotych": {
+      "form": "złotych",
+      "lemma": "złoty",
+      "gloss": "złoty (currency)",
+      "tags": "adjectival noun · genitive plural",
+      "parts": [
+        [
+          "złot",
+          "stem"
+        ],
+        [
+          "ych",
+          "adjective genitive plural ending"
+        ]
+      ],
+      "why": "Złoty declines like an adjective: jeden złoty, dwa złote, pięć (or czterysta) złotych.",
+      "patterns": [
+        "numbers",
+        "genitive"
+      ]
+    },
+    "procent": {
+      "form": "procent",
+      "lemma": "procent",
+      "gloss": "per cent",
+      "tags": "noun · masculine inanimate · genitive plural",
+      "parts": [
+        [
+          "procent",
+          "genitive plural (same form as the nominative singular)"
+        ]
+      ],
+      "why": "From five up the noun is in the genitive plural, and for procent that happens to look like the singular: pięć procent, dwadzieścia procent.",
+      "patterns": [
+        "numbers",
+        "genitive"
+      ]
+    },
+    "znizki": {
+      "form": "zniżki",
+      "lemma": "zniżka",
+      "gloss": "discount",
+      "tags": "noun · feminine · genitive singular",
+      "parts": [
+        [
+          "zniż",
+          "stem"
+        ],
+        [
+          "k",
+          "noun suffix"
+        ],
+        [
+          "i",
+          "genitive ending"
+        ]
+      ],
+      "why": "Dwadzieścia procent zniżki, “twenty per cent (of) discount”: an amount is followed by the genitive, as in kawałek kiełbasy or szklanka wody.",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "ja": {
+      "form": "ją",
+      "lemma": "ona",
+      "gloss": "her; it (a feminine noun)",
+      "tags": "pronoun · accusative",
+      "parts": [
+        [
+          "ją",
+          "accusative of ona"
+        ]
+      ],
+      "why": "Ją refers back to kurtka, a feminine noun, so “it” is ją. Polish pronouns follow grammatical gender, not whether the thing is alive.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "wezme": {
+      "form": "wezmę",
+      "lemma": "wziąć",
+      "gloss": "to take",
+      "tags": "verb · perfective · non-past (future meaning) · 1st person singular",
+      "parts": [
+        [
+          "wezm",
+          "stem (wziąć: wezmę, weźmiesz)"
+        ],
+        [
+          "ę",
+          "1st sg. ending"
+        ]
+      ],
+      "why": "Wziąć, “to take,” has an irregular non-past: wezmę, weźmiesz, weźmie. To ją wezmę, “then I’ll take it,” is how you decide to buy something.",
+      "compare": "Imperfective: biorę, “I take, I’m taking.”",
+      "patterns": [
+        "future"
+      ]
+    }
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "model": "wieksza",
+      "prompt": "Ask: “Do you have a smaller one?” Ma pani ___?",
+      "answer": [
+        "mniej",
+        "sz",
+        "ą"
+      ],
+      "tiles": [
+        "mniej",
+        "więk",
+        "mał",
+        "sz",
+        "ą",
+        "a"
+      ],
+      "explain": "Mały has an irregular comparative, mniejszy. Feminine accusative: mniej + sz + ą.",
+      "hint": "Większą means “a bigger one.” Mały is irregular, like duży."
+    },
+    {
+      "id": "e2",
+      "model": "podoba",
+      "prompt": "Ask a friend about some shoes: “Do you like them?” ___ ci się?",
+      "answer": [
+        "podob",
+        "ają"
+      ],
+      "tiles": [
+        "podob",
+        "a",
+        "ają",
+        "asz"
+      ],
+      "explain": "Buty is plural, so the verb is plural: podob + ają.",
+      "hint": "With podobać się, the thing liked is the subject. How many shoes are there?"
+    },
+    {
+      "id": "e3",
+      "model": "powazniej",
+      "prompt": "Say: “In red you look more cheerful.” W czerwonym wyglądasz ___.",
+      "answer": [
+        "wesel",
+        "ej"
+      ],
+      "tiles": [
+        "wesel",
+        "weseli",
+        "wesoł",
+        "ej",
+        "sza"
+      ],
+      "explain": "Comparative adverbs end in -ej: wesoło → weselej. Wyglądać takes an adverb, so not weselsza.",
+      "hint": "Look at poważniej in Kasia’s line."
+    },
+    {
+      "id": "e4",
+      "model": "przymierz",
+      "prompt": "Tell two friends: “Try on the red ones.” ___ czerwone.",
+      "answer": [
+        "przy",
+        "mierz",
+        "cie"
+      ],
+      "tiles": [
+        "przy",
+        "mierz",
+        "cie",
+        "my",
+        "ą"
+      ],
+      "explain": "Przymierz + -cie, the ending for several people: przymierzcie.",
+      "hint": "-my means “let’s.” Which ending tells a group what to do?"
+    },
+    {
+      "id": "e5",
+      "model": "czterysta",
+      "prompt": "Say the price: “three hundred złoty.” ___ złotych.",
+      "answer": [
+        "trz",
+        "ysta"
+      ],
+      "tiles": [
+        "trz",
+        "trzy",
+        "czter",
+        "ysta",
+        "set"
+      ],
+      "explain": "Trzysta is trz + ysta, like czterysta. From five hundred on, the hundreds end in -set: pięćset.",
+      "hint": "Compare czterysta in the shop assistant’s line."
+    }
+  ]
+}
