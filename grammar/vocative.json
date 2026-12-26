@@ -1,0 +1,153 @@
+{
+  "id": "vocative",
+  "title": "The vocative",
+  "titlePl": "Wołacz",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "The vocative is the form for calling or addressing someone: *Dzień dobry, pani Krystyno!*, *Mamo, rosół pachnie jak zawsze.* It isn’t part of a sentence’s structure, so it has no question word. It’s the case for names, family terms and titles."
+    },
+    {
+      "type": "p",
+      "text": "Russian has largely lost its vocative. In Polish it’s in everyday use. With *pan* and *pani* it’s required: *pani Krystyno!*, never *pani Krystyna!*"
+    },
+    {
+      "type": "h",
+      "text": "Feminine"
+    },
+    {
+      "type": "table",
+      "head": [
+        "nominative",
+        "vocative",
+        "rule"
+      ],
+      "rows": [
+        [
+          "*mama, Krystyna, Anna*",
+          "*mamo, Krystyno, Anno*",
+          "*-a → -o*"
+        ],
+        [
+          "*Ania, Zosia, ciocia, babcia*",
+          "*Aniu, Zosiu, ciociu, babciu*",
+          "soft *-ia → -iu*"
+        ],
+        [
+          "*pani*",
+          "*pani*",
+          "no change"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The *-iu* forms cover nearly all diminutive names (*Kasiu, Basiu, Gosiu*), which is why they turn up so often among family and friends."
+    },
+    {
+      "type": "h",
+      "text": "Masculine"
+    },
+    {
+      "type": "p",
+      "text": "Masculine nouns mostly take the same ending as the locative: *-e*, with the same consonant change, or *-u* after *k*, *g*, *ch* and soft consonants. The one everyday exception is *pan*: locative *panu*, vocative *panie*."
+    },
+    {
+      "type": "table",
+      "head": [
+        "nominative",
+        "vocative",
+        "rule"
+      ],
+      "rows": [
+        [
+          "*Adam, profesor, doktor*",
+          "*Adamie, profesorze, doktorze*",
+          "*-e* + stem change"
+        ],
+        [
+          "*Paweł, Piotr, pan*",
+          "*Pawle, Piotrze, panie*",
+          "*-e* + stem change"
+        ],
+        [
+          "*Tomek, Marek, dziadek*",
+          "*Tomku, Marku, dziadku*",
+          "*-u*"
+        ],
+        [
+          "*syn*",
+          "*synu*",
+          "*-u*, as in the locative"
+        ],
+        [
+          "*tata, kolega*",
+          "*tato, kolego*",
+          "*-a → -o*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Three old exceptions survive: *ojciec → ojcze*, *chłopiec → chłopcze* and *Bóg → Boże*, which lives on in the exclamation *O Boże!*"
+    },
+    {
+      "type": "h",
+      "text": "Neuter, plural and adjectives"
+    },
+    {
+      "type": "p",
+      "text": "Neuter nouns and all plurals use the nominative form: *dziecko!*, *Tylko zostawcie jej trochę, chłopcy!* Adjectives also stay in the nominative, while the noun next to them takes the vocative: *droga Kasiu*, *kochana babciu*, *szanowny panie*."
+    },
+    {
+      "type": "h",
+      "text": "Pan, pani and titles"
+    },
+    {
+      "type": "p",
+      "text": "With *pan* and *pani*, the vocative is required, and the first name takes it too: *panie Tomku*, *pani Zosiu*. *Pani* has the same form in the nominative and the vocative, but the name after it changes."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Dzień dobry, panie Tomku.",
+          "en": "Good morning, Tomek."
+        },
+        {
+          "pl": "Dziękuję, pani Zosiu, ale zostawię miejsce na drugie danie.",
+          "en": "Thank you, Mrs. Zosia, but I’ll save room for the main course."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Titles follow the same pattern: *panie profesorze*, *panie doktorze*, *panie dyrektorze*. Most titles have no feminine ending, so with a woman the title stays as it is: *Pani profesor*, *pani doktor*. Surnames are less common in direct address. A title, or *pan*/*pani* with the first name, is the usual choice."
+    },
+    {
+      "type": "p",
+      "text": "Letters open with the vocative too: *Szanowna Pani Profesor*, *Szanowny Panie*, *Droga Kasiu*."
+    },
+    {
+      "type": "h",
+      "text": "Tomek or Tomku?"
+    },
+    {
+      "type": "p",
+      "text": "In everyday speech, many people address friends and relatives with the nominative of a full name. At the family dinner, Uncle Jurek says *Tomek, podaj mi sól* and Aunt Basia says *Ania, przynieś ziemniaki*. That’s normal among peers. The vocative sounds warmer or more careful, which is why Babcia says *Tomku, nałożyć ci jeszcze zupy?* Both are correct. Diminutives (*Aniu, Kasiu*) and family terms (*mamo, ciociu, babciu*) always take the vocative."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Mamo, rosół pachnie jak zawsze. Tomek, podaj mi sól, proszę.",
+          "en": "Mum, the broth smells just like it always does. Tomek, pass me the salt, please."
+        },
+        {
+          "pl": "Tomku, nałożyć ci jeszcze zupy? Jesteś taki chudy!",
+          "en": "Tomek, can I give you some more soup? You’re so thin!"
+        }
+      ]
+    }
+  ]
+}

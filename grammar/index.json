@@ -110,9 +110,16 @@
     },
     {
       "id": "vocative",
-      "status": "planned",
+      "status": "ready",
       "title": "The vocative",
-      "titlePl": "Wołacz"
+      "titlePl": "Wołacz",
+      "summary": "Addressing people: mamo, Aniu, panie Tomku, pani profesor. Feminine and masculine endings, titles, letters, and when the nominative is used instead.",
+      "match": {
+        "tags": "\\bvocative\\b",
+        "patterns": [
+          "vocative"
+        ]
+      }
     },
     {
       "id": "formal-address",
