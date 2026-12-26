@@ -80,5 +80,7 @@
     })
     .catch(function () { wbox.replaceChildren(h("p", { class: "muted" }, "Could not load the word lists.")); });
 
+  if (!isInstalled()) document.getElementById("install-tip").hidden = false;
+
   document.getElementById("footer").replaceWith(siteFooter());
 })();

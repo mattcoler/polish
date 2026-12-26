@@ -294,3 +294,12 @@ details > summary::-webkit-details-marker { display: none; }
 .lx-links { font-size: 13px; padding-top: 6px; border-top: 1px solid var(--line-soft); }
 .lx-links a { font-family: var(--serif); font-weight: 600; }
 @media (max-width: 600px) { .lx-h { font-size: 30px; } }
+
+/* "Use it as an app" note on the home page */
+.install-tip { padding: 18px 20px; border: 2px solid #111; border-left: 8px solid var(--accent); background: #fff; }
+.install-tip h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: 26px; margin: 0 0 6px; }
+.install-tip p { margin: 0; font-size: 15px; line-height: 1.55; }
+/* Installed app: keep content clear of the iPhone notch and home bar */
+@supports (padding: env(safe-area-inset-top)) {
+  .wrap { padding-top: max(32px, env(safe-area-inset-top)); padding-bottom: max(64px, env(safe-area-inset-bottom)); }
+}

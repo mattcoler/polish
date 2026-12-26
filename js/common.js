@@ -78,3 +78,16 @@ function grammarTopicsFor(word, topics) {
     return byTags || byPattern;
   });
 }
+
+// Offline support and "Add to Home Screen" (see sw.js).
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").catch(function () { /* offline support is optional */ });
+  });
+}
+
+// True when the site runs as an installed app rather than in a browser tab.
+function isInstalled() {
+  return window.navigator.standalone === true ||
+    (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+}
