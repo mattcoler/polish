@@ -1,0 +1,1023 @@
+{
+  "id": "around-3-z-przesiadka-w-warszawie",
+  "unit": "Getting around",
+  "level": 3,
+  "cefr": "B1–B2",
+  "title": "Z przesiadką w Warszawie",
+  "titleEn": "Changing trains in Warsaw",
+  "focus": "prefixed motion verbs, timetable times, and instructions",
+  "defaultWord": "przesiadke",
+  "patterns": {
+    "determinate": "Jechać: one direction, under way now",
+    "prefix": "Motion prefixes: od- (away), przy- (arrival), w- (into), wy- (out)",
+    "future": "Perfective non-past = future",
+    "accusative": "Accusative case",
+    "genitive": "Genitive case",
+    "locative": "Locative case",
+    "instrumental": "Instrumental case",
+    "dative": "Dative of the person who feels: chce mi się",
+    "numbers": "Numbers and clock times",
+    "comparative": "Comparative and superlative",
+    "imperative": "Imperative",
+    "formal": "Formal you: pan / pani + 3rd person verb",
+    "speaker": "Gender follows the speaker"
+  },
+  "lines": [
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Dzień dobry, poproszę|poprosze bilet|bilet do Gdańska|gdanska na najbliższy|najblizszy pociąg|pociag.",
+      "en": "Good morning, a ticket to Gdańsk for the next train, please."
+    },
+    {
+      "speaker": "Kasjerka",
+      "gender": "f",
+      "pl": "Najbliższy|najblizszy2 odjeżdża|odjezdza o dziesiątej|dziesiatej piętnaście, ale ma przesiadkę|przesiadke w Warszawie|warszawie. Bezpośredni|bezposredni jest dopiero|dopiero o dwunastej.",
+      "en": "The next one leaves at 10:15, but it has a change in Warsaw. The direct one isn’t until twelve."
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "To wolę|wole z przesiadką|przesiadka, nie chce|chce mi|mi się tak długo czekać. Ile mam czasu|czasu na przesiadkę|przesiadke2?",
+      "en": "Then I’d rather change trains, I can’t be bothered to wait that long. How much time do I have to change?"
+    },
+    {
+      "speaker": "Kasjerka",
+      "gender": "f",
+      "pl": "Dwadzieścia|dwadziescia minut|minut. Przyjeżdża|przyjezdza pani do Gdańska o szesnastej|szesnastej czterdzieści. Peron trzeci|trzeci.",
+      "en": "Twenty minutes. You arrive in Gdańsk at 16:40. Platform three."
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Marek? Jadę|jade do ciebie|ciebie! Wsiadłam|wsiadlam do pociągu|pociagu, ale mamy opóźnienie|opoznienie.",
+      "en": "Marek? I’m on my way to you! I’m on the train, but we’re running late."
+    },
+    {
+      "speaker": "Marek",
+      "gender": "m",
+      "pl": "Nic nie szkodzi. Wyjdę|wyjde po ciebie na dworzec|dworzec. Napisz|napisz, kiedy będziesz wjeżdżać|wjezdzac do Gdańska.",
+      "en": "No problem. I’ll come and meet you at the station. Text me when you’re coming into Gdańsk."
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Dobrze. Tylko nie czekaj|czekaj na peronie|peronie, jeśli będzie zimno. Spotkajmy|spotkajmy się w hali|hali.",
+      "en": "OK. Just don’t wait on the platform if it’s cold. Let’s meet in the main hall."
+    },
+    {
+      "speaker": "Marek",
+      "gender": "m",
+      "pl": "Dobra. A jak się spóźnisz|spoznisz na przesiadkę|przesiadke3, dzwoń|dzwon od razu!",
+      "en": "Right. And if you miss your connection, call me straight away!"
+    }
+  ],
+  "words": {
+    "poprosze": {
+      "form": "poproszę",
+      "lemma": "poprosić",
+      "gloss": "to ask for (politely)",
+      "tags": "verb · perfective · non-past (future meaning) · 1st person singular",
+      "parts": [
+        [
+          "po",
+          "perfective prefix"
+        ],
+        [
+          "prosz",
+          "stem (s → sz before ę)"
+        ],
+        [
+          "ę",
+          "1st sg. ending"
+        ]
+      ],
+      "why": "The standard polite way to buy or order: poproszę + accusative. It’s formally a future, but it works as a request in the present, just as in Poproszę dwa kilo ziemniaków.",
+      "patterns": [
+        "future"
+      ]
+    },
+    "bilet": {
+      "form": "bilet",
+      "lemma": "bilet",
+      "gloss": "ticket",
+      "tags": "noun · masculine inanimate · accusative singular",
+      "parts": [
+        [
+          "bilet",
+          "stem; no ending (accusative = nominative for inanimate masculines)"
+        ]
+      ],
+      "why": "Poproszę takes the accusative. For inanimate masculine nouns the accusative is the same as the nominative.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "gdanska": {
+      "form": "Gdańska",
+      "lemma": "Gdańsk",
+      "gloss": "Gdańsk",
+      "tags": "proper noun · masculine inanimate · genitive singular",
+      "parts": [
+        [
+          "Gdańsk",
+          "stem"
+        ],
+        [
+          "a",
+          "genitive ending"
+        ]
+      ],
+      "why": "Do + genitive gives the destination: do Gdańska, do Krakowa, do Warszawy. Town names in -sk take -a in the genitive.",
+      "compare": "Location: w Gdańsku (locative).",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "najblizszy": {
+      "form": "najbliższy",
+      "lemma": "bliski",
+      "gloss": "nearest; for trains and buses, “the next”",
+      "tags": "adjective · superlative · masculine · accusative singular",
+      "parts": [
+        [
+          "naj",
+          "superlative prefix"
+        ],
+        [
+          "bliż",
+          "comparative stem (blisk- → bliż-)"
+        ],
+        [
+          "szy",
+          "comparative suffix"
+        ]
+      ],
+      "why": "A ticket na pociąg, “for a train,” uses na + accusative; pociąg is inanimate, so the adjective looks like the nominative. Bliski drops its -k- and s becomes ż before -szy: bliższy, najbliższy.",
+      "compare": "Comparative: bliższy, “nearer.”",
+      "patterns": [
+        "comparative",
+        "accusative"
+      ]
+    },
+    "pociag": {
+      "form": "pociąg",
+      "lemma": "pociąg",
+      "gloss": "train",
+      "tags": "noun · masculine inanimate · accusative singular",
+      "parts": [
+        [
+          "pociąg",
+          "stem; no ending (accusative = nominative)"
+        ]
+      ],
+      "why": "Bilet na pociąg: na + accusative for what a ticket is for. Compare do pociągu in line 5, “onto the train,” with the genitive.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "najblizszy2": {
+      "form": "Najbliższy",
+      "lemma": "bliski",
+      "gloss": "the next (one)",
+      "tags": "adjective · superlative · masculine · nominative singular",
+      "parts": [
+        [
+          "Naj",
+          "superlative prefix"
+        ],
+        [
+          "bliż",
+          "comparative stem"
+        ],
+        [
+          "szy",
+          "comparative suffix"
+        ]
+      ],
+      "why": "Used here without its noun: najbliższy (pociąg), “the next one.” Polish often leaves out a noun that’s clear from context and keeps the adjective, as with bezpośredni in the same line.",
+      "patterns": [
+        "comparative"
+      ]
+    },
+    "odjezdza": {
+      "form": "odjeżdża",
+      "lemma": "odjeżdżać",
+      "gloss": "to leave, depart (by vehicle)",
+      "tags": "verb · imperfective · present · 3rd person singular",
+      "parts": [
+        [
+          "od",
+          "prefix: away"
+        ],
+        [
+          "jeżdża",
+          "stem (-jeżdżać, the prefixed form of jeździć)"
+        ]
+      ],
+      "why": "Od- means “away from.” After a prefix, jeździć becomes -jeżdżać, the imperfective partner of odjechać. Timetables use the imperfective present for scheduled departures: Pociąg odjeżdża o 10.15.",
+      "compare": "Perfective: Pociąg już odjechał, “the train has left.”",
+      "patterns": [
+        "prefix"
+      ]
+    },
+    "dziesiatej": {
+      "form": "dziesiątej",
+      "lemma": "dziesiąty",
+      "gloss": "tenth; o dziesiątej, “at ten”",
+      "tags": "ordinal numeral · feminine · locative singular",
+      "parts": [
+        [
+          "dziesiąt",
+          "stem"
+        ],
+        [
+          "ej",
+          "feminine locative ending"
+        ]
+      ],
+      "why": "Clock times use o + the locative of the feminine ordinal, agreeing with an understood godzina. The minutes follow as a plain number: o dziesiątej piętnaście, “at 10:15.”",
+      "patterns": [
+        "numbers"
+      ]
+    },
+    "przesiadke": {
+      "form": "przesiadkę",
+      "lemma": "przesiadka",
+      "gloss": "change (of trains), connection",
+      "tags": "noun · feminine · accusative singular",
+      "parts": [
+        [
+          "prze",
+          "prefix: across, over"
+        ],
+        [
+          "siad",
+          "root of siadać, “to sit down”"
+        ],
+        [
+          "k",
+          "noun suffix"
+        ],
+        [
+          "ę",
+          "accusative ending"
+        ]
+      ],
+      "why": "Mieć takes the accusative: ma przesiadkę, “it has a change.” The noun goes with the verb przesiadać się, “to change (trains),” literally “to sit over” from one seat to another.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "warszawie": {
+      "form": "Warszawie",
+      "lemma": "Warszawa",
+      "gloss": "Warsaw",
+      "tags": "proper noun · feminine · locative singular",
+      "parts": [
+        [
+          "Warszaw",
+          "stem"
+        ],
+        [
+          "ie",
+          "locative ending (w softens before e, spelled -wie)"
+        ]
+      ],
+      "why": "W + locative for where something happens. Feminine nouns in -a take -e in the locative and soften the consonant before it: Warszawa → w Warszawie.",
+      "compare": "Direction: do Warszawy (genitive).",
+      "patterns": [
+        "locative"
+      ]
+    },
+    "bezposredni": {
+      "form": "Bezpośredni",
+      "lemma": "bezpośredni",
+      "gloss": "direct",
+      "tags": "adjective · masculine · nominative singular",
+      "parts": [
+        [
+          "Bez",
+          "prefix: without"
+        ],
+        [
+          "pośredn",
+          "stem (pośredni, “intermediate”)"
+        ],
+        [
+          "i",
+          "soft-stem adjective ending"
+        ]
+      ],
+      "why": "Literally “without an intermediary.” It’s a soft-stem adjective, so the masculine ends in -i, not -y. Again the noun pociąg is understood.",
+      "patterns": []
+    },
+    "dopiero": {
+      "form": "dopiero",
+      "lemma": "dopiero",
+      "gloss": "only, not until",
+      "tags": "adverb · invariable",
+      "parts": [
+        [
+          "dopiero",
+          "invariable"
+        ]
+      ],
+      "why": "Dopiero marks something as later than expected: dopiero o dwunastej, “not until twelve.” Już, “already,” does the opposite.",
+      "patterns": []
+    },
+    "wole": {
+      "form": "wolę",
+      "lemma": "woleć",
+      "gloss": "to prefer",
+      "tags": "verb · imperfective · present · 1st person singular",
+      "parts": [
+        [
+          "wol",
+          "stem"
+        ],
+        [
+          "ę",
+          "1st sg. ending"
+        ]
+      ],
+      "why": "Woleć conjugates like widzieć: wolę, wolisz, woli. It takes a noun in the accusative or an infinitive: wolę kawę, wolę iść pieszo.",
+      "patterns": []
+    },
+    "przesiadka": {
+      "form": "przesiadką",
+      "lemma": "przesiadka",
+      "gloss": "change (of trains)",
+      "tags": "noun · feminine · instrumental singular",
+      "parts": [
+        [
+          "prze",
+          "prefix"
+        ],
+        [
+          "siad",
+          "root"
+        ],
+        [
+          "k",
+          "noun suffix"
+        ],
+        [
+          "ą",
+          "instrumental ending"
+        ]
+      ],
+      "why": "Z + instrumental means “with”: z przesiadką, “with a change.” With the genitive, z means “from”: z Gdańska.",
+      "patterns": [
+        "instrumental"
+      ]
+    },
+    "chce": {
+      "form": "chce",
+      "lemma": "chcieć",
+      "gloss": "to want; chce mi się, “I feel like”",
+      "tags": "verb · imperfective · present · 3rd person singular · impersonal use",
+      "parts": [
+        [
+          "chc",
+          "stem"
+        ],
+        [
+          "e",
+          "3rd sg. ending"
+        ]
+      ],
+      "why": "Chce mi się, literally “it wants itself to me,” means “I feel like (doing something).” The verb is always third person singular with się, and the person goes in the dative. It’s most common in the negative: nie chce mi się, “I can’t be bothered.”",
+      "patterns": [
+        "dative"
+      ]
+    },
+    "mi": {
+      "form": "mi",
+      "lemma": "ja",
+      "gloss": "(to) me",
+      "tags": "pronoun · dative · short form",
+      "parts": [
+        [
+          "mi",
+          "short dative of ja"
+        ]
+      ],
+      "why": "The person who feels is in the dative: mi, ci, mu, jej, nam… The short form is the default; mnie would add emphasis.",
+      "patterns": [
+        "dative"
+      ]
+    },
+    "czasu": {
+      "form": "czasu",
+      "lemma": "czas",
+      "gloss": "time",
+      "tags": "noun · masculine inanimate · genitive singular",
+      "parts": [
+        [
+          "czas",
+          "stem"
+        ],
+        [
+          "u",
+          "genitive ending"
+        ]
+      ],
+      "why": "Ile, “how much, how many,” takes the genitive: ile czasu, ile pieniędzy, ile osób. Many inanimate masculine nouns take -u in the genitive.",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "przesiadke2": {
+      "form": "przesiadkę",
+      "lemma": "przesiadka",
+      "gloss": "change (of trains)",
+      "tags": "noun · feminine · accusative singular",
+      "parts": [
+        [
+          "prze",
+          "prefix"
+        ],
+        [
+          "siad",
+          "root"
+        ],
+        [
+          "k",
+          "noun suffix"
+        ],
+        [
+          "ę",
+          "accusative ending"
+        ]
+      ],
+      "why": "Na + accusative for what time is meant for: czas na przesiadkę, “time for the change,” like miejsce na drugie danie.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "dwadziescia": {
+      "form": "Dwadzieścia",
+      "lemma": "dwadzieścia",
+      "gloss": "twenty",
+      "tags": "numeral · nominative/accusative",
+      "parts": [
+        [
+          "Dwa",
+          "two"
+        ],
+        [
+          "dzieścia",
+          "“tens” (from an old dual of dziesięć)"
+        ]
+      ],
+      "why": "From five up, including the tens, the noun is in the genitive plural: dwadzieścia minut. For numbers ending in 2–4 it would be nominative: dwadzieścia dwie minuty.",
+      "patterns": [
+        "numbers"
+      ]
+    },
+    "minut": {
+      "form": "minut",
+      "lemma": "minuta",
+      "gloss": "minute",
+      "tags": "noun · feminine · genitive plural",
+      "parts": [
+        [
+          "minut",
+          "stem; no ending in the genitive plural"
+        ]
+      ],
+      "why": "Feminine nouns in -a often have no ending in the genitive plural: minuta → minut, godzina → godzin.",
+      "patterns": [
+        "numbers",
+        "genitive"
+      ]
+    },
+    "przyjezdza": {
+      "form": "Przyjeżdża",
+      "lemma": "przyjeżdżać",
+      "gloss": "to arrive (by vehicle)",
+      "tags": "verb · imperfective · present · 3rd person singular",
+      "parts": [
+        [
+          "Przy",
+          "prefix: arrival"
+        ],
+        [
+          "jeżdża",
+          "stem"
+        ]
+      ],
+      "why": "Przy- marks arrival. Like odjeżdża, it’s the imperfective present used for timetables. The subject is pani, so the verb is third person: this is formal “you.”",
+      "compare": "Perfective: przyjadę, “I’ll arrive”; on foot: przychodzi.",
+      "patterns": [
+        "prefix",
+        "formal"
+      ]
+    },
+    "szesnastej": {
+      "form": "szesnastej",
+      "lemma": "szesnasty",
+      "gloss": "sixteenth; o szesnastej, “at 16:00”",
+      "tags": "ordinal numeral · feminine · locative singular",
+      "parts": [
+        [
+          "szesnast",
+          "stem"
+        ],
+        [
+          "ej",
+          "feminine locative ending"
+        ]
+      ],
+      "why": "Timetables use the 24-hour clock: o szesnastej czterdzieści, “at 16:40.” In conversation people often say o czwartej czterdzieści.",
+      "patterns": [
+        "numbers"
+      ]
+    },
+    "trzeci": {
+      "form": "trzeci",
+      "lemma": "trzeci",
+      "gloss": "third",
+      "tags": "ordinal numeral · masculine · nominative singular",
+      "parts": [
+        [
+          "trzec",
+          "stem"
+        ],
+        [
+          "i",
+          "soft-stem adjective ending"
+        ]
+      ],
+      "why": "Platform numbers are ordinals placed after the noun: peron trzeci, “platform three,” like tor drugi, “track two.” The ordinal of trzy is irregular: trzeci.",
+      "patterns": [
+        "numbers"
+      ]
+    },
+    "jade": {
+      "form": "Jadę",
+      "lemma": "jechać",
+      "gloss": "to go (by vehicle)",
+      "tags": "verb · imperfective · determinate · present · 1st person singular",
+      "parts": [
+        [
+          "Jad",
+          "stem (jech- becomes jad- in the present)"
+        ],
+        [
+          "ę",
+          "1st sg. ending"
+        ]
+      ],
+      "why": "Ania is on a train going in one direction, so it’s the determinate jechać. Jadę do ciebie, “I’m coming to you,” uses do + genitive for a person’s home.",
+      "compare": "Indeterminate: jeżdżę do ciebie co tydzień, “I come to you every week.”",
+      "patterns": [
+        "determinate"
+      ]
+    },
+    "ciebie": {
+      "form": "ciebie",
+      "lemma": "ty",
+      "gloss": "you",
+      "tags": "pronoun · genitive · long form",
+      "parts": [
+        [
+          "ciebie",
+          "genitive of ty"
+        ]
+      ],
+      "why": "After a preposition the long form is required: do ciebie, dla ciebie, po ciebie. The short form cię can’t follow a preposition.",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "wsiadlam": {
+      "form": "Wsiadłam",
+      "lemma": "wsiąść",
+      "gloss": "to get on, board",
+      "tags": "verb · perfective · past · 1st person singular · feminine",
+      "parts": [
+        [
+          "W",
+          "prefix: into"
+        ],
+        [
+          "siad",
+          "past stem (wsiąść, wsiadł-)"
+        ],
+        [
+          "ł",
+          "past suffix -ł- (l-participle)"
+        ],
+        [
+          "a",
+          "agreement: feminine"
+        ],
+        [
+          "m",
+          "person marker: I"
+        ]
+      ],
+      "why": "W- means “into”: wsiąść do pociągu, “to get on the train,” with do + genitive. Its opposite is wysiąść z pociągu, “to get off.” The infinitive wsiąść and the past wsiadłam look different because the stem siad- changes in the infinitive.",
+      "you": {
+        "m": "You would say: wsiadłem.",
+        "f": "You would say: wsiadłam, as Ania does."
+      },
+      "patterns": [
+        "prefix",
+        "speaker"
+      ]
+    },
+    "pociagu": {
+      "form": "pociągu",
+      "lemma": "pociąg",
+      "gloss": "train",
+      "tags": "noun · masculine inanimate · genitive singular",
+      "parts": [
+        [
+          "pociąg",
+          "stem"
+        ],
+        [
+          "u",
+          "genitive ending"
+        ]
+      ],
+      "why": "Do + genitive: wsiąść do pociągu, “get on the train.” Compare na pociąg in line 1.",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "opoznienie": {
+      "form": "opóźnienie",
+      "lemma": "opóźnienie",
+      "gloss": "delay",
+      "tags": "noun · neuter · accusative singular",
+      "parts": [
+        [
+          "o",
+          "prefix"
+        ],
+        [
+          "późn",
+          "root (późno, “late”)"
+        ],
+        [
+          "ieni",
+          "verbal noun suffix"
+        ],
+        [
+          "e",
+          "neuter ending"
+        ]
+      ],
+      "why": "Mamy opóźnienie, literally “we have a delay,” is how Poles say a train is late. The noun comes from opóźnić, “to delay,” which contains późno, “late.”",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "wyjde": {
+      "form": "Wyjdę",
+      "lemma": "wyjść",
+      "gloss": "to go out; wyjść po kogoś, “to go and meet someone”",
+      "tags": "verb · perfective · non-past (future meaning) · 1st person singular",
+      "parts": [
+        [
+          "Wy",
+          "prefix: out"
+        ],
+        [
+          "jd",
+          "root of iść (id- becomes jd- after a prefix)"
+        ],
+        [
+          "ę",
+          "1st sg. ending"
+        ]
+      ],
+      "why": "Wyjść po kogoś, “to go out for someone,” means meeting them when they arrive: wyjdę po ciebie na dworzec, “I’ll come and meet you at the station.” Po + accusative here means “to fetch.”",
+      "compare": "By car: wyjadę po ciebie.",
+      "patterns": [
+        "prefix",
+        "future"
+      ]
+    },
+    "dworzec": {
+      "form": "dworzec",
+      "lemma": "dworzec",
+      "gloss": "(railway) station",
+      "tags": "noun · masculine inanimate · accusative singular",
+      "parts": [
+        [
+          "dworzec",
+          "stem; no ending (accusative = nominative)"
+        ]
+      ],
+      "why": "Na + accusative for going to some places: na dworzec, na peron, na pocztę. For being there it’s na + locative: na dworcu.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "napisz": {
+      "form": "Napisz",
+      "lemma": "napisać",
+      "gloss": "to write; here, to text",
+      "tags": "verb · perfective · imperative · 2nd person singular",
+      "parts": [
+        [
+          "Na",
+          "perfective prefix"
+        ],
+        [
+          "pisz",
+          "imperative stem (napiszą → napisz)"
+        ]
+      ],
+      "why": "The imperative comes from the third person plural napiszą minus -ą. It’s perfective because it’s one specific action. Napisać is the everyday word for sending a text or a message.",
+      "patterns": [
+        "imperative"
+      ]
+    },
+    "wjezdzac": {
+      "form": "wjeżdżać",
+      "lemma": "wjeżdżać",
+      "gloss": "to come into (a town, a station) by vehicle",
+      "tags": "verb · imperfective · infinitive (future with będziesz)",
+      "parts": [
+        [
+          "w",
+          "prefix: into"
+        ],
+        [
+          "jeżdża",
+          "stem"
+        ],
+        [
+          "ć",
+          "infinitive ending"
+        ]
+      ],
+      "why": "Będziesz wjeżdżać is the imperfective future, because Marek means the time while the train is pulling in. The perfective wjedziesz would mean the moment of arrival.",
+      "patterns": [
+        "prefix",
+        "future"
+      ]
+    },
+    "czekaj": {
+      "form": "czekaj",
+      "lemma": "czekać",
+      "gloss": "to wait",
+      "tags": "verb · imperfective · imperative · 2nd person singular",
+      "parts": [
+        [
+          "czekaj",
+          "imperative stem (czekają → czekaj)"
+        ]
+      ],
+      "why": "Negative commands use the imperfective: nie czekaj, “don’t wait.” Here na peronie is a location. With the accusative, czekać na means “wait for”: czekam na ciebie.",
+      "patterns": [
+        "imperative"
+      ]
+    },
+    "peronie": {
+      "form": "peronie",
+      "lemma": "peron",
+      "gloss": "platform",
+      "tags": "noun · masculine inanimate · locative singular",
+      "parts": [
+        [
+          "peron",
+          "stem"
+        ],
+        [
+          "ie",
+          "locative ending (n softens before e, spelled -nie)"
+        ]
+      ],
+      "why": "Na + locative for location: na peronie, “on the platform.” For going there it’s the accusative: na peron.",
+      "patterns": [
+        "locative"
+      ]
+    },
+    "spotkajmy": {
+      "form": "Spotkajmy",
+      "lemma": "spotkać się",
+      "gloss": "to meet",
+      "tags": "verb · perfective · imperative · 1st person plural",
+      "parts": [
+        [
+          "Spotkaj",
+          "imperative stem (spotkają → spotkaj)"
+        ],
+        [
+          "my",
+          "“let’s” ending"
+        ]
+      ],
+      "why": "The -my form of the imperative means “let’s”: spotkajmy się, “let’s meet.” Spotkać się takes się because meeting is mutual.",
+      "patterns": [
+        "imperative"
+      ]
+    },
+    "hali": {
+      "form": "hali",
+      "lemma": "hala",
+      "gloss": "hall; here, the station’s main hall",
+      "tags": "noun · feminine · locative singular",
+      "parts": [
+        [
+          "hal",
+          "stem"
+        ],
+        [
+          "i",
+          "locative ending after l"
+        ]
+      ],
+      "why": "W + locative. Feminine nouns whose stem ends in l take -i in the locative: hala → w hali, sala → w sali.",
+      "patterns": [
+        "locative"
+      ]
+    },
+    "spoznisz": {
+      "form": "spóźnisz",
+      "lemma": "spóźnić się",
+      "gloss": "to be late; spóźnić się na coś, “to miss something”",
+      "tags": "verb · perfective · non-past (future meaning) · 2nd person singular",
+      "parts": [
+        [
+          "s",
+          "perfective prefix"
+        ],
+        [
+          "późn",
+          "root (późno, “late”)"
+        ],
+        [
+          "isz",
+          "2nd sg. ending"
+        ]
+      ],
+      "why": "Jak is colloquial for “if,” and here it takes the future: jak się spóźnisz, “if you’re late for.” Spóźnić się na pociąg, literally “to be late for the train,” is how Polish says “to miss the train.”",
+      "patterns": [
+        "future"
+      ]
+    },
+    "przesiadke3": {
+      "form": "przesiadkę",
+      "lemma": "przesiadka",
+      "gloss": "connection",
+      "tags": "noun · feminine · accusative singular",
+      "parts": [
+        [
+          "prze",
+          "prefix"
+        ],
+        [
+          "siad",
+          "root"
+        ],
+        [
+          "k",
+          "noun suffix"
+        ],
+        [
+          "ę",
+          "accusative ending"
+        ]
+      ],
+      "why": "Spóźnić się na + accusative: late for something. This dialogue uses przesiadka three ways: ma przesiadkę (acc.), z przesiadką (instr.) and na przesiadkę (acc.).",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "dzwon": {
+      "form": "dzwoń",
+      "lemma": "dzwonić",
+      "gloss": "to call, ring",
+      "tags": "verb · imperfective · imperative · 2nd person singular",
+      "parts": [
+        [
+          "dzwoń",
+          "imperative stem (dzwonią → dzwoń)"
+        ]
+      ],
+      "why": "The imperfective suits a standing instruction: if that happens, call. A soft consonant at the end of a word takes an accent: dzwonią → dzwoń.",
+      "compare": "Perfective, for one specific call: Zadzwoń do mnie jutro.",
+      "patterns": [
+        "imperative"
+      ]
+    }
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "model": "odjezdza",
+      "prompt": "Say: “The train arrives at platform two.” Pociąg ___ na peron drugi.",
+      "answer": [
+        "przy",
+        "jeżdża"
+      ],
+      "tiles": [
+        "od",
+        "przy",
+        "w",
+        "jeżdża",
+        "jedzie"
+      ],
+      "explain": "Przy- marks arrival: przy + jeżdża. Like odjeżdża, it’s the imperfective present used for timetables.",
+      "hint": "Odjeżdża means “leaves.” Which prefix means arriving?"
+    },
+    {
+      "id": "e2",
+      "model": "wsiadlam",
+      "prompt": "Say about yourself: “I got off the train in Warsaw” (wy- + siąść). ___ z pociągu w Warszawie.",
+      "answer": {
+        "m": [
+          "wy",
+          "siad",
+          "ł",
+          "e",
+          "m"
+        ],
+        "f": [
+          "wy",
+          "siad",
+          "ł",
+          "a",
+          "m"
+        ]
+      },
+      "tiles": [
+        "w",
+        "wy",
+        "siad",
+        "ł",
+        "a",
+        "e",
+        "m"
+      ],
+      "explain": {
+        "m": "Wy- means “out of”: wy + siad + ł + e + m. The masculine inserts e before the person marker.",
+        "f": "Wy- means “out of”: wy + siad + ł + a + m."
+      },
+      "hint": "W- means “into.” Which prefix means “out of”? Then check the learner setting at the top."
+    },
+    {
+      "id": "e3",
+      "model": "wyjde",
+      "prompt": "Say: “I’ll go into the hall and wait.” ___ do hali i poczekam.",
+      "answer": [
+        "we",
+        "jd",
+        "ę"
+      ],
+      "tiles": [
+        "w",
+        "we",
+        "wy",
+        "jd",
+        "id",
+        "ę"
+      ],
+      "explain": "Before jd the prefix w- takes an e: we + jd + ę, wejdę (infinitive wejść).",
+      "hint": "Wyjdę means “I’ll go out.” You want the opposite."
+    },
+    {
+      "id": "e4",
+      "model": "spotkajmy",
+      "prompt": "Suggest: “Let’s wait in the hall.” ___ w hali.",
+      "answer": [
+        "poczekaj",
+        "my"
+      ],
+      "tiles": [
+        "poczekaj",
+        "my",
+        "cie",
+        "ę"
+      ],
+      "explain": "Poczekaj + my: the -my ending makes “let’s.” The -cie ending would tell a group what to do.",
+      "hint": "Spotkajmy means “let’s meet.” Which ending does it use?"
+    },
+    {
+      "id": "e5",
+      "model": "dziesiatej",
+      "prompt": "Say: “The train leaves at eight.” Pociąg odjeżdża o ___.",
+      "answer": [
+        "ósm",
+        "ej"
+      ],
+      "tiles": [
+        "ósm",
+        "osiem",
+        "ej",
+        "a",
+        "ą"
+      ],
+      "explain": "O + the locative of the feminine ordinal: ósma (godzina) → o ósmej.",
+      "hint": "Compare o dziesiątej in line 2."
+    }
+  ]
+}
