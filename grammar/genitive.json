@@ -3,7 +3,7 @@
   "title": "The genitive",
   "titlePl": "Dopełniacz",
   "blocks": [
-    { "type": "p", "text": "The genitive answers *kogo? czego?*, “of whom? of what?” It is the most frequent case in the lessons after the nominative, because its uses go well beyond “of”: it follows quantities and the numbers from five up, replaces the accusative after negation, expresses absence, and is required by many prepositions and verbs." },
+    { "type": "p", "text": "The genitive answers *kogo? czego?*, “of whom? of what?” It turns up constantly, because its uses go well beyond “of”: it follows quantities and the numbers from five up, replaces the accusative after negation, expresses absence, and is required by many prepositions and verbs." },
 
     { "type": "h", "text": "Endings: singular" },
     { "type": "table", "head": ["", "ending", "examples"], "rows": [
@@ -30,7 +30,7 @@
       ["most masculine nouns", "*-ów*", "*raportów, ziemniaków, kolegów, rodziców, języków*"],
       ["masc. nouns with soft stems", "*-i* / *-y*", "*gości, nauczycieli*"],
       ["feminine and neuter nouns", "no ending", "*jabłek, sztuk, potraw, marzeń, życzeń, świąt*"],
-      ["fem. nouns in *-ość*, *-ść* and soft consonants", "*-i*", "*okoliczności, nocy*"],
+      ["fem. nouns in *-ość*, *-ść* and soft consonants", "*-i* / *-y*", "*okoliczności, nocy*"],
       ["adjectives (all genders)", "*-ych* / *-ich*", "*złotych, znajomych, Wesołych, słowiańskich*"]
     ] },
     { "type": "p", "text": "When the ending disappears, the stem often adjusts. An *e* is inserted to break up a consonant cluster (*jabłko → jabłek*, *kanapka → kanapek*), and a vowel in the now-closed syllable may change (*święta → świąt*, *droga → dróg*). A few nouns are irregular: *rok → lat*, *dziecko → dzieci*, *człowiek → ludzi*." },

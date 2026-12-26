@@ -59,7 +59,7 @@
       "tags": "verb · past · 2nd person singular · feminine",
       "parts": [
         [
-          "by",
+          "By",
           "stem of być"
         ],
         [
@@ -85,7 +85,7 @@
       "form": "nowym",
       "lemma": "nowy",
       "gloss": "new",
-      "tags": "adjective · locative singular · neuter",
+      "tags": "adjective · neuter · locative singular",
       "parts": [
         [
           "now",
@@ -150,7 +150,7 @@
       "tags": "verb · perfective · conditional · 1st person singular · feminine",
       "parts": [
         [
-          "po",
+          "Po",
           "perfective prefix"
         ],
         [
@@ -189,7 +189,7 @@
       "form": "tygodniu",
       "lemma": "tydzień",
       "gloss": "week",
-      "tags": "noun · masculine · locative singular",
+      "tags": "noun · masculine inanimate · locative singular",
       "parts": [
         [
           "tygodni",
@@ -307,10 +307,10 @@
       "form": "Gdybyś",
       "lemma": "gdyby",
       "gloss": "if (hypothetical)",
-      "tags": "conjunction + person ending",
+      "tags": "conjunction + person marker",
       "parts": [
         [
-          "gdy",
+          "Gdy",
           "when, if"
         ],
         [
@@ -331,7 +331,7 @@
       "form": "chciała",
       "lemma": "chcieć",
       "gloss": "to want",
-      "tags": "verb · imperfective · past form · feminine",
+      "tags": "verb · imperfective · past form (after gdyby) · feminine",
       "parts": [
         [
           "chcia",
@@ -401,7 +401,7 @@
       "tags": "verb · imperfective · conditional · 2nd person singular · masculine",
       "parts": [
         [
-          "móg",
+          "Móg",
           "root (ó/o alternation)"
         ],
         [
@@ -448,7 +448,7 @@
       "form": "zapomniała",
       "lemma": "zapomnieć",
       "gloss": "to forget",
-      "tags": "verb · perfective · past form · feminine",
+      "tags": "verb · perfective · past form (in a detached conditional) · feminine",
       "parts": [
         [
           "za",

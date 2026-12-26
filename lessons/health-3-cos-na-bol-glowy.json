@@ -88,7 +88,7 @@
         ],
         [
           "prosz",
-          "stem (s → sz before ę)"
+          "stem (ś → sz before ę)"
         ],
         [
           "ę",
@@ -269,7 +269,7 @@
       "form": "go",
       "lemma": "on",
       "gloss": "him",
-      "tags": "pronoun · accusative · short (clitic) form",
+      "tags": "pronoun · accusative · short form",
       "parts": [
         [
           "go",

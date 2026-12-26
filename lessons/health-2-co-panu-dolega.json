@@ -81,7 +81,7 @@
       "parts": [
         [
           "Prosz",
-          "stem (s → sz before ę)"
+          "stem (ś → sz before ę)"
         ],
         [
           "ę",
@@ -688,7 +688,7 @@
           "not declined"
         ]
       ],
-      "why": "Titles like doktor and profesor have no feminine ending, so with a woman they don’t decline: pani doktor. To a man it’s panie doktorze.",
+      "why": "Titles such as doktor and profesor are normally used unchanged for women, so they don’t decline: pani doktor. To a man it’s panie doktorze.",
       "patterns": [
         "vocative"
       ]

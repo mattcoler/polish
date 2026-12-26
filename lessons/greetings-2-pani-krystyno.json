@@ -71,7 +71,7 @@
           "title"
         ]
       ],
-      "why": "Pani plus a first name is the usual polite way to address someone you know, such as a neighbor. Pani plus surname is rare in direct address. Both words are in the vocative; pani just looks the same as the nominative.",
+      "why": "Pani plus a first name is the usual polite way to address someone you know, such as a neighbour. Pani plus surname is rare in direct address. Both words are in the vocative; pani just looks the same as the nominative.",
       "compare": "To a man: panie Tomku (next line).",
       "patterns": [
         "vocative",
@@ -229,7 +229,7 @@
       "tags": "verb · perfective · non-past · 3rd person singular",
       "parts": [
         [
-          "pozwol",
+          "Pozwol",
           "stem"
         ],
         [
@@ -338,7 +338,7 @@
           "you (formal, fem.)"
         ]
       ],
-      "why": "Krystyna has only just met Ania, so she uses pani even though Ania is much younger. Between adults, formality depends on how well you know each other.",
+      "why": "Krystyna has only just met Ania, so she uses pani even with someone younger. Between adults, formality depends on how well you know each other.",
       "compare": "To a man: Pan też tu mieszka?",
       "you": {
         "m": "Someone you’ve just met would ask: Pan też tu mieszka?",
@@ -390,7 +390,7 @@
       "tags": "verb · imperfective · past · 1st person singular · feminine",
       "parts": [
         [
-          "słysza",
+          "Słysza",
           "stem (e → a)"
         ],
         [
@@ -512,7 +512,7 @@
       "tags": "verb · perfective · non-past (future meaning) · 1st person plural",
       "parts": [
         [
-          "prze",
+          "Prze",
           "prefix: across"
         ],
         [
@@ -594,7 +594,7 @@
       "tags": "adjective · masculine · genitive singular",
       "parts": [
         [
-          "mił",
+          "Mił",
           "stem"
         ],
         [
@@ -612,7 +612,7 @@
       "form": "dnia",
       "lemma": "dzień",
       "gloss": "day",
-      "tags": "noun · masculine · genitive singular",
+      "tags": "noun · masculine inanimate · genitive singular",
       "parts": [
         [
           "dni",

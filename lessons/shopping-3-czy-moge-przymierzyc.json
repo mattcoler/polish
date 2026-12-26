@@ -66,7 +66,7 @@
       "speaker": "Sprzedawczyni",
       "gender": "f",
       "pl": "Czterysta|czterysta złotych|zlotych, ale dziś mamy dwadzieścia procent|procent zniżki|znizki.",
-      "en": "Four hundred złoty, but today there’s twenty percent off."
+      "en": "Four hundred złoty, but today there’s twenty per cent off."
     },
     {
       "speaker": "Ania",
@@ -550,14 +550,14 @@
       "form": "procent",
       "lemma": "procent",
       "gloss": "per cent",
-      "tags": "noun · masculine inanimate · genitive plural",
+      "tags": "noun · masculine inanimate · unchanged after numerals",
       "parts": [
         [
           "procent",
-          "genitive plural (same form as the nominative singular)"
+          "unchanged after a number"
         ]
       ],
-      "why": "From five up the noun is in the genitive plural, and for procent that happens to look like the singular: pięć procent, dwadzieścia procent.",
+      "why": "After a number, procent normally keeps this form: pięć procent, dwadzieścia procent. In other positions it declines regularly: kilka procentów, z procentami.",
       "patterns": [
         "numbers",
         "genitive"
