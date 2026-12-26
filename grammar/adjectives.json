@@ -1,0 +1,295 @@
+{
+  "id": "adjectives",
+  "title": "Adjectives and comparison",
+  "titlePl": "Przymiotniki i stopniowanie",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "An adjective agrees with its noun in gender, number and case: *zła strona*, but *Idzie pani w złą stronę*. All adjectives share one set of endings, so once you know one, you know them all."
+    },
+    {
+      "type": "h",
+      "text": "The basic forms"
+    },
+    {
+      "type": "p",
+      "text": "In the dictionary form, masculine adjectives end in *-y* or *-i*, feminines in *-a*, neuters in *-e*: *nowy dom, nowa kuchnia, nowe kino*. After *k* and *g* the masculine ending is *-i*: *polski, drogi*."
+    },
+    {
+      "type": "p",
+      "text": "In the plural there are two forms. Non-virile plurals end in *-e*: *same dobre rzeczy*, *niedzielne obiady*, *pierogi ruskie*. Virile plurals, for groups with a man, end in *-i* or *-y* and soften the consonant before it:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "singular",
+        "virile plural"
+      ],
+      "rows": [
+        [
+          "*nowy, młody*",
+          "*nowi, młodzi*"
+        ],
+        [
+          "*dobry, chory*",
+          "*dobrzy, chorzy*"
+        ],
+        [
+          "*polski, wysoki*",
+          "*polscy, wysocy*"
+        ],
+        [
+          "*drogi, ubogi*",
+          "*drodzy, ubodzy*"
+        ],
+        [
+          "*zmęczony*",
+          "*zmęczeni*"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Declension"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "m.",
+        "n.",
+        "f."
+      ],
+      "rows": [
+        [
+          "nom.",
+          "*nowy*",
+          "*nowe*",
+          "*nowa*"
+        ],
+        [
+          "gen.",
+          "*nowego*",
+          "*nowego*",
+          "*nowej*"
+        ],
+        [
+          "dat.",
+          "*nowemu*",
+          "*nowemu*",
+          "*nowej*"
+        ],
+        [
+          "acc.",
+          "*nowy / nowego*",
+          "*nowe*",
+          "*nową*"
+        ],
+        [
+          "instr.",
+          "*nowym*",
+          "*nowym*",
+          "*nową*"
+        ],
+        [
+          "loc.",
+          "*nowym*",
+          "*nowym*",
+          "*nowej*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In the plural, only the nominative and accusative differ between virile and other groups:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "virile",
+        "other"
+      ],
+      "rows": [
+        [
+          "nom.",
+          "*nowi*",
+          "*nowe*"
+        ],
+        [
+          "acc.",
+          "*nowych*",
+          "*nowe*"
+        ],
+        [
+          "gen., loc.",
+          "*nowych*",
+          "*nowych*"
+        ],
+        [
+          "dat.",
+          "*nowym*",
+          "*nowym*"
+        ],
+        [
+          "instr.",
+          "*nowymi*",
+          "*nowymi*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The masculine accusative has two forms: *nowy* for inanimate nouns, *nowego* for people and animals. So it’s *widzę nowy dom* but *widzę nowego kolegę*. After *k* and *g*, *-y-* becomes *-i-*: *polskiego, polskim, polskich*."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Byłam w jego komisji w zeszłym roku.",
+          "en": "I was on his committee last year."
+        },
+        {
+          "pl": "Byłaś już w tym nowym kinie na Woli?",
+          "en": "Have you been to that new cinema in Wola yet?"
+        },
+        {
+          "pl": "Wczoraj wjechałem w ślepą uliczkę!",
+          "en": "Yesterday I drove into a dead end!"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Wishes in the genitive"
+    },
+    {
+      "type": "p",
+      "text": "Set wishes are in the genitive, because they stand for a sentence with *życzyć* (“to wish”), which takes the genitive: *Miłego dnia!*, *Smacznego!*, *Wesołych Świąt!*, *Szczęśliwego Nowego Roku!*"
+    },
+    {
+      "type": "h",
+      "text": "After być"
+    },
+    {
+      "type": "p",
+      "text": "With *być* the adjective stays in the nominative and agrees with the subject: *Jesteś taki chudy!*, *Byłyśmy tak zmęczone*, *rower jest za stary*. It doesn’t switch to the instrumental, as a noun does (*jest nauczycielem*)."
+    },
+    {
+      "type": "h",
+      "text": "Before or after the noun"
+    },
+    {
+      "type": "p",
+      "text": "A descriptive adjective normally comes first: *nowe buty*, *ślepa uliczka*. An adjective that names a kind or category comes after the noun: *pierogi ruskie*, *język polski*, *postanowienia noworoczne*. Putting a descriptive adjective after the noun makes it stand out."
+    },
+    {
+      "type": "h",
+      "text": "Comparatives"
+    },
+    {
+      "type": "p",
+      "text": "Most comparatives add *-szy* to the stem. Where that would be hard to pronounce, they add *-ejszy*, often with a consonant change:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "adjective",
+        "comparative"
+      ],
+      "rows": [
+        [
+          "*nowy, młody, stary*",
+          "*nowszy, młodszy, starszy*"
+        ],
+        [
+          "*słodki, wysoki*",
+          "*słodszy, wyższy*"
+        ],
+        [
+          "*kwaśny, ładny*",
+          "*kwaśniejszy, ładniejszy*"
+        ],
+        [
+          "*ciepły, miły*",
+          "*cieplejszy, milszy*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Note *słodki → słodszy*, which drops the *-k-* suffix, and *wysoki → wyższy*, which drops *-ok-* and turns *s* into *ż*. Four common adjectives have irregular comparatives:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "adjective",
+        "comparative",
+        "superlative"
+      ],
+      "rows": [
+        [
+          "*dobry*",
+          "*lepszy*",
+          "*najlepszy*"
+        ],
+        [
+          "*zły*",
+          "*gorszy*",
+          "*najgorszy*"
+        ],
+        [
+          "*duży*",
+          "*większy*",
+          "*największy*"
+        ],
+        [
+          "*mały*",
+          "*mniejszy*",
+          "*najmniejszy*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Long adjectives and participles usually form the comparative with *bardziej* instead: *bardziej zmęczony*, *bardziej interesujący*."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Czerwone są słodsze, a zielone kwaśniejsze.",
+          "en": "The red ones are sweeter, the green ones more sour."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "“Than” is *niż* with the nominative, or *od* with the genitive: *czerwone są słodsze niż zielone* or *słodsze od zielonych*."
+    },
+    {
+      "type": "h",
+      "text": "Superlatives"
+    },
+    {
+      "type": "p",
+      "text": "Add *naj-* to the comparative: *najnowszy, najlepszy, najpiękniejszy*. With *bardziej* forms, use *najbardziej*. Ania’s compliment to Krystyna shows it: *Słyszałam, że ma pani najpiękniejszy balkon w całym bloku.*"
+    },
+    {
+      "type": "h",
+      "text": "Adverbs"
+    },
+    {
+      "type": "p",
+      "text": "Adverbs are formed with *-o* or *-e*. The *-e* softens the consonant before it, as in the locative: *ładny → ładnie*, *dobry → dobrze*, *zły → źle*. Others take *-o*: *szybki → szybko*, *miły → miło* (*Bardzo mi miło*). Comparatives end in *-ej*: *szybciej*, *ładniej*, and irregularly *lepiej*, *gorzej*."
+    },
+    {
+      "type": "h",
+      "text": "Adjectives used as nouns"
+    },
+    {
+      "type": "p",
+      "text": "Some adjectives work as nouns but keep adjective endings: *znajomy* (an acquaintance, a friend), *złoty* (the currency), and street names like *Grodzka*. So *dwoje znajomych* and *pięć złotych* have adjective genitives, and *skręci pani w Grodzką* has an adjective accusative."
+    }
+  ]
+}

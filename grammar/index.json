@@ -164,15 +164,26 @@
     },
     {
       "id": "pronouns",
-      "status": "planned",
+      "status": "ready",
       "title": "Pronouns",
-      "titlePl": "Zaimki"
+      "titlePl": "Zaimki",
+      "summary": "Personal pronouns in every case, short, long and n- forms, się and sobie, possessives and swój, demonstratives, kto/co/który, and nikt, nic, ktoś.",
+      "match": {
+        "tags": "^(?!formal pronoun).*(?:pronoun|possessive|demonstrative)"
+      }
     },
     {
       "id": "adjectives",
-      "status": "planned",
+      "status": "ready",
       "title": "Adjectives and comparison",
-      "titlePl": "Przymiotniki i stopniowanie"
+      "titlePl": "Przymiotniki i stopniowanie",
+      "summary": "Agreement and declension, virile plurals, wishes in the genitive, word order, comparatives and superlatives, adverbs, and adjectives used as nouns.",
+      "match": {
+        "tags": "\\badjectiv(?:e|al)\\b|comparative|superlative",
+        "patterns": [
+          "comparative"
+        ]
+      }
     }
   ]
 }

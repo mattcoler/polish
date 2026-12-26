@@ -1,0 +1,312 @@
+{
+  "id": "pronouns",
+  "title": "Pronouns",
+  "titlePl": "Zaimki",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Polish pronouns decline through all the cases, and many have two or three forms in a single case. The choice depends on stress and on whether a preposition comes before them. The forms you’ll hear most are short and unstressed, which makes them easy to miss in speech: *Szukałeś go?*, *Podaj mi sól*."
+    },
+    {
+      "type": "h",
+      "text": "Leave the subject out"
+    },
+    {
+      "type": "p",
+      "text": "The verb ending already shows the person, so subject pronouns are normally dropped: *Zajmuję się fonetyką*, not *Ja zajmuję się…*. Saying the pronoun adds contrast or emphasis: *A ty?*, “And you?”, or the passer-by’s *Ja mieszkam w Krakowie od dwudziestu lat*, “I’ve lived here twenty years (and even I get lost).”"
+    },
+    {
+      "type": "h",
+      "text": "Personal pronouns: singular"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "ja",
+        "ty"
+      ],
+      "rows": [
+        [
+          "gen.",
+          "*mnie*",
+          "*cię, ciebie*"
+        ],
+        [
+          "dat.",
+          "*mi, mnie*",
+          "*ci, tobie*"
+        ],
+        [
+          "acc.",
+          "*mnie*",
+          "*cię, ciebie*"
+        ],
+        [
+          "instr.",
+          "*mną*",
+          "*tobą*"
+        ],
+        [
+          "loc.",
+          "*mnie*",
+          "*tobie*"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "on",
+        "ona"
+      ],
+      "rows": [
+        [
+          "gen.",
+          "*go, jego, niego*",
+          "*jej, niej*"
+        ],
+        [
+          "dat.",
+          "*mu, jemu, niemu*",
+          "*jej, niej*"
+        ],
+        [
+          "acc.",
+          "*go, jego, niego*",
+          "*ją, nią*"
+        ],
+        [
+          "instr.",
+          "*nim*",
+          "*nią*"
+        ],
+        [
+          "loc.",
+          "*nim*",
+          "*niej*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Ono* (“it,” for neuter nouns) has the forms of *on*, except for the accusative *je* / *nie*."
+    },
+    {
+      "type": "h",
+      "text": "Personal pronouns: plural"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "my",
+        "wy"
+      ],
+      "rows": [
+        [
+          "gen.",
+          "*nas*",
+          "*was*"
+        ],
+        [
+          "dat.",
+          "*nam*",
+          "*wam*"
+        ],
+        [
+          "acc.",
+          "*nas*",
+          "*was*"
+        ],
+        [
+          "instr.",
+          "*nami*",
+          "*wami*"
+        ],
+        [
+          "loc.",
+          "*nas*",
+          "*was*"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "oni",
+        "one"
+      ],
+      "rows": [
+        [
+          "gen.",
+          "*ich, nich*",
+          "*ich, nich*"
+        ],
+        [
+          "dat.",
+          "*im, nim*",
+          "*im, nim*"
+        ],
+        [
+          "acc.",
+          "*ich, nich*",
+          "*je, nie*"
+        ],
+        [
+          "instr.",
+          "*nimi*",
+          "*nimi*"
+        ],
+        [
+          "loc.",
+          "*nich*",
+          "*nich*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Oni* refers to groups with at least one man and *one* to all other groups. The two differ only in the nominative and accusative."
+    },
+    {
+      "type": "h",
+      "text": "Short, long and n- forms"
+    },
+    {
+      "type": "p",
+      "text": "Where a pronoun has more than one form, the short one (*mi, ci, go, mu, cię*) is the default. It’s unstressed and never comes first in a sentence:"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Może go pani zna?",
+          "en": "Perhaps you know him?"
+        },
+        {
+          "pl": "Marek, słyszałam, że ukradziono ci rower!",
+          "en": "Marek, I heard your bike was stolen!"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The long form (*mnie, tobie, jego, jemu*) is used for emphasis or contrast, and at the start of a sentence: *Jemu to powiedz, nie mnie*, “Tell him, not me.”"
+    },
+    {
+      "type": "p",
+      "text": "After a preposition, third-person pronouns take an *n-*: *do niej*, *z nim*, *o nich*, *dla niego*. In the lessons: *Proponuję też napisać do niej maila.*"
+    },
+    {
+      "type": "h",
+      "text": "Się and the reflexive"
+    },
+    {
+      "type": "p",
+      "text": "*Się* is the reflexive pronoun for every person: *myję się* (I wash myself), *myjesz się*, *myjemy się*. Its other cases are *siebie* (gen., acc.), *sobie* (dat., loc.) and *sobą* (instr.), and they also refer back to the subject, whoever it is:"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Dlatego w tym roku kupiłem sobie nowe buty.",
+          "en": "That’s why this year I’ve bought myself new shoes."
+        },
+        {
+          "pl": "Tak to sobie będę tłumaczył.",
+          "en": "That’s what I’ll keep telling myself."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Many verbs are always used with *się* without any reflexive meaning: *uczyć się* (to learn), *zgubić się* (to get lost), *podobać się* (to appeal to)."
+    },
+    {
+      "type": "h",
+      "text": "Possessives"
+    },
+    {
+      "type": "p",
+      "text": "*Mój, twój, nasz, wasz* decline like adjectives and agree with the thing owned: *mojego kolegę*, *Moi koledzy już tam byli*, *Nie znasz mojego mieszkania*. *Jego*, *jej* and *ich* never change: *w jego komisji*, *z jej siostrą*."
+    },
+    {
+      "type": "p",
+      "text": "When the owner is the subject of the clause, Polish uses *swój*: *Tomek dzwoni do swojej mamy* is Tomek calling his own mother. *Tomek dzwoni do jego mamy* means another man’s mother. With *ja*, *ty*, *my* and *wy*, *swój* is optional (*mojego* or *swojego*); with third persons it’s required."
+    },
+    {
+      "type": "h",
+      "text": "Demonstratives"
+    },
+    {
+      "type": "p",
+      "text": "*Ten, ta, to* (“this, that”) and *tamten* (“that one over there”) decline like adjectives, but the feminine accusative is *tę*: *dziadek opowiadał tę samą historię*. In speech *tą* is common, but *tę* is the standard form. *To* also serves as “this is, it is”: *to Ania, moja koleżanka z pracy*."
+    },
+    {
+      "type": "p",
+      "text": "*Taki* (“such, so”) is the demonstrative of quality: *Jesteś taki chudy!*, *jeździsz takim gratem*."
+    },
+    {
+      "type": "h",
+      "text": "Who, what and which"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "kto",
+        "co"
+      ],
+      "rows": [
+        [
+          "gen.",
+          "*kogo*",
+          "*czego*"
+        ],
+        [
+          "dat.",
+          "*komu*",
+          "*czemu*"
+        ],
+        [
+          "acc.",
+          "*kogo*",
+          "*co*"
+        ],
+        [
+          "instr.",
+          "*kim*",
+          "*czym*"
+        ],
+        [
+          "loc.",
+          "*kim*",
+          "*czym*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Czym się pani zajmuje?* uses the instrumental because *zajmować się* takes it. *Który* (“which, who”) introduces relative clauses and agrees with its noun in gender and number, but takes its case from its own clause: *wykład gościnny, o którym rozmawialiśmy*."
+    },
+    {
+      "type": "h",
+      "text": "Someone, no one, everyone"
+    },
+    {
+      "type": "p",
+      "text": "Adding *-ś* makes indefinites: *ktoś* (someone), *coś* (something), *jakiś* (some), *gdzieś* (somewhere). *Ktoś zjadł moje kanapki*; *Muszę się nauczyć jakichś życzeń*."
+    },
+    {
+      "type": "p",
+      "text": "Negative pronouns, *nikt, nic, nigdy, nigdzie*, always come with *nie* on the verb. A double negative is required: *Nic nie musisz*, “You don’t need to bring anything,” and *Nikt tu nie umrze z głodu*."
+    },
+    {
+      "type": "p",
+      "text": "*Każdy* is “each, every,” and *wszyscy* (virile) or *wszystkie* is “everyone, all”: *Każdy się tu gubi.*"
+    }
+  ]
+}
