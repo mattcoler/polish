@@ -1,0 +1,925 @@
+{
+  "id": "health-4-niestety-jestem-chory",
+  "unit": "Health",
+  "level": 4,
+  "cefr": "B1–B2",
+  "title": "Niestety jestem chory",
+  "titleEn": "I’m afraid I’m ill",
+  "focus": "phoning a boss: formal address, the conditional, żeby with a different subject, mieć + infinitive in the past",
+  "defaultWord": "zastapila",
+  "patterns": {
+    "formal": "Formal you: pan / pani + 3rd person verb",
+    "vocative": "Vocative and titles",
+    "dative": "Dative of the person affected",
+    "accusative": "Accusative case",
+    "genitive": "Genitive case",
+    "instrumental": "Instrumental case",
+    "locative": "Locative case",
+    "polite": "Polite instructions: proszę + infinitive",
+    "conditional": "Conditional: gdyby, byłoby",
+    "zeby": "Żeby + l-participle: when the subject changes",
+    "future": "Future",
+    "speaker": "Gender follows the speaker",
+    "wishes": "Wishes in the genitive",
+    "negation": "Double negation"
+  },
+  "lines": [
+    {
+      "speaker": "Szefowa",
+      "gender": "f",
+      "pl": "Halo? Słucham, panie|panie Marku|marku.",
+      "en": "Hello? Yes, Marek?"
+    },
+    {
+      "speaker": "Marek",
+      "gender": "m",
+      "pl": "Dzień dobry, pani dyrektor|dyrektor. Przepraszam, że dzwonię tak wcześnie, ale niestety jestem chory|chory.",
+      "en": "Good morning. Sorry to call so early, but I’m afraid I’m ill."
+    },
+    {
+      "speaker": "Szefowa",
+      "gender": "f",
+      "pl": "Och, przykro|przykro mi|mi. Co się stało?",
+      "en": "Oh, I’m sorry to hear that. What happened?"
+    },
+    {
+      "speaker": "Marek",
+      "gender": "m",
+      "pl": "Złapałem|zlapalem grypę|grype. Mam wysoką|wysoka gorączkę i lekarz dał|dal mi|mi2 zwolnienie|zwolnienie do końca|konca tygodnia|tygodnia.",
+      "en": "I’ve caught the flu. I’ve got a high temperature, and the doctor has signed me off until the end of the week."
+    },
+    {
+      "speaker": "Szefowa",
+      "gender": "f",
+      "pl": "Rozumiem. W takim|takim razie proszę się kurować|kurowac i niczym|niczym się nie martwić|martwic.",
+      "en": "I see. In that case, look after yourself and don’t worry about a thing."
+    },
+    {
+      "speaker": "Marek",
+      "gender": "m",
+      "pl": "Dziękuję. Tylko jutro miałem|mialem prowadzić spotkanie z klientem|klientem z Niemiec|niemiec.",
+      "en": "Thank you. It’s just that tomorrow I was supposed to run the meeting with the client from Germany."
+    },
+    {
+      "speaker": "Szefowa",
+      "gender": "f",
+      "pl": "Nic nie szkodzi. Poproszę Kasię|kasie, żeby|zeby pana zastąpiła|zastapila. Gdyby|gdyby pan mógł|mogl wysłać jej|jej notatki, byłoby|byloby świetnie.",
+      "en": "That’s no problem. I’ll ask Kasia to stand in for you. If you could send her your notes, that would be great."
+    },
+    {
+      "speaker": "Marek",
+      "gender": "m",
+      "pl": "Oczywiście, wyślę|wysle je za godzinę|godzine. Mam nadzieję, że w poniedziałek już będę|bede w pracy|pracy.",
+      "en": "Of course, I’ll send them within the hour. I hope I’ll be back at work on Monday."
+    },
+    {
+      "speaker": "Szefowa",
+      "gender": "f",
+      "pl": "Proszę się nie spieszyć|spieszyc. Zdrowia|zdrowia życzę!",
+      "en": "Don’t rush. Get well soon!"
+    }
+  ],
+  "words": {
+    "panie": {
+      "form": "panie",
+      "lemma": "pan",
+      "gloss": "sir; with a first name, a polite form of address",
+      "tags": "noun · masculine personal · vocative singular",
+      "parts": [
+        [
+          "pani",
+          "stem (n softens before e, spelled ni)"
+        ],
+        [
+          "e",
+          "vocative ending"
+        ]
+      ],
+      "why": "The boss uses pan with Marek’s first name, both in the vocative: panie Marku. It’s polite but friendly, typical between colleagues of different rank.",
+      "patterns": [
+        "vocative",
+        "formal"
+      ]
+    },
+    "marku": {
+      "form": "Marku",
+      "lemma": "Marek",
+      "gloss": "Marek (name)",
+      "tags": "proper noun · masculine · vocative singular",
+      "parts": [
+        [
+          "Mark",
+          "stem (the e drops)"
+        ],
+        [
+          "u",
+          "vocative ending (-u after k)"
+        ]
+      ],
+      "why": "Masculine nouns ending in -k take -u in the vocative, and the e of Marek drops: Marek → Marku, Tomek → Tomku.",
+      "patterns": [
+        "vocative"
+      ]
+    },
+    "dyrektor": {
+      "form": "dyrektor",
+      "lemma": "dyrektor",
+      "gloss": "director, manager",
+      "tags": "noun · masculine form referring to a woman · not declined",
+      "parts": [
+        [
+          "dyrektor",
+          "not declined"
+        ]
+      ],
+      "why": "Pani dyrektor: the title stays in its basic form with a woman. To a man it would be panie dyrektorze, in the vocative.",
+      "patterns": [
+        "vocative",
+        "formal"
+      ]
+    },
+    "chory": {
+      "form": "chory",
+      "lemma": "chory",
+      "gloss": "ill, sick",
+      "tags": "adjective · masculine · nominative singular",
+      "parts": [
+        [
+          "chor",
+          "stem"
+        ],
+        [
+          "y",
+          "masculine ending"
+        ]
+      ],
+      "why": "After być the adjective stays in the nominative and agrees with the speaker: Marek says chory.",
+      "you": {
+        "m": "You would say: jestem chory, as Marek does.",
+        "f": "You would say: jestem chora."
+      },
+      "patterns": [
+        "speaker"
+      ]
+    },
+    "przykro": {
+      "form": "przykro",
+      "lemma": "przykro",
+      "gloss": "unpleasant; przykro mi, “I’m sorry”",
+      "tags": "adverb (predicative)",
+      "parts": [
+        [
+          "przykr",
+          "stem (przykry, “unpleasant”)"
+        ],
+        [
+          "o",
+          "adverb ending"
+        ]
+      ],
+      "why": "Przykro mi, literally “it’s unpleasant to me,” is how you say you’re sorry about someone’s bad news. It has no subject; the person who feels is in the dative.",
+      "patterns": [
+        "dative"
+      ]
+    },
+    "mi": {
+      "form": "mi",
+      "lemma": "ja",
+      "gloss": "(to) me",
+      "tags": "pronoun · dative · short form",
+      "parts": [
+        [
+          "mi",
+          "short dative of ja"
+        ]
+      ],
+      "why": "The person who feels sorry is in the dative, as in miło mi, zimno mi, wstyd mi.",
+      "patterns": [
+        "dative"
+      ]
+    },
+    "zlapalem": {
+      "form": "Złapałem",
+      "lemma": "złapać",
+      "gloss": "to catch",
+      "tags": "verb · perfective · past · 1st person singular · masculine",
+      "parts": [
+        [
+          "Złapa",
+          "stem"
+        ],
+        [
+          "ł",
+          "past suffix -ł- (l-participle)"
+        ],
+        [
+          "e",
+          "inserted vowel"
+        ],
+        [
+          "m",
+          "1st sg. person marker"
+        ]
+      ],
+      "why": "Złapać grypę, “to catch the flu,” works as in English. Perfective, because catching it is a single event.",
+      "you": {
+        "m": "You would say: złapałem, as Marek does.",
+        "f": "You would say: złapałam."
+      },
+      "patterns": [
+        "speaker"
+      ]
+    },
+    "grype": {
+      "form": "grypę",
+      "lemma": "grypa",
+      "gloss": "flu",
+      "tags": "noun · feminine · accusative singular",
+      "parts": [
+        [
+          "gryp",
+          "stem"
+        ],
+        [
+          "ę",
+          "accusative ending"
+        ]
+      ],
+      "why": "The object of złapać, so it’s accusative. Mieć grypę, “to have the flu,” works the same way.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "wysoka": {
+      "form": "wysoką",
+      "lemma": "wysoki",
+      "gloss": "high",
+      "tags": "adjective · feminine · accusative singular",
+      "parts": [
+        [
+          "wysok",
+          "stem"
+        ],
+        [
+          "ą",
+          "feminine accusative ending"
+        ]
+      ],
+      "why": "It agrees with gorączkę, a feminine accusative: mam wysoką gorączkę.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "dal": {
+      "form": "dał",
+      "lemma": "dać",
+      "gloss": "to give",
+      "tags": "verb · perfective · past · 3rd person singular · masculine",
+      "parts": [
+        [
+          "da",
+          "stem"
+        ],
+        [
+          "ł",
+          "past suffix -ł-"
+        ]
+      ],
+      "why": "Dać komuś coś: the person receiving is dative, the thing is accusative: dał mi zwolnienie.",
+      "patterns": [
+        "dative"
+      ]
+    },
+    "mi2": {
+      "form": "mi",
+      "lemma": "ja",
+      "gloss": "(to) me",
+      "tags": "pronoun · dative · short form",
+      "parts": [
+        [
+          "mi",
+          "short dative of ja"
+        ]
+      ],
+      "why": "The recipient of dać is in the dative: dał mi, dał jej, dał nam.",
+      "patterns": [
+        "dative"
+      ]
+    },
+    "zwolnienie": {
+      "form": "zwolnienie",
+      "lemma": "zwolnienie",
+      "gloss": "sick note, sick leave",
+      "tags": "noun · neuter · accusative singular",
+      "parts": [
+        [
+          "z",
+          "prefix"
+        ],
+        [
+          "woln",
+          "root (wolny, “free”)"
+        ],
+        [
+          "ieni",
+          "verbal noun suffix"
+        ],
+        [
+          "e",
+          "neuter ending"
+        ]
+      ],
+      "why": "Zwolnienie (lekarskie) is a doctor’s note excusing you from work, literally a “release.” Być na zwolnieniu means “to be on sick leave.” The same word also means “dismissal” from a job.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "konca": {
+      "form": "końca",
+      "lemma": "koniec",
+      "gloss": "end",
+      "tags": "noun · masculine inanimate · genitive singular",
+      "parts": [
+        [
+          "końc",
+          "stem (the e drops; n softens to ń)"
+        ],
+        [
+          "a",
+          "genitive ending"
+        ]
+      ],
+      "why": "Do + genitive for “until”: do końca tygodnia. Koniec loses its e when an ending is added, and n becomes ń before c: koniec → końca.",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "tygodnia": {
+      "form": "tygodnia",
+      "lemma": "tydzień",
+      "gloss": "week",
+      "tags": "noun · masculine inanimate · genitive singular",
+      "parts": [
+        [
+          "tygodni",
+          "stem (tydzień → tygodni-, irregular)"
+        ],
+        [
+          "a",
+          "genitive ending"
+        ]
+      ],
+      "why": "The end “of the week”: a second genitive, depending on końca. Tydzień has an irregular stem in the other forms: tygodnia, w tygodniu, dwa tygodnie.",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "takim": {
+      "form": "takim",
+      "lemma": "taki",
+      "gloss": "such",
+      "tags": "pronoun-adjective · masculine · locative singular",
+      "parts": [
+        [
+          "tak",
+          "stem"
+        ],
+        [
+          "im",
+          "locative ending (-ym becomes -im after k)"
+        ]
+      ],
+      "why": "W takim razie, “in that case,” is a fixed phrase with w + locative.",
+      "patterns": [
+        "locative"
+      ]
+    },
+    "kurowac": {
+      "form": "kurować",
+      "lemma": "kurować się",
+      "gloss": "to nurse oneself, get better",
+      "tags": "verb · imperfective · infinitive",
+      "parts": [
+        [
+          "kur",
+          "stem"
+        ],
+        [
+          "ować",
+          "infinitive ending"
+        ]
+      ],
+      "why": "Proszę się kurować, “look after yourself,” is what you say to someone off sick. It’s imperfective because getting better takes time. Among friends: Kuruj się!",
+      "patterns": [
+        "polite"
+      ]
+    },
+    "niczym": {
+      "form": "niczym",
+      "lemma": "nic",
+      "gloss": "nothing",
+      "tags": "negative pronoun · instrumental",
+      "parts": [
+        [
+          "nicz",
+          "stem"
+        ],
+        [
+          "ym",
+          "instrumental ending"
+        ]
+      ],
+      "why": "Martwić się, “to worry,” takes the instrumental: martwić się czymś. So “not worry about anything” is niczym się nie martwić, with the required double negative.",
+      "patterns": [
+        "instrumental",
+        "negation"
+      ]
+    },
+    "martwic": {
+      "form": "martwić",
+      "lemma": "martwić się",
+      "gloss": "to worry",
+      "tags": "verb · imperfective · infinitive",
+      "parts": [
+        [
+          "martw",
+          "stem"
+        ],
+        [
+          "ić",
+          "infinitive ending"
+        ]
+      ],
+      "why": "Proszę się nie martwić, “please don’t worry,” is the polite negative instruction. The thing you worry about goes in the instrumental.",
+      "patterns": [
+        "polite"
+      ]
+    },
+    "mialem": {
+      "form": "miałem",
+      "lemma": "mieć",
+      "gloss": "to have; mieć + infinitive, “to be supposed to”",
+      "tags": "verb · imperfective · past · 1st person singular · masculine",
+      "parts": [
+        [
+          "mia",
+          "past stem"
+        ],
+        [
+          "ł",
+          "past suffix -ł- (l-participle)"
+        ],
+        [
+          "e",
+          "inserted vowel"
+        ],
+        [
+          "m",
+          "1st sg. person marker"
+        ]
+      ],
+      "why": "Mieć + infinitive in the past means “was supposed to”: jutro miałem prowadzić spotkanie, “tomorrow I was going to run the meeting.” The plan is in the past even though the meeting is tomorrow.",
+      "you": {
+        "m": "You would say: miałem, as Marek does.",
+        "f": "You would say: miałam."
+      },
+      "patterns": [
+        "speaker"
+      ]
+    },
+    "klientem": {
+      "form": "klientem",
+      "lemma": "klient",
+      "gloss": "client, customer",
+      "tags": "noun · masculine personal · instrumental singular",
+      "parts": [
+        [
+          "klient",
+          "stem"
+        ],
+        [
+          "em",
+          "instrumental ending"
+        ]
+      ],
+      "why": "Z + instrumental, “with”: spotkanie z klientem, “a meeting with the client.”",
+      "patterns": [
+        "instrumental"
+      ]
+    },
+    "niemiec": {
+      "form": "Niemiec",
+      "lemma": "Niemcy",
+      "gloss": "Germany",
+      "tags": "proper noun · plural only · genitive",
+      "parts": [
+        [
+          "Niemiec",
+          "genitive plural (e inserted: Niemcy → Niemiec)"
+        ]
+      ],
+      "why": "Niemcy, “Germany,” is plural, literally “the Germans.” Z + genitive for origin: z Niemiec. The genitive plural inserts e: Niemcy → Niemiec, which is also the word for “a German.”",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "kasie": {
+      "form": "Kasię",
+      "lemma": "Kasia",
+      "gloss": "Kasia (name)",
+      "tags": "proper noun · feminine · accusative singular",
+      "parts": [
+        [
+          "Kasi",
+          "stem"
+        ],
+        [
+          "ę",
+          "accusative ending"
+        ]
+      ],
+      "why": "Poprosić kogoś, “to ask someone (to do something),” takes the accusative.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "zeby": {
+      "form": "żeby",
+      "lemma": "żeby",
+      "gloss": "so that, (asking someone) to",
+      "tags": "conjunction",
+      "parts": [
+        [
+          "że",
+          "that"
+        ],
+        [
+          "by",
+          "conditional particle"
+        ]
+      ],
+      "why": "When the subject changes, żeby is followed by the l-participle, not the infinitive: poproszę Kasię, żeby pana zastąpiła, “I’ll ask Kasia to stand in for you.” Kasia, not the boss, will do it.",
+      "patterns": [
+        "zeby",
+        "conditional"
+      ]
+    },
+    "zastapila": {
+      "form": "zastąpiła",
+      "lemma": "zastąpić",
+      "gloss": "to replace, stand in for",
+      "tags": "verb · perfective · past form (after żeby) · 3rd person singular · feminine",
+      "parts": [
+        [
+          "za",
+          "prefix"
+        ],
+        [
+          "stąpi",
+          "stem (stąpać, “to step”)"
+        ],
+        [
+          "ł",
+          "past suffix -ł- (l-participle)"
+        ],
+        [
+          "a",
+          "agreement: feminine (Kasia)"
+        ]
+      ],
+      "why": "After żeby with a new subject, the verb looks like a past form, but it refers to the future: żeby pana zastąpiła, “for her to stand in for you.” It agrees with Kasia, so it’s feminine. Zastąpić takes the accusative: zastąpić kogoś.",
+      "patterns": [
+        "zeby"
+      ]
+    },
+    "gdyby": {
+      "form": "Gdyby",
+      "lemma": "gdyby",
+      "gloss": "if (hypothetical)",
+      "tags": "conjunction · conditional",
+      "parts": [
+        [
+          "Gdy",
+          "“when”"
+        ],
+        [
+          "by",
+          "conditional particle"
+        ]
+      ],
+      "why": "Gdyby introduces a hypothetical or polite condition: Gdyby pan mógł…, “If you could…” It carries the by, so the verb after it is a plain l-participle: mógł.",
+      "patterns": [
+        "conditional",
+        "formal"
+      ]
+    },
+    "mogl": {
+      "form": "mógł",
+      "lemma": "móc",
+      "gloss": "to be able, can",
+      "tags": "verb · imperfective · conditional (after gdyby) · 3rd person singular · masculine",
+      "parts": [
+        [
+          "móg",
+          "stem (ó in a closed syllable)"
+        ],
+        [
+          "ł",
+          "past suffix -ł-"
+        ]
+      ],
+      "why": "After gdyby, the verb is the l-participle: gdyby pan mógł. The ó appears because the syllable is closed; compare mogła.",
+      "patterns": [
+        "conditional",
+        "formal"
+      ]
+    },
+    "jej": {
+      "form": "jej",
+      "lemma": "ona",
+      "gloss": "(to) her",
+      "tags": "pronoun · dative",
+      "parts": [
+        [
+          "jej",
+          "dative of ona"
+        ]
+      ],
+      "why": "Wysłać komuś coś: the recipient is dative, so wysłać jej notatki, “send her the notes.” Jej is also the genitive and the possessive “her.”",
+      "patterns": [
+        "dative"
+      ]
+    },
+    "byloby": {
+      "form": "byłoby",
+      "lemma": "być",
+      "gloss": "to be",
+      "tags": "verb · conditional · 3rd person singular · neuter",
+      "parts": [
+        [
+          "by",
+          "stem"
+        ],
+        [
+          "ł",
+          "past suffix -ł-"
+        ],
+        [
+          "o",
+          "agreement: neuter"
+        ],
+        [
+          "by",
+          "conditional particle"
+        ]
+      ],
+      "why": "Byłoby świetnie, “that would be great”: with no subject, the verb takes the neuter. Compare byłoby miło, “it would be nice.”",
+      "patterns": [
+        "conditional"
+      ]
+    },
+    "wysle": {
+      "form": "wyślę",
+      "lemma": "wysłać",
+      "gloss": "to send",
+      "tags": "verb · perfective · non-past (future meaning) · 1st person singular",
+      "parts": [
+        [
+          "wy",
+          "prefix: out"
+        ],
+        [
+          "śl",
+          "stem (wysłać: wyślę, wyślesz)"
+        ],
+        [
+          "ę",
+          "1st sg. ending"
+        ]
+      ],
+      "why": "Wysłać has a changing stem: wysłać, but wyślę, wyślesz in the non-past. Perfective, so it refers to the future: “I’ll send.”",
+      "patterns": [
+        "future"
+      ]
+    },
+    "godzine": {
+      "form": "godzinę",
+      "lemma": "godzina",
+      "gloss": "hour",
+      "tags": "noun · feminine · accusative singular",
+      "parts": [
+        [
+          "godzin",
+          "stem"
+        ],
+        [
+          "ę",
+          "accusative ending"
+        ]
+      ],
+      "why": "Za + accusative means “in” a time from now: za godzinę, “in an hour,” za tydzień, “in a week.” Compare za pięć dwunasta, “five to twelve.”",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "bede": {
+      "form": "będę",
+      "lemma": "być",
+      "gloss": "to be",
+      "tags": "verb · future · 1st person singular",
+      "parts": [
+        [
+          "będ",
+          "future stem of być"
+        ],
+        [
+          "ę",
+          "1st sg. ending"
+        ]
+      ],
+      "why": "Być has a single future, będę, będziesz, będzie… Here it stands alone: już będę w pracy, “I’ll be at work.”",
+      "patterns": [
+        "future"
+      ]
+    },
+    "pracy": {
+      "form": "pracy",
+      "lemma": "praca",
+      "gloss": "work",
+      "tags": "noun · feminine · locative singular",
+      "parts": [
+        [
+          "prac",
+          "stem"
+        ],
+        [
+          "y",
+          "locative ending (after c)"
+        ]
+      ],
+      "why": "W + locative: w pracy, “at work.” After c the feminine locative is -y: praca → w pracy, ulica → na ulicy.",
+      "patterns": [
+        "locative"
+      ]
+    },
+    "spieszyc": {
+      "form": "spieszyć",
+      "lemma": "spieszyć się",
+      "gloss": "to hurry",
+      "tags": "verb · imperfective · infinitive",
+      "parts": [
+        [
+          "spiesz",
+          "stem"
+        ],
+        [
+          "yć",
+          "infinitive ending"
+        ]
+      ],
+      "why": "Proszę się nie spieszyć, “don’t rush.” Negative instructions use the imperfective. The spelling śpieszyć is also correct.",
+      "patterns": [
+        "polite"
+      ]
+    },
+    "zdrowia": {
+      "form": "Zdrowia",
+      "lemma": "zdrowie",
+      "gloss": "health",
+      "tags": "noun · neuter · genitive singular",
+      "parts": [
+        [
+          "Zdrowi",
+          "stem"
+        ],
+        [
+          "a",
+          "genitive ending"
+        ]
+      ],
+      "why": "Życzyć takes the genitive of what you wish: zdrowia życzę, “I wish you health,” the usual way to say “get well soon.” Putting zdrowia first gives it emphasis.",
+      "patterns": [
+        "wishes",
+        "genitive"
+      ]
+    }
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "model": "chory",
+      "prompt": "Say about yourself: “I’m tired.” (zmęczony) Jestem ___.",
+      "answer": {
+        "m": [
+          "zmęczon",
+          "y"
+        ],
+        "f": [
+          "zmęczon",
+          "a"
+        ]
+      },
+      "tiles": [
+        "zmęczon",
+        "y",
+        "a",
+        "e",
+        "i"
+      ],
+      "explain": {
+        "m": "After być the adjective agrees with you: zmęczon + y.",
+        "f": "After być the adjective agrees with you: zmęczon + a."
+      },
+      "hint": "Compare chory in Marek’s line, then check the learner setting at the top."
+    },
+    {
+      "id": "e2",
+      "model": "zlapalem",
+      "prompt": "Say about yourself: “I’ve caught a cold.” ___ przeziębienie.",
+      "answer": {
+        "m": [
+          "złapa",
+          "ł",
+          "e",
+          "m"
+        ],
+        "f": [
+          "złapa",
+          "ł",
+          "a",
+          "m"
+        ]
+      },
+      "tiles": [
+        "złapa",
+        "ł",
+        "a",
+        "e",
+        "m",
+        "ś"
+      ],
+      "explain": {
+        "m": "Złapa + ł + e + m, as Marek says.",
+        "f": "Złapa + ł + a + m."
+      },
+      "hint": "-ś is the marker for “you.” Then check the learner setting at the top."
+    },
+    {
+      "id": "e3",
+      "model": "zastapila",
+      "prompt": "The boss says: “I’ll ask Tomek to stand in for you.” Poproszę Tomka, żeby pana ___.",
+      "answer": [
+        "zastąpi",
+        "ł"
+      ],
+      "tiles": [
+        "zastąpi",
+        "ł",
+        "ła",
+        "li",
+        "ć"
+      ],
+      "explain": "After żeby with a different subject, the verb is the l-participle, agreeing with Tomek: zastąpi + ł.",
+      "hint": "Who will stand in? The verb agrees with him."
+    },
+    {
+      "id": "e4",
+      "model": "byloby",
+      "prompt": "Say: “That would be a good idea.” (pomysł, masculine) To ___ dobry pomysł.",
+      "answer": [
+        "by",
+        "ł",
+        "by"
+      ],
+      "tiles": [
+        "by",
+        "ł",
+        "ło",
+        "by",
+        "m"
+      ],
+      "explain": "The verb agrees with pomysł: by + ł + by, byłby. Byłoby would be neuter.",
+      "hint": "Byłoby is neuter. Pomysł is masculine."
+    },
+    {
+      "id": "e5",
+      "model": "wysle",
+      "prompt": "Ask a colleague: “Will you send them today?” ___ je dzisiaj?",
+      "answer": [
+        "wy",
+        "śl",
+        "esz"
+      ],
+      "tiles": [
+        "wy",
+        "śl",
+        "esz",
+        "ę",
+        "e",
+        "sz"
+      ],
+      "explain": "Wy + śl + esz: the second person of wyślę.",
+      "hint": "Wyślę is “I’ll send.” Change the ending for “you.”"
+    }
+  ]
+}

@@ -1,0 +1,751 @@
+{
+  "id": "health-3-cos-na-bol-glowy",
+  "unit": "Health",
+  "level": 3,
+  "cefr": "B1",
+  "title": "Poproszę coś na ból głowy",
+  "titleEn": "Something for a headache, please",
+  "focus": "na, dla and bez with their cases, the genitive after a negated verb, superlative adverbs",
+  "defaultWord": "dawki",
+  "patterns": {
+    "genitive": "Genitive case",
+    "accusative": "Accusative case",
+    "instrumental": "Instrumental case",
+    "numbers": "Numbers and prices",
+    "comparative": "Superlative adverbs: najwyżej, najlepiej",
+    "formal": "Formal you: pan / pani + 3rd person verb",
+    "polite": "Polite instructions: proszę + infinitive",
+    "aspect": "Aspect: imperfective for repeated actions",
+    "negation": "Genitive after a negated verb",
+    "future": "Perfective non-past = future"
+  },
+  "lines": [
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Dzień dobry, poproszę|poprosze coś na|na ból|bol głowy|glowy.",
+      "en": "Good morning, something for a headache, please."
+    },
+    {
+      "speaker": "Farmaceutka",
+      "gender": "f",
+      "pl": "Czy to dla|dla pani? Bierze|bierze pani jakieś|jakies inne leki|leki?",
+      "en": "Is it for you? Are you taking any other medicines?"
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Nie, nic|nic nie biorę. To dla brata|brata. Od rana boli go|go głowa i ma katar|katar.",
+      "en": "No, I’m not taking anything. It’s for my brother. His head has been hurting since this morning and he’s got a runny nose."
+    },
+    {
+      "speaker": "Farmaceutka",
+      "gender": "f",
+      "pl": "Polecam|polecam te tabletki. Mogą je|je brać dorośli|dorosli i dzieci powyżej|powyzej dwunastu|dwunastu lat.",
+      "en": "I recommend these tablets. Adults and children over twelve can take them."
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "A ile razy|razy dziennie|dziennie?",
+      "en": "And how many times a day?"
+    },
+    {
+      "speaker": "Farmaceutka",
+      "gender": "f",
+      "pl": "Najwyżej|najwyzej trzy razy dziennie, co|co sześć godzin|godzin. Proszę nie przekraczać|przekraczac tej|tej dawki|dawki.",
+      "en": "Three times a day at most, every six hours. Please don’t exceed that dose."
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Rozumiem. Ma pani może też coś na katar? Najlepiej|najlepiej coś bez recepty|recepty.",
+      "en": "I see. Do you have anything for a runny nose as well? Preferably something without a prescription."
+    },
+    {
+      "speaker": "Farmaceutka",
+      "gender": "f",
+      "pl": "Tak, ten spray jest bez recepty|recepty2. Razem trzydzieści dwa złote|zlote czterdzieści.",
+      "en": "Yes, this spray is available without a prescription. That’s thirty-two złoty forty altogether."
+    },
+    {
+      "speaker": "Ania",
+      "gender": "f",
+      "pl": "Płacę kartą|karta. Dziękuję bardzo!",
+      "en": "I’ll pay by card. Thank you very much!"
+    }
+  ],
+  "words": {
+    "poprosze": {
+      "form": "poproszę",
+      "lemma": "poprosić",
+      "gloss": "to ask for (politely)",
+      "tags": "verb · perfective · non-past (future meaning) · 1st person singular",
+      "parts": [
+        [
+          "po",
+          "perfective prefix"
+        ],
+        [
+          "prosz",
+          "stem (s → sz before ę)"
+        ],
+        [
+          "ę",
+          "1st sg. ending"
+        ]
+      ],
+      "why": "Poproszę + accusative is the everyday way to ask for something in a shop or pharmacy. It’s formally a future, but it works as a present request.",
+      "patterns": [
+        "future"
+      ]
+    },
+    "na": {
+      "form": "na",
+      "lemma": "na",
+      "gloss": "on; for (a purpose)",
+      "tags": "preposition · with accusative",
+      "parts": [
+        [
+          "na",
+          "invariable"
+        ]
+      ],
+      "why": "Coś na + accusative is “something for” an ailment: coś na ból głowy, coś na katar, coś na kaszel. The same na appears in na śniadanie, “for breakfast.”",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "bol": {
+      "form": "ból",
+      "lemma": "ból",
+      "gloss": "pain, ache",
+      "tags": "noun · masculine inanimate · accusative singular",
+      "parts": [
+        [
+          "ból",
+          "stem; no ending (accusative = nominative)"
+        ]
+      ],
+      "why": "After na it’s accusative, which for an inanimate masculine noun looks like the nominative. Ból and the verb boleć, “to hurt,” share a root.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "glowy": {
+      "form": "głowy",
+      "lemma": "głowa",
+      "gloss": "head",
+      "tags": "noun · feminine · genitive singular",
+      "parts": [
+        [
+          "głow",
+          "stem"
+        ],
+        [
+          "y",
+          "genitive ending"
+        ]
+      ],
+      "why": "Ból głowy, “a pain of the head”: the genitive links two nouns, like English “of.” So too ból zęba, “toothache,” ból brzucha, “stomach ache.”",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "dla": {
+      "form": "dla",
+      "lemma": "dla",
+      "gloss": "for",
+      "tags": "preposition · with genitive",
+      "parts": [
+        [
+          "dla",
+          "invariable"
+        ]
+      ],
+      "why": "Dla, “for (someone),” always takes the genitive: dla pani, dla brata, dla dzieci. Pani has the same form in the genitive.",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "bierze": {
+      "form": "Bierze",
+      "lemma": "brać",
+      "gloss": "to take",
+      "tags": "verb · imperfective · present · 3rd person singular",
+      "parts": [
+        [
+          "Bierz",
+          "stem (bior- / bierz-)"
+        ],
+        [
+          "e",
+          "3rd sg. ending"
+        ]
+      ],
+      "why": "Brać has a changing stem: biorę, bierzesz, bierze, biorą. The imperfective present here means taking medicine regularly. Bierze pani…? is formal “you.”",
+      "patterns": [
+        "aspect",
+        "formal"
+      ]
+    },
+    "jakies": {
+      "form": "jakieś",
+      "lemma": "jakiś",
+      "gloss": "some, any",
+      "tags": "pronoun-adjective · non-virile plural · accusative",
+      "parts": [
+        [
+          "jaki",
+          "“what kind of”"
+        ],
+        [
+          "eś",
+          "indefinite ending -ś"
+        ]
+      ],
+      "why": "-ś turns a question word into an indefinite: jaki → jakiś, “some, any,” kto → ktoś, co → coś. It agrees with leki, a non-virile plural.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "leki": {
+      "form": "leki",
+      "lemma": "lek",
+      "gloss": "medicine, drug",
+      "tags": "noun · masculine inanimate · accusative plural",
+      "parts": [
+        [
+          "lek",
+          "stem"
+        ],
+        [
+          "i",
+          "plural ending (-y becomes -i after k)"
+        ]
+      ],
+      "why": "Lek is the usual word for a medicine; lekarz, “doctor,” is built on it. After k the plural ending is -i: leki, but domy.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "nic": {
+      "form": "nic",
+      "lemma": "nic",
+      "gloss": "nothing",
+      "tags": "negative pronoun · accusative",
+      "parts": [
+        [
+          "nic",
+          "invariable here"
+        ]
+      ],
+      "why": "Polish requires a double negative: nic nie biorę, literally “I take nothing not.” Leaving out nie would be ungrammatical.",
+      "patterns": [
+        "negation"
+      ]
+    },
+    "brata": {
+      "form": "brata",
+      "lemma": "brat",
+      "gloss": "brother",
+      "tags": "noun · masculine personal · genitive singular",
+      "parts": [
+        [
+          "brat",
+          "stem"
+        ],
+        [
+          "a",
+          "genitive ending"
+        ]
+      ],
+      "why": "Dla + genitive. Polish usually leaves out “my” where it’s obvious: to dla brata, “it’s for my brother.”",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "go": {
+      "form": "go",
+      "lemma": "on",
+      "gloss": "him",
+      "tags": "pronoun · accusative · short (clitic) form",
+      "parts": [
+        [
+          "go",
+          "short accusative of on"
+        ]
+      ],
+      "why": "With boleć, the person in pain is in the accusative: boli go głowa, “his head hurts,” literally “the head hurts him.” The short form go is the default.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "katar": {
+      "form": "katar",
+      "lemma": "katar",
+      "gloss": "runny nose, head cold",
+      "tags": "noun · masculine inanimate · accusative singular",
+      "parts": [
+        [
+          "katar",
+          "stem; no ending (accusative = nominative)"
+        ]
+      ],
+      "why": "Mieć katar, “to have a runny nose”: the object of mieć, so accusative. Katar is specifically the runny nose; the illness as a whole is przeziębienie.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "polecam": {
+      "form": "Polecam",
+      "lemma": "polecać",
+      "gloss": "to recommend",
+      "tags": "verb · imperfective · present · 1st person singular",
+      "parts": [
+        [
+          "Polec",
+          "stem"
+        ],
+        [
+          "am",
+          "1st sg. ending"
+        ]
+      ],
+      "why": "Polecać, “to recommend,” takes the accusative: polecam te tabletki. In shops and restaurants Polecam! on its own means “I can recommend it.”",
+      "patterns": []
+    },
+    "je": {
+      "form": "je",
+      "lemma": "one",
+      "gloss": "them (non-virile)",
+      "tags": "pronoun · non-virile accusative plural",
+      "parts": [
+        [
+          "je",
+          "accusative of one"
+        ]
+      ],
+      "why": "Je refers back to tabletki, a non-virile plural. For people including a man it would be ich: mogą ich zapytać.",
+      "patterns": [
+        "accusative"
+      ]
+    },
+    "dorosli": {
+      "form": "dorośli",
+      "lemma": "dorosły",
+      "gloss": "adult",
+      "tags": "adjectival noun · virile nominative plural",
+      "parts": [
+        [
+          "doroś",
+          "stem (sł → śl before i)"
+        ],
+        [
+          "li",
+          "virile plural ending"
+        ]
+      ],
+      "why": "Dorosły, “adult,” is an adjective used as a noun. Its virile plural softens the consonants: dorosły → dorośli, as in miły → mili.",
+      "patterns": []
+    },
+    "powyzej": {
+      "form": "powyżej",
+      "lemma": "powyżej",
+      "gloss": "above, over",
+      "tags": "preposition · with genitive",
+      "parts": [
+        [
+          "po",
+          "prefix"
+        ],
+        [
+          "wyż",
+          "stem (wysoko, “high”)"
+        ],
+        [
+          "ej",
+          "comparative ending"
+        ]
+      ],
+      "why": "Powyżej, “above, over,” takes the genitive: powyżej dwunastu lat. Its opposite is poniżej. Both are built on comparative forms: wyżej, “higher,” niżej, “lower.”",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "dwunastu": {
+      "form": "dwunastu",
+      "lemma": "dwanaście",
+      "gloss": "twelve",
+      "tags": "numeral · genitive",
+      "parts": [
+        [
+          "dwunast",
+          "stem"
+        ],
+        [
+          "u",
+          "genitive ending"
+        ]
+      ],
+      "why": "After powyżej the whole phrase is genitive, so the numeral declines too: dwanaście → dwunastu, and lata → lat.",
+      "patterns": [
+        "numbers",
+        "genitive"
+      ]
+    },
+    "razy": {
+      "form": "razy",
+      "lemma": "raz",
+      "gloss": "time (occasion)",
+      "tags": "noun · masculine inanimate · genitive plural",
+      "parts": [
+        [
+          "raz",
+          "stem"
+        ],
+        [
+          "y",
+          "genitive plural ending"
+        ]
+      ],
+      "why": "Ile takes the genitive plural: ile razy? “how many times?” The genitive plural razy looks like the nominative plural, so trzy razy and pięć razy look alike.",
+      "patterns": [
+        "numbers",
+        "genitive"
+      ]
+    },
+    "dziennie": {
+      "form": "dziennie",
+      "lemma": "dziennie",
+      "gloss": "a day, daily",
+      "tags": "adverb",
+      "parts": [
+        [
+          "dzien",
+          "stem (dzień, “day”)"
+        ],
+        [
+          "nie",
+          "adverb ending"
+        ]
+      ],
+      "why": "Trzy razy dziennie, “three times a day.” Similar adverbs: tygodniowo, “a week,” rocznie, “a year.”",
+      "patterns": []
+    },
+    "najwyzej": {
+      "form": "Najwyżej",
+      "lemma": "wysoko",
+      "gloss": "at most; highest",
+      "tags": "adverb · superlative",
+      "parts": [
+        [
+          "Naj",
+          "superlative prefix"
+        ],
+        [
+          "wyż",
+          "comparative stem (wysoko → wyżej)"
+        ],
+        [
+          "ej",
+          "comparative adverb ending"
+        ]
+      ],
+      "why": "Literally “highest”: wysoko → wyżej → najwyżej. With numbers it means “at most.” Its opposite is co najmniej, “at least.”",
+      "patterns": [
+        "comparative"
+      ]
+    },
+    "co": {
+      "form": "co",
+      "lemma": "co",
+      "gloss": "every (with time expressions)",
+      "tags": "particle · with accusative",
+      "parts": [
+        [
+          "co",
+          "invariable"
+        ]
+      ],
+      "why": "Before a time expression, co means “every”: co sześć godzin, “every six hours,” co tydzień, “every week.”",
+      "patterns": []
+    },
+    "godzin": {
+      "form": "godzin",
+      "lemma": "godzina",
+      "gloss": "hour",
+      "tags": "noun · feminine · genitive plural",
+      "parts": [
+        [
+          "godzin",
+          "stem; no ending in the genitive plural"
+        ]
+      ],
+      "why": "After sześć the noun is in the genitive plural, and many feminine nouns have no ending there: godzina → godzin, minuta → minut.",
+      "patterns": [
+        "numbers",
+        "genitive"
+      ]
+    },
+    "przekraczac": {
+      "form": "przekraczać",
+      "lemma": "przekraczać",
+      "gloss": "to exceed, cross",
+      "tags": "verb · imperfective · infinitive",
+      "parts": [
+        [
+          "prze",
+          "prefix: across, beyond"
+        ],
+        [
+          "kracz",
+          "stem (krok, “step”)"
+        ],
+        [
+          "ać",
+          "infinitive ending"
+        ]
+      ],
+      "why": "Proszę nie + infinitive is the polite negative instruction. The imperfective is used because it’s a standing rule. Przekraczać is literally “to step across”: przekroczyć granicę, “to cross the border.”",
+      "patterns": [
+        "polite",
+        "aspect"
+      ]
+    },
+    "tej": {
+      "form": "tej",
+      "lemma": "ten",
+      "gloss": "this, that",
+      "tags": "demonstrative · feminine · genitive singular",
+      "parts": [
+        [
+          "tej",
+          "feminine genitive of ten"
+        ]
+      ],
+      "why": "A negated verb takes its object in the genitive: przekraczać dawkę, but nie przekraczać tej dawki. The demonstrative follows: tę → tej.",
+      "patterns": [
+        "negation",
+        "genitive"
+      ]
+    },
+    "dawki": {
+      "form": "dawki",
+      "lemma": "dawka",
+      "gloss": "dose",
+      "tags": "noun · feminine · genitive singular",
+      "parts": [
+        [
+          "dawk",
+          "stem"
+        ],
+        [
+          "i",
+          "genitive ending (-y becomes -i after k)"
+        ]
+      ],
+      "why": "Genitive after a negated verb. Without nie it would be accusative: proszę przyjąć jedną dawkę. With nie it’s genitive: nie przekraczać dawki.",
+      "patterns": [
+        "negation",
+        "genitive"
+      ]
+    },
+    "najlepiej": {
+      "form": "Najlepiej",
+      "lemma": "dobrze",
+      "gloss": "best; preferably",
+      "tags": "adverb · superlative",
+      "parts": [
+        [
+          "Naj",
+          "superlative prefix"
+        ],
+        [
+          "lepi",
+          "irregular comparative stem (dobrze → lepiej)"
+        ],
+        [
+          "ej",
+          "comparative adverb ending"
+        ]
+      ],
+      "why": "Dobrze → lepiej → najlepiej, “best.” At the start of a phrase it means “preferably, ideally”: Najlepiej coś bez recepty.",
+      "patterns": [
+        "comparative"
+      ]
+    },
+    "recepty": {
+      "form": "recepty",
+      "lemma": "recepta",
+      "gloss": "prescription",
+      "tags": "noun · feminine · genitive singular",
+      "parts": [
+        [
+          "recept",
+          "stem"
+        ],
+        [
+          "y",
+          "genitive ending"
+        ]
+      ],
+      "why": "Bez, “without,” always takes the genitive: bez recepty, bez cukru, bez mięsa.",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "recepty2": {
+      "form": "recepty",
+      "lemma": "recepta",
+      "gloss": "prescription",
+      "tags": "noun · feminine · genitive singular",
+      "parts": [
+        [
+          "recept",
+          "stem"
+        ],
+        [
+          "y",
+          "genitive ending"
+        ]
+      ],
+      "why": "Jest bez recepty, “it’s (available) without a prescription,” the standard way to say a medicine is over the counter. A prescription medicine is na receptę.",
+      "patterns": [
+        "genitive"
+      ]
+    },
+    "zlote": {
+      "form": "złote",
+      "lemma": "złoty",
+      "gloss": "złoty (currency)",
+      "tags": "adjectival noun · nominative plural",
+      "parts": [
+        [
+          "złot",
+          "stem"
+        ],
+        [
+          "e",
+          "nominative plural ending"
+        ]
+      ],
+      "why": "Trzydzieści dwa ends in 2, so the noun is nominative plural: trzydzieści dwa złote. With trzydzieści pięć it would be złotych.",
+      "patterns": [
+        "numbers"
+      ]
+    },
+    "karta": {
+      "form": "kartą",
+      "lemma": "karta",
+      "gloss": "card",
+      "tags": "noun · feminine · instrumental singular",
+      "parts": [
+        [
+          "kart",
+          "stem"
+        ],
+        [
+          "ą",
+          "instrumental ending"
+        ]
+      ],
+      "why": "The instrumental marks the means: płacić kartą, “to pay by card,” płacić gotówką, “to pay in cash.”",
+      "patterns": [
+        "instrumental"
+      ]
+    }
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "model": "brata",
+      "prompt": "Say: “It’s for my sister.” To dla ___.",
+      "answer": [
+        "siostr",
+        "y"
+      ],
+      "tiles": [
+        "siostr",
+        "siostra",
+        "y",
+        "ę",
+        "ze"
+      ],
+      "explain": "Dla takes the genitive: siostra → dla siostry.",
+      "hint": "Compare dla brata in Ania’s line."
+    },
+    {
+      "id": "e2",
+      "model": "dawki",
+      "prompt": "Say: “I’m not taking any syrup.” Nie biorę żadnego ___.",
+      "answer": [
+        "syrop",
+        "u"
+      ],
+      "tiles": [
+        "syrop",
+        "u",
+        "a",
+        "em"
+      ],
+      "explain": "After a negated verb the object is genitive: syrop → syropu.",
+      "hint": "With nie, the accusative becomes the genitive, like dawki."
+    },
+    {
+      "id": "e3",
+      "model": "najwyzej",
+      "prompt": "Say: “Tomorrow at the earliest.” ___ jutro.",
+      "answer": [
+        "naj",
+        "wcześni",
+        "ej"
+      ],
+      "tiles": [
+        "naj",
+        "wcześni",
+        "wcześn",
+        "ej",
+        "o"
+      ],
+      "explain": "Wcześnie → wcześniej → najwcześniej: naj + wcześni + ej.",
+      "hint": "Najwyżej is naj + wyż + ej. Build wcześnie the same way."
+    },
+    {
+      "id": "e4",
+      "model": "karta",
+      "prompt": "Say: “I’ll pay in cash.” (gotówka) Płacę ___.",
+      "answer": [
+        "gotówk",
+        "ą"
+      ],
+      "tiles": [
+        "gotówk",
+        "gotówka",
+        "ą",
+        "ę",
+        "i"
+      ],
+      "explain": "The instrumental marks the means of payment: gotówk + ą.",
+      "hint": "Compare kartą in the last line."
+    },
+    {
+      "id": "e5",
+      "model": "dwunastu",
+      "prompt": "Say: “children over ten” (dziesięć). dzieci powyżej ___ lat",
+      "answer": [
+        "dziesięci",
+        "u"
+      ],
+      "tiles": [
+        "dziesięć",
+        "dziesięci",
+        "u",
+        "a",
+        "oma"
+      ],
+      "explain": "Powyżej takes the genitive, so the numeral declines: dziesięć → dziesięciu.",
+      "hint": "Compare powyżej dwunastu lat."
+    }
+  ]
+}

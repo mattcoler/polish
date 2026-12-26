@@ -159,6 +159,22 @@
           "title": "Co panu dolega?",
           "titleEn": "What seems to be the trouble?",
           "focus": "the person affected in the dative and accusative, polite instructions with proszę and niech"
+        },
+        {
+          "id": "health-3-cos-na-bol-glowy",
+          "level": 3,
+          "cefr": "B1",
+          "title": "Poproszę coś na ból głowy",
+          "titleEn": "Something for a headache, please",
+          "focus": "na, dla and bez with their cases, the genitive after a negated verb, superlative adverbs"
+        },
+        {
+          "id": "health-4-niestety-jestem-chory",
+          "level": 4,
+          "cefr": "B1–B2",
+          "title": "Niestety jestem chory",
+          "titleEn": "I’m afraid I’m ill",
+          "focus": "phoning a boss: formal address, the conditional, żeby with a different subject, mieć + infinitive in the past"
         }
       ]
     },
