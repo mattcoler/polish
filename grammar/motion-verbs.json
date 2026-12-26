@@ -1,0 +1,320 @@
+{
+  "id": "motion-verbs",
+  "title": "Verbs of motion",
+  "titlePl": "Czasowniki ruchu",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "English “go” covers every kind of movement. Polish asks two questions first: are you on foot or in a vehicle, and are you heading somewhere on one occasion or moving about in general? The answers give four everyday verbs: *iść*, *chodzić*, *jechać* and *jeździć*."
+    },
+    {
+      "type": "h",
+      "text": "On foot or by vehicle"
+    },
+    {
+      "type": "p",
+      "text": "*Iść* and *chodzić* mean going on foot. *Jechać* and *jeździć* mean going by any vehicle: car, tram, train, bike. So you *jedziesz* to Kraków by train, even if English says “go.” The passer-by offers the choice: walk (*dojdzie pani*) or *Może lepiej pojadę tramwajem?*"
+    },
+    {
+      "type": "p",
+      "text": "Flying is *lecieć / latać*, and *lecimy* is also colloquial for “we’re off,” as in Tomek’s *To my już lecimy* at the end of *Dzień dobry, pani Krystyno*."
+    },
+    {
+      "type": "h",
+      "text": "One direction or in general"
+    },
+    {
+      "type": "p",
+      "text": "Each motion verb comes in a pair. The determinate verb (*iść*, *jechać*) is movement in one direction on one occasion: where you’re going now, or on a particular trip. The indeterminate verb (*chodzić*, *jeździć*) is everything else: habits, repeated trips, moving around without a single direction, and ability."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Idzie pani w złą stronę.",
+          "en": "You’re going the wrong way."
+        },
+        {
+          "pl": "Codziennie chodzę po mieście z mapą w telefonie.",
+          "en": "I walk around the city every day with a map on my phone."
+        },
+        {
+          "pl": "Czyli w sumie dobrze, że jeździsz takim gratem.",
+          "en": "So it’s a good thing you ride such an old wreck."
+        },
+        {
+          "pl": "Już niosę.",
+          "en": "On my way. (literally “I’m carrying it already”)"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Both verbs in each pair are imperfective. Other pairs work the same way:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "one direction",
+        "in general"
+      ],
+      "rows": [
+        [
+          "walk",
+          "*iść*",
+          "*chodzić*"
+        ],
+        [
+          "ride, drive",
+          "*jechać*",
+          "*jeździć*"
+        ],
+        [
+          "fly",
+          "*lecieć*",
+          "*latać*"
+        ],
+        [
+          "run",
+          "*biec*",
+          "*biegać*"
+        ],
+        [
+          "swim, sail",
+          "*płynąć*",
+          "*pływać*"
+        ],
+        [
+          "carry",
+          "*nieść*",
+          "*nosić*"
+        ],
+        [
+          "transport",
+          "*wieźć*",
+          "*wozić*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Marek’s resolution *Od jutra będę biegał trzy razy w tygodniu* uses the indeterminate *biegać*, because jogging is a habit with no single destination."
+    },
+    {
+      "type": "h",
+      "text": "Forms to know"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "iść",
+        "jechać"
+      ],
+      "rows": [
+        [
+          "ja",
+          "*idę*",
+          "*jadę*"
+        ],
+        [
+          "ty",
+          "*idziesz*",
+          "*jedziesz*"
+        ],
+        [
+          "on, ona",
+          "*idzie*",
+          "*jedzie*"
+        ],
+        [
+          "oni",
+          "*idą*",
+          "*jadą*"
+        ],
+        [
+          "past (m. / f.)",
+          "*szedł / szła*",
+          "*jechał / jechała*"
+        ],
+        [
+          "past (virile)",
+          "*szli*",
+          "*jechali*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Iść* has an irregular past built on *szed-* / *sz-*: *szedłem, szłam, szliśmy*. *Jeździć* has *jeżdżę* and *jeżdżą* in the present, with *dż* before the ending: *Jeżdżę do pracy rowerem*."
+    },
+    {
+      "type": "h",
+      "text": "Pójść and pojechać"
+    },
+    {
+      "type": "p",
+      "text": "Adding *po-* to the determinate verb makes a perfective: *pójść*, *pojechać*, *polecieć*. It means setting off, or one complete trip. Its non-past is the usual way to say “I’ll go”:"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "W niedzielę pojadę do rodziców.",
+          "en": "On Sunday I’m going to my parents’."
+        },
+        {
+          "pl": "Wieczorem pójdziemy z kolegami na koncert.",
+          "en": "In the evening I’m going to a concert with friends."
+        },
+        {
+          "pl": "W sobotę pojechałam z siostrą do Zakopanego.",
+          "en": "On Saturday my sister and I went to Zakopane."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The past of *pójść* is *poszedł, poszła, poszli*, as in *poszłabym* and *poszlibyśmy* in *Plany na sobotę*."
+    },
+    {
+      "type": "h",
+      "text": "Prefixes"
+    },
+    {
+      "type": "p",
+      "text": "Other prefixes add a direction. With the determinate stem they make a perfective, and with the indeterminate stem they make its imperfective partner. After a prefix, *iść* becomes *-jść*, and *jeździć* becomes *-jeżdżać*."
+    },
+    {
+      "type": "table",
+      "head": [
+        "prefix",
+        "meaning",
+        "on foot (pf. / impf.)"
+      ],
+      "rows": [
+        [
+          "*przy-*",
+          "arrive",
+          "*przyjść / przychodzić*"
+        ],
+        [
+          "*wy-*",
+          "go out, leave",
+          "*wyjść / wychodzić*"
+        ],
+        [
+          "*w(e)-*",
+          "go in, go up",
+          "*wejść / wchodzić*"
+        ],
+        [
+          "*do-*",
+          "reach",
+          "*dojść / dochodzić*"
+        ],
+        [
+          "*prze-*",
+          "cross, go through",
+          "*przejść / przechodzić*"
+        ],
+        [
+          "*od-*",
+          "go away",
+          "*odejść / odchodzić*"
+        ],
+        [
+          "*z(e)-*",
+          "go down, get off",
+          "*zejść / schodzić*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "By vehicle the pattern is the same: *przyjechać / przyjeżdżać*, *wyjechać / wyjeżdżać*, *wjechać / wjeżdżać*. With *nieść* it gives *przynieść / przynosić*, “bring.”"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Jak dojdę do Rynku?",
+          "en": "How do I get to the Main Square?"
+        },
+        {
+          "pl": "Proszę zawrócić i przejść przez ulicę na światłach.",
+          "en": "Turn back and cross the street at the lights."
+        },
+        {
+          "pl": "Rodzice wyjechali do siostry do Kanady.",
+          "en": "My parents have gone to my sister’s in Canada."
+        },
+        {
+          "pl": "Najpierw weszłyśmy na Gubałówkę.",
+          "en": "First we walked up Gubałówka."
+        },
+        {
+          "pl": "Wczoraj wjechałem w ślepą uliczkę!",
+          "en": "Yesterday I drove into a dead end!"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Where to and where from"
+    },
+    {
+      "type": "p",
+      "text": "Motion verbs take prepositions of direction, which differ from those of location: you *mieszkasz w Krakowie* (locative) but *jedziesz do Krakowa* (genitive)."
+    },
+    {
+      "type": "table",
+      "head": [
+        "preposition",
+        "use",
+        "example"
+      ],
+      "rows": [
+        [
+          "*do* + gen.",
+          "to a town, building, person’s home",
+          "*do Zakopanego, do rodziców*"
+        ],
+        [
+          "*na* + acc.",
+          "to an event, open place, hill",
+          "*na koncert, na Wigilię, na Gubałówkę*"
+        ],
+        [
+          "*z* + gen.",
+          "from a place",
+          "*z Gdańska, z pracy*"
+        ],
+        [
+          "*od* + gen.",
+          "from a person",
+          "*od rodziców*"
+        ],
+        [
+          "*przez* + acc.",
+          "across, through",
+          "*przez ulicę*"
+        ],
+        [
+          "*po* + loc.",
+          "around",
+          "*po mieście*"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Beyond movement"
+    },
+    {
+      "type": "p",
+      "text": "Many of these verbs have extended meanings. *Chodzi o…* is “it’s about…”: *Chodzi o wykład gościnny.* *Przejść na ty* is to switch to first names. *Przynosić szczęście* is to bring luck."
+    }
+  ]
+}

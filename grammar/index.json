@@ -149,9 +149,18 @@
     },
     {
       "id": "motion-verbs",
-      "status": "planned",
+      "status": "ready",
       "title": "Verbs of motion",
-      "titlePl": "Czasowniki ruchu"
+      "titlePl": "Czasowniki ruchu",
+      "summary": "Walking and riding, one direction or in general (iść/chodzić, jechać/jeździć), pójść and pojechać, prefixes like przy-, wy-, do-, prze-, and prepositions of direction.",
+      "match": {
+        "tags": "\\bdeterminate\\b|\\bindeterminate\\b",
+        "patterns": [
+          "determinate",
+          "prefix",
+          "przy"
+        ]
+      }
     },
     {
       "id": "pronouns",
