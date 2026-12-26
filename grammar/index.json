@@ -123,9 +123,16 @@
     },
     {
       "id": "formal-address",
-      "status": "planned",
+      "status": "ready",
       "title": "Formal address: pan, pani, państwo",
-      "titlePl": "Formy grzecznościowe"
+      "titlePl": "Formy grzecznościowe",
+      "summary": "Pan, pani and państwo with third-person verbs, their case forms, polite requests, titles, capitals in letters, and switching to ty.",
+      "match": {
+        "tags": "\\bformal\\b",
+        "patterns": [
+          "formal"
+        ]
+      }
     },
     {
       "id": "numerals",

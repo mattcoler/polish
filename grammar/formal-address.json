@@ -1,0 +1,52 @@
+{
+  "id": "formal-address",
+  "title": "Formal address",
+  "titlePl": "Forma grzecznościowa",
+  "blocks": [
+    { "type": "p", "text": "Polish has no formal pronoun “you.” Polite address uses the nouns *pan* (“sir, Mr”), *pani* (“madam, Mrs, Ms”) and *państwo* (a mixed group, or a couple). Because they’re nouns, the verb is in the third person: *Jak się pani miewa?* is literally “How is the lady keeping?”" },
+    { "type": "p", "text": "Use *pan* and *pani* with any adult you don’t know well: shop assistants, neighbours, colleagues you haven’t agreed to be on first-name terms with, and anyone older or more senior. *Ty* is for family, friends, children, and people who have offered it." },
+
+    { "type": "h", "text": "Pan, pani, państwo with verbs" },
+    { "type": "examples", "items": [
+      { "pl": "Idzie pani w złą stronę.", "en": "You’re going the wrong way." },
+      { "pl": "Pani też tu mieszka?", "en": "Do you live here too?" },
+      { "pl": "Może usiądą państwo z nami?", "en": "Would you like to sit with us?" }
+    ] },
+    { "type": "p", "text": "In the past tense the verb agrees with the person’s gender: *No to mnie pan pocieszył!* (to a man), *Była pani w Krakowie?* (to a woman). *Państwo* takes a plural verb in the virile form: *Państwo już byli w Gdańsku?*" },
+    { "type": "p", "text": "With *ty*, the pronoun is usually dropped because the verb ending shows who’s meant: *Mieszkasz tu?* A third-person verb can refer to anyone, so *pan* or *pani* has to be said, and repeated in each clause. The passer-by’s directions in Kraków show this: *Najpierw dojdzie pani do Wawelu, potem skręci pani w Grodzką i pójdzie pani prosto.*" },
+
+    { "type": "h", "text": "Declension" },
+    { "type": "p", "text": "*Pan*, *pani* and *państwo* decline like nouns, so “you” takes a different form in each case:" },
+    { "type": "table", "head": ["", "pan", "pani", "państwo"], "rows": [
+      ["nom.", "*pan*", "*pani*", "*państwo*"],
+      ["gen.", "*pana*", "*pani*", "*państwa*"],
+      ["dat.", "*panu*", "*pani*", "*państwu*"],
+      ["acc.", "*pana*", "*panią*", "*państwa*"],
+      ["instr.", "*panem*", "*panią*", "*państwem*"],
+      ["loc.", "*panu*", "*pani*", "*państwu*"],
+      ["voc.", "*panie*", "*pani*", "*państwo*"]
+    ] },
+    { "type": "examples", "items": [
+      { "pl": "Bardzo mi miło pana poznać. Ania dużo mi o panu opowiadała.", "en": "Very nice to meet you. Ania has told me a lot about you." },
+      { "pl": "Czy pani profesor ma pana numer?", "en": "Does the professor have your number?" },
+      { "pl": "Chciałabym przedstawić pani mojego kolegę.", "en": "I’d like to introduce my colleague to you." }
+    ] },
+    { "type": "p", "text": "For groups of the same sex there are plurals: *panowie* (men) and *panie* (women), with a plural verb: *Panie pozwolą, że przedstawię…* The set phrase *Proszę państwa!* opens a speech or announcement: “Ladies and gentlemen!”" },
+
+    { "type": "h", "text": "Asking and instructing" },
+    { "type": "p", "text": "The imperative is avoided with *pan* and *pani*. Instead there’s *proszę* + infinitive (*Proszę zawrócić*), *niech* + third person (*Niech pani spróbuje*), or a polite formula or question (*Pozwoli pani, że przedstawię…*, *Czy mógłby pan…?*). The imperative page covers these in detail." },
+
+    { "type": "h", "text": "Titles and names" },
+    { "type": "p", "text": "*Pan* and *pani* combine with a title or a first name, rarely with a surname. *Pani profesor*, *panie doktorze* and *panie dyrektorze* are respectful. *Pani Krystyno* and *panie Tomku* are respectful but warmer, the usual form between neighbours or colleagues of different ages. The name or title takes the vocative; see the vocative page." },
+    { "type": "p", "text": "Speaking about a third person, a title is kept: *Czy mógłbym rozmawiać z panią profesor Malinowską?*" },
+
+    { "type": "h", "text": "In writing" },
+    { "type": "p", "text": "In letters and e-mails, *Pan*, *Pani* and *Państwo* are capitalised when they mean “you,” as a mark of respect: *Szanowna Pani Profesor, … chciałbym serdecznie zaprosić Panią do wygłoszenia wykładu gościnnego.*" },
+
+    { "type": "h", "text": "Switching to ty" },
+    { "type": "p", "text": "Moving to first-name terms is called *przejść na ty*, and it’s usually offered explicitly. Traditionally the older or more senior person offers, or the woman. Krystyna, the older neighbour, makes the offer: *mówcie mi Krystyna. Przejdziemy na ty?* Tomek accepts with *Bardzo chętnie, Krystyno*, and switches at once to the plain vocative. Once that’s agreed, going back to *pan* or *pani* would sound cold." },
+    { "type": "examples", "items": [
+      { "pl": "Ale proszę, mówcie mi Krystyna. Przejdziemy na ty?", "en": "But please, call me Krystyna. Shall we use first names?" }
+    ] }
+  ]
+}
