@@ -1,0 +1,255 @@
+{
+  "id": "numerals",
+  "title": "Numerals",
+  "titlePl": "Liczebniki",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Polish numbers change the case of the noun that follows them, and sometimes the form of the verb. Which pattern you get depends on the number itself and on who or what is being counted. Shopping is where these come up most: *Poproszę dwa kilo ziemniaków i pięć jabłek.*"
+    },
+    {
+      "type": "h",
+      "text": "One"
+    },
+    {
+      "type": "p",
+      "text": "*Jeden* behaves like an adjective and agrees with its noun: *jeden dzień*, *jedna cytryna*, *jedno jabłko*."
+    },
+    {
+      "type": "h",
+      "text": "Two, three, four"
+    },
+    {
+      "type": "p",
+      "text": "After *dwa*, *trzy* and *cztery* the noun is in the nominative plural, and the verb is plural. The same goes for any larger number ending in 2, 3 or 4, except 12, 13 and 14: *dwadzieścia trzy złote*."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Mam dziś dwa rodzaje jabłek.",
+          "en": "I’ve got two kinds of apples today."
+        },
+        {
+          "pl": "I jeszcze dwie cytryny.",
+          "en": "And two lemons as well."
+        },
+        {
+          "pl": "Wytrzymałeś dwa tygodnie.",
+          "en": "You lasted two weeks."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "“Two” has three gender forms: *dwa* (masculine and neuter), *dwie* (feminine) and a form for men, covered below. *Trzy* and *cztery* have one form for everything except men."
+    },
+    {
+      "type": "h",
+      "text": "Five and up"
+    },
+    {
+      "type": "p",
+      "text": "From five on, and for 12, 13 and 14, the noun is in the genitive plural, and the verb is third person singular, neuter in the past. The number is treated as a quantity, like “a lot of”."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Dziesięć sztuk za dwanaście złotych.",
+          "en": "Ten for twelve złoty."
+        },
+        {
+          "pl": "A potem dwanaście potraw, prawda?",
+          "en": "And then twelve dishes, right?"
+        },
+        {
+          "pl": "Pięć osób przyszło na kolację.",
+          "en": "Five people came to dinner."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compounds ending in *jeden* also take the genitive and don’t change *jeden*: *dwadzieścia jeden lat*. *Raz* (“time”) has the genitive plural *razy*, so it looks the same either way: *trzy razy*, *pięć razy*."
+    },
+    {
+      "type": "p",
+      "text": "The currency shows all three patterns: *jeden złoty*, *dwa / trzy / cztery złote*, *pięć złotych*. In prices the *groszy* is usually dropped: *dwadzieścia trzy złote pięćdziesiąt*."
+    },
+    {
+      "type": "h",
+      "text": "Counting men"
+    },
+    {
+      "type": "p",
+      "text": "Groups that include at least one man (virile groups) get special numeral forms. The usual pattern is the genitive form of the numeral, the genitive plural of the noun, and a singular verb, as with five and up:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "men",
+        "other m., n.",
+        "f."
+      ],
+      "rows": [
+        [
+          "2",
+          "*dwóch*",
+          "*dwa*",
+          "*dwie*"
+        ],
+        [
+          "3",
+          "*trzech*",
+          "*trzy*",
+          "*trzy*"
+        ],
+        [
+          "4",
+          "*czterech*",
+          "*cztery*",
+          "*cztery*"
+        ],
+        [
+          "5",
+          "*pięciu*",
+          "*pięć*",
+          "*pięć*"
+        ]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Przychodzi dwoje znajomych z dziećmi i dwóch kolegów z pracy.",
+          "en": "A couple I know are coming with their kids, and two colleagues from work."
+        },
+        {
+          "pl": "Pięciu studentów zdało egzamin.",
+          "en": "Five students passed the exam."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For two to four there’s also an older nominative pattern with a plural verb: *dwaj koledzy przyszli*, *trzej bracia*. It’s correct but less common in speech."
+    },
+    {
+      "type": "h",
+      "text": "Collective numerals"
+    },
+    {
+      "type": "p",
+      "text": "A separate set, *dwoje, troje, czworo, pięcioro*, and so on up to *czternaścioro* and beyond, is used for groups of men and women together, for children, and for young animals. They take the genitive plural and a singular verb:"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Przy stole siadało nas czternaścioro.",
+          "en": "Fourteen of us sat down at the table."
+        },
+        {
+          "pl": "Mają troje dzieci.",
+          "en": "They have three children."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Dwoje znajomych* means the two friends are a man and a woman. *Dwóch znajomych* would be two men, and *dwie znajome* two women."
+    },
+    {
+      "type": "h",
+      "text": "Numbers in other cases"
+    },
+    {
+      "type": "p",
+      "text": "Numbers decline when the phrase is in another case, for instance after a preposition or a negated verb:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "nom.",
+        "gen., loc.",
+        "instr."
+      ],
+      "rows": [
+        [
+          "*dwa*",
+          "*dwóch*",
+          "*dwoma*"
+        ],
+        [
+          "*trzy*",
+          "*trzech*",
+          "*trzema*"
+        ],
+        [
+          "*cztery*",
+          "*czterech*",
+          "*czterema*"
+        ],
+        [
+          "*pięć*",
+          "*pięciu*",
+          "*pięcioma*"
+        ],
+        [
+          "*sześć*",
+          "*sześciu*",
+          "*sześcioma*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The dative of two to four is *dwóm, trzem, czterem*. From five on, it’s the same as the genitive. Larger numbers follow the same pattern: *dwudziestu*, instrumental *dwudziestoma*."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Mieszkam w Krakowie od dwudziestu lat.",
+          "en": "I’ve lived in Kraków for twenty years."
+        },
+        {
+          "pl": "Ja chyba nie zjem nawet sześciu.",
+          "en": "I don’t think I can manage even six."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The feminine of *dwa* has its own instrumental, *dwiema*: *z dwiema siostrami*. In speech *dwoma* is often used instead."
+    },
+    {
+      "type": "h",
+      "text": "Ordinals and telling the time"
+    },
+    {
+      "type": "p",
+      "text": "Ordinals are adjectives: *pierwszy, drugi, trzeci, czwarty, piąty*, and so on. They agree with their noun: *drugie danie*, “the main course” (literally “the second dish”)."
+    },
+    {
+      "type": "p",
+      "text": "Clock times use the feminine ordinal, agreeing with an understood *godzina*: *Jest piąta*, “it’s five o’clock.” “At” a time is *o* + locative: *o piątej*, *o dziewiątej*. Minutes before the hour use *za*: *Za pięć dwunasta!*, “five to twelve!”"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Mama wstawała o piątej, żeby upiec chleb.",
+          "en": "My mother got up at five to bake bread."
+        },
+        {
+          "pl": "Zasnęłyśmy o dziewiątej.",
+          "en": "We fell asleep at nine."
+        }
+      ]
+    }
+  ]
+}

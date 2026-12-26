@@ -136,9 +136,16 @@
     },
     {
       "id": "numerals",
-      "status": "planned",
+      "status": "ready",
       "title": "Numerals",
-      "titlePl": "Liczebniki"
+      "titlePl": "Liczebniki",
+      "summary": "Which case follows a number (dwa tygodnie, pięć jabłek), counting men, collective numerals like dwoje and czternaścioro, numbers in other cases, ordinals and clock times.",
+      "match": {
+        "tags": "numeral",
+        "patterns": [
+          "numbers"
+        ]
+      }
     },
     {
       "id": "motion-verbs",
