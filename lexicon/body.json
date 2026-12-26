@@ -1,0 +1,380 @@
+{
+  "id": "body",
+  "title": "The body",
+  "titlePl": "Ciało",
+  "intro": [
+    {
+      "type": "p",
+      "text": "Each word comes with the forms that tend to cause trouble and a phrase you’re likely to need. Words that appear in the dialogues link to them."
+    },
+    {
+      "type": "h",
+      "text": "Talking about the body"
+    },
+    {
+      "type": "p",
+      "text": "Pain is expressed with *boleć*. The part that hurts is the subject and the person is in the accusative: *Boli mnie głowa*, “I have a headache,” literally “the head hurts me.” With a plural part, the verb is plural: *Bolą mnie plecy.*"
+    },
+    {
+      "type": "p",
+      "text": "Polish leaves out “my” with parts of the body when it’s clear whose they are: *Myję ręce*, “I’m washing my hands,” *Złamał nogę*, “he broke his leg.” When something happens to a part of your body, you’re often in the dative: *Zmarzły mi ręce*, “my hands are frozen,” *Spuchła mi kostka*, “my ankle has swollen.”"
+    },
+    {
+      "type": "p",
+      "text": "Three words for parts that come in pairs keep traces of the old dual number, which is why their plurals look odd: *oko → oczy*, *ucho → uszy*, *ręka → ręce*."
+    }
+  ],
+  "groups": [
+    {
+      "title": "Head and face",
+      "titlePl": "Głowa i twarz",
+      "items": [
+        {
+          "pl": "głowa",
+          "g": "f",
+          "en": "head",
+          "forms": "gen. *głowy* · pl. *głowy*",
+          "phrase": {
+            "pl": "Boli mnie głowa.",
+            "en": "I have a headache."
+          },
+          "note": "*Mieć głowę na karku*, literally “to have a head on the back of your neck,” means to be sensible."
+        },
+        {
+          "pl": "twarz",
+          "g": "f",
+          "en": "face",
+          "forms": "gen. *twarzy* · pl. *twarze*",
+          "phrase": {
+            "pl": "Masz coś na twarzy.",
+            "en": "You’ve got something on your face."
+          },
+          "note": "A feminine noun ending in a consonant: *ta twarz*."
+        },
+        {
+          "pl": "włosy",
+          "g": "m",
+          "en": "hair",
+          "forms": "usually plural · gen. pl. *włosów*",
+          "phrase": {
+            "pl": "Ona ma długie włosy.",
+            "en": "She has long hair."
+          },
+          "note": "Polish treats hair as plural. The singular *włos* is a single hair."
+        },
+        {
+          "pl": "oko",
+          "g": "n",
+          "en": "eye",
+          "forms": "pl. *oczy* (irregular) · gen. pl. *oczu*",
+          "phrase": {
+            "pl": "Mam niebieskie oczy.",
+            "en": "I have blue eyes."
+          },
+          "note": "*Mieć coś na oku*, “to keep an eye on something.”"
+        },
+        {
+          "pl": "ucho",
+          "g": "n",
+          "en": "ear",
+          "forms": "pl. *uszy* (irregular) · gen. pl. *uszu*",
+          "phrase": {
+            "pl": "Boli mnie ucho.",
+            "en": "I have earache."
+          },
+          "note": "The handles of a jug or cup are also *ucha*, with a regular plural."
+        },
+        {
+          "pl": "nos",
+          "g": "m",
+          "en": "nose",
+          "forms": "gen. *nosa* · pl. *nosy*",
+          "phrase": {
+            "pl": "Wydmuchaj nos!",
+            "en": "Blow your nose!"
+          }
+        },
+        {
+          "pl": "usta",
+          "g": "pl",
+          "en": "mouth",
+          "forms": "plural only · gen. *ust*",
+          "phrase": {
+            "pl": "Proszę otworzyć usta.",
+            "en": "Please open your mouth."
+          },
+          "note": "Like *drzwi* and *spodnie*, *usta* exists only in the plural."
+        },
+        {
+          "pl": "warga",
+          "g": "f",
+          "en": "lip",
+          "forms": "gen. *wargi* · pl. *wargi* · gen. pl. *warg*"
+        },
+        {
+          "pl": "ząb",
+          "g": "m",
+          "en": "tooth",
+          "forms": "gen. *zęba* (ą → ę) · pl. *zęby*",
+          "phrase": {
+            "pl": "Myję zęby dwa razy dziennie.",
+            "en": "I brush my teeth twice a day."
+          }
+        },
+        {
+          "pl": "język",
+          "g": "m",
+          "en": "tongue; language",
+          "forms": "gen. *języka* · pl. *języki*",
+          "phrase": {
+            "pl": "Proszę pokazać język.",
+            "en": "Please stick out your tongue."
+          },
+          "note": "The same word means “language”: *język polski*."
+        },
+        {
+          "pl": "policzek",
+          "g": "m",
+          "en": "cheek",
+          "forms": "gen. *policzka* (the e drops)"
+        },
+        {
+          "pl": "broda",
+          "g": "f",
+          "en": "chin; beard",
+          "forms": "gen. *brody* · pl. *brody*"
+        },
+        {
+          "pl": "czoło",
+          "g": "n",
+          "en": "forehead",
+          "forms": "gen. *czoła* · loc. *na czole* (ł → l)"
+        },
+        {
+          "pl": "brew",
+          "g": "f",
+          "en": "eyebrow",
+          "forms": "gen. *brwi* · pl. *brwi* (the e drops)"
+        },
+        {
+          "pl": "szyja",
+          "g": "f",
+          "en": "neck",
+          "forms": "gen. *szyi* · pl. *szyje*",
+          "phrase": {
+            "pl": "Boli mnie szyja.",
+            "en": "My neck hurts."
+          }
+        },
+        {
+          "pl": "gardło",
+          "g": "n",
+          "en": "throat",
+          "forms": "gen. *gardła* · loc. *w gardle* (ł → l)",
+          "phrase": {
+            "pl": "Boli mnie gardło.",
+            "en": "I have a sore throat."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Torso and organs",
+      "titlePl": "Tułów i narządy",
+      "items": [
+        {
+          "pl": "ramię",
+          "g": "n",
+          "en": "shoulder; upper arm",
+          "forms": "gen. *ramienia* · pl. *ramiona* · gen. pl. *ramion*",
+          "note": "Like *imię*, “name”: the stem grows an -n- in the other forms."
+        },
+        {
+          "pl": "plecy",
+          "g": "pl",
+          "en": "back",
+          "forms": "plural only · gen. *pleców*",
+          "phrase": {
+            "pl": "Bolą mnie plecy.",
+            "en": "My back hurts."
+          },
+          "note": "Plural, so the verb is plural: *bolą*."
+        },
+        {
+          "pl": "pierś",
+          "g": "f",
+          "en": "chest; breast",
+          "forms": "gen. *piersi* · pl. *piersi*",
+          "note": "The chest as a whole is also *klatka piersiowa*."
+        },
+        {
+          "pl": "brzuch",
+          "g": "m",
+          "en": "belly, stomach",
+          "forms": "gen. *brzucha* · pl. *brzuchy*",
+          "phrase": {
+            "pl": "Boli mnie brzuch.",
+            "en": "I have a stomach ache."
+          }
+        },
+        {
+          "pl": "żołądek",
+          "g": "m",
+          "en": "stomach (the organ)",
+          "forms": "gen. *żołądka* (the e drops)"
+        },
+        {
+          "pl": "serce",
+          "g": "n",
+          "en": "heart",
+          "forms": "gen. *serca* · pl. *serca* · gen. pl. *serc*",
+          "phrase": {
+            "pl": "Dziękuję z całego serca.",
+            "en": "Thank you with all my heart."
+          },
+          "note": "*Z ręką na sercu*, “hand on heart,” means “honestly.”"
+        },
+        {
+          "pl": "płuco",
+          "g": "n",
+          "en": "lung",
+          "forms": "usually plural: *płuca* · gen. pl. *płuc*"
+        },
+        {
+          "pl": "kręgosłup",
+          "g": "m",
+          "en": "spine",
+          "forms": "gen. *kręgosłupa*",
+          "phrase": {
+            "pl": "Boli mnie kręgosłup.",
+            "en": "My back hurts."
+          },
+          "note": "The everyday complaint about a bad back, alongside *bolą mnie plecy*."
+        },
+        {
+          "pl": "skóra",
+          "g": "f",
+          "en": "skin; leather",
+          "forms": "gen. *skóry* · pl. *skóry*",
+          "note": "Also leather: *kurtka ze skóry*, “a leather jacket.”"
+        }
+      ]
+    },
+    {
+      "title": "Arms and hands",
+      "titlePl": "Ręce i dłonie",
+      "items": [
+        {
+          "pl": "ręka",
+          "g": "f",
+          "en": "hand; arm",
+          "forms": "pl. *ręce* (irregular) · gen. pl. *rąk* · instr. pl. *rękami*",
+          "phrase": {
+            "pl": "Umyj ręce przed jedzeniem!",
+            "en": "Wash your hands before eating!"
+          },
+          "note": "Polish uses one word for hand and arm. The locative singular is *w ręce* or *w ręku*."
+        },
+        {
+          "pl": "łokieć",
+          "g": "m",
+          "en": "elbow",
+          "forms": "gen. *łokcia* (the e drops) · pl. *łokcie*"
+        },
+        {
+          "pl": "nadgarstek",
+          "g": "m",
+          "en": "wrist",
+          "forms": "gen. *nadgarstka* (the e drops)"
+        },
+        {
+          "pl": "dłoń",
+          "g": "f",
+          "en": "palm (of the hand)",
+          "forms": "gen. *dłoni* · pl. *dłonie*",
+          "note": "A feminine noun ending in a consonant, like *twarz*."
+        },
+        {
+          "pl": "palec",
+          "g": "m",
+          "en": "finger; toe",
+          "forms": "gen. *palca* (the e drops) · pl. *palce* · gen. pl. *palców*",
+          "note": "A toe is *palec u nogi*, “a finger on the foot.”"
+        },
+        {
+          "pl": "kciuk",
+          "g": "m",
+          "en": "thumb",
+          "forms": "gen. *kciuka* · pl. *kciuki*",
+          "phrase": {
+            "pl": "Trzymam kciuki!",
+            "en": "Fingers crossed!"
+          },
+          "note": "Poles hold their thumbs for luck, not cross their fingers."
+        },
+        {
+          "pl": "paznokieć",
+          "g": "m",
+          "en": "nail",
+          "forms": "gen. *paznokcia* (the e drops) · pl. *paznokcie*"
+        }
+      ]
+    },
+    {
+      "title": "Legs and feet",
+      "titlePl": "Nogi i stopy",
+      "items": [
+        {
+          "pl": "noga",
+          "g": "f",
+          "en": "leg; foot",
+          "forms": "gen. *nogi* · pl. *nogi* · gen. pl. *nóg* (o → ó)",
+          "phrase": {
+            "pl": "Złamałem nogę na nartach.",
+            "en": "I broke my leg skiing."
+          },
+          "note": "Like *ręka*, *noga* covers both the limb and its end. The foot alone is *stopa*."
+        },
+        {
+          "pl": "udo",
+          "g": "n",
+          "en": "thigh",
+          "forms": "gen. *uda* · pl. *uda* · gen. pl. *ud*"
+        },
+        {
+          "pl": "kolano",
+          "g": "n",
+          "en": "knee",
+          "forms": "gen. *kolana* · pl. *kolana* · gen. pl. *kolan*",
+          "phrase": {
+            "pl": "Boli mnie kolano.",
+            "en": "My knee hurts."
+          }
+        },
+        {
+          "pl": "kostka",
+          "g": "f",
+          "en": "ankle",
+          "forms": "gen. *kostki* · pl. *kostki* · gen. pl. *kostek*",
+          "phrase": {
+            "pl": "Skręciłam kostkę.",
+            "en": "I’ve sprained my ankle."
+          },
+          "note": "Also a cube, as in *kostka cukru*, “a sugar cube.”"
+        },
+        {
+          "pl": "stopa",
+          "g": "f",
+          "en": "foot",
+          "forms": "gen. *stopy* · pl. *stopy* · gen. pl. *stóp* (o → ó)"
+        },
+        {
+          "pl": "pięta",
+          "g": "f",
+          "en": "heel",
+          "forms": "gen. *pięty* · pl. *pięty*"
+        }
+      ]
+    }
+  ]
+}

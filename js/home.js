@@ -1,4 +1,4 @@
-// Home page: two collapsible sections, Dialogues (with a collapsible block per unit) and Grammar.
+// Home page: collapsible sections for Dialogues (with a block per unit), Grammar and Word lists.
 
 (function () {
   // Every section starts closed. The only exception: a link ending in #grammar
@@ -9,6 +9,7 @@
   }
   remember(document.getElementById("dialogues"), "dialogues");
   remember(document.getElementById("grammar"), "grammar");
+  remember(document.getElementById("words"), "words");
 
   function levels(lessons) {
     var lv = lessons.map(function (l) { return l.level; }).sort();
@@ -63,6 +64,21 @@
           }))) : null);
     })
     .catch(function () { gbox.replaceChildren(h("p", { class: "muted" }, "Could not load the grammar pages.")); });
+
+  var wbox = document.getElementById("words-list");
+  getJson("lexicon/index.json")
+    .then(function (x) {
+      document.getElementById("words-meta").textContent = x.lists.length + (x.lists.length === 1 ? " list" : " lists");
+      wbox.replaceChildren(h("ul", { class: "lesson-list" }, x.lists.map(function (l) {
+        return h("li", null,
+          h("a", { class: "lesson-card", href: "lexicon.html?list=" + l.id },
+            h("span", { class: "eyebrow" }, "Word list"),
+            h("h3", null, l.title),
+            h("span", { class: "muted", lang: "pl" }, l.titlePl),
+            l.summary ? h("span", { class: "muted small" }, l.summary) : null));
+      })));
+    })
+    .catch(function () { wbox.replaceChildren(h("p", { class: "muted" }, "Could not load the word lists.")); });
 
   document.getElementById("footer").replaceWith(siteFooter());
 })();
