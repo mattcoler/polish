@@ -96,6 +96,19 @@
       }
     },
     {
+      "id": "imperative",
+      "status": "ready",
+      "title": "The imperative",
+      "titlePl": "Tryb rozkazujący",
+      "summary": "Forming the imperative from the present stem, irregular forms, perfective or imperfective, negative commands, polite requests with proszę and niech, and “let’s”.",
+      "match": {
+        "tags": "\\bimperative\\b",
+        "patterns": [
+          "imperative"
+        ]
+      }
+    },
+    {
       "id": "vocative",
       "status": "planned",
       "title": "The vocative",
@@ -130,12 +143,6 @@
       "status": "planned",
       "title": "Adjectives and comparison",
       "titlePl": "Przymiotniki i stopniowanie"
-    },
-    {
-      "id": "imperative",
-      "status": "planned",
-      "title": "The imperative",
-      "titlePl": "Tryb rozkazujący"
     }
   ]
 }

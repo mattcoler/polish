@@ -1,0 +1,228 @@
+{
+  "id": "imperative",
+  "title": "The imperative",
+  "titlePl": "Tryb rozkazujący",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "The imperative is the form for telling, asking and inviting people to do things: *Przyjdź do nas na Wigilię!* “Come to us for Christmas Eve!” It has three forms: one for *ty*, one for *wy*, and a “let’s” form for *my*. Polite requests to *pan*, *pani* and *państwo* use other constructions, covered below."
+    },
+    {
+      "type": "h",
+      "text": "How it’s formed"
+    },
+    {
+      "type": "p",
+      "text": "Start from the third person plural of the present (or, for a perfective verb, the non-past) and drop the ending *-ą* or *-ę*. What’s left is the *ty* form:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "infinitive",
+        "oni",
+        "ty"
+      ],
+      "rows": [
+        [
+          "*czytać*",
+          "*czytają*",
+          "*czytaj*"
+        ],
+        [
+          "*siadać*",
+          "*siadają*",
+          "*siadaj*"
+        ],
+        [
+          "*pisać*",
+          "*piszą*",
+          "*pisz*"
+        ],
+        [
+          "*powiedzieć*",
+          "*powiedzą*",
+          "*powiedz*"
+        ],
+        [
+          "*zostawić*",
+          "*zostawią*",
+          "*zostaw*"
+        ],
+        [
+          "*robić*",
+          "*robią*",
+          "*rób*"
+        ],
+        [
+          "*przynieść*",
+          "*przyniosą*",
+          "*przynieś*"
+        ],
+        [
+          "*przyjść*",
+          "*przyjdą*",
+          "*przyjdź*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Then add *-cie* for *wy* and *-my* for “let’s”: *siadajcie*, *powiedzcie*, *przyjdźmy*."
+    },
+    {
+      "type": "breakdown",
+      "parts": [
+        [
+          "siadaj",
+          "present stem (siadaj-ą)"
+        ],
+        [
+          "cie",
+          "ending: you (pl.)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The bare stem goes through three regular adjustments. A soft consonant at the end of a word is written with an accent: *przynieś*, *przyjdź*, *idź* (from *idą*). *Przynieś* also shows *o* turning to *e* before it, as in *niosę* vs *niesiesz*. An *o* before a final consonant often becomes *ó*: *rób*, *stój*, *bój się*. And where the stem would end in an unpronounceable cluster, *-ij* or *-yj* is added: *zamknąć → zamknij*, *spać → śpij*."
+    },
+    {
+      "type": "h",
+      "text": "Irregular and unexpected forms"
+    },
+    {
+      "type": "table",
+      "head": [
+        "infinitive",
+        "ty",
+        "wy"
+      ],
+      "rows": [
+        [
+          "*być*",
+          "*bądź*",
+          "*bądźcie*"
+        ],
+        [
+          "*mieć*",
+          "*miej*",
+          "*miejcie*"
+        ],
+        [
+          "*dać, podać*",
+          "*daj, podaj*",
+          "*dajcie, podajcie*"
+        ],
+        [
+          "*wziąć*",
+          "*weź*",
+          "*weźcie*"
+        ],
+        [
+          "*jechać*",
+          "*jedź*",
+          "*jedźcie*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Dać* (*dadzą*), *mieć* (*mają*), *wziąć* (*wezmą*) and *być* don’t follow the rule. *Jechać* follows it, but with *a* turning to *e*: *jadą → jedź*. All its prefixed relatives follow *daj*: *podaj*, *oddaj*, *sprzedaj*."
+    },
+    {
+      "type": "h",
+      "text": "Which aspect?"
+    },
+    {
+      "type": "p",
+      "text": "For a single, specific request, the perfective is the default. The family dinner in *Siadajcie, zupa na stole!* is full of them:"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Tomek, podaj mi sól, proszę.",
+          "en": "Tomek, pass me the salt, please."
+        },
+        {
+          "pl": "Ania, przynieś ziemniaki z kuchni, dobrze?",
+          "en": "Ania, bring the potatoes from the kitchen, will you?"
+        },
+        {
+          "pl": "Tylko zostawcie jej trochę, chłopcy!",
+          "en": "Just leave her some, boys!"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The imperfective is used for invitations and encouragement, for general instructions, and for anything ongoing or repeated. *Siadajcie, siadajcie!* is a warm “sit down, come on,” and *pamiętaj* is “keep in mind.” Using the perfective *usiądźcie* would sound like an instruction."
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Siadajcie, siadajcie! Zupa już na stole.",
+          "en": "Sit down, sit down! The soup’s on the table."
+        },
+        {
+          "pl": "Tylko pamiętaj: zaczynamy, kiedy na niebie pojawi się pierwsza gwiazdka.",
+          "en": "Just remember: we start when the first star appears in the sky."
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Telling someone not to"
+    },
+    {
+      "type": "p",
+      "text": "A negative command is almost always imperfective: *Nie mów nikomu!* “Don’t tell anyone!”, *Nie dzwoń do niego*, *Nie siadaj tutaj*. A negated perfective is a warning about something that might happen by accident: *Nie zapomnij kluczy!* “Don’t forget your keys!”, *Nie spóźnij się!* “Don’t be late!”"
+    },
+    {
+      "type": "h",
+      "text": "Polite requests"
+    },
+    {
+      "type": "p",
+      "text": "With *pan*, *pani* and *państwo* the imperative is avoided. There are three common ways to ask politely."
+    },
+    {
+      "type": "p",
+      "text": "*Proszę* + infinitive is the standard polite instruction, used by officials, shop assistants and strangers giving directions:"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "pl": "Proszę zawrócić i przejść przez ulicę na światłach.",
+          "en": "Turn back and cross the street at the lights."
+        },
+        {
+          "pl": "Proszę go ode mnie pozdrowić.",
+          "en": "Please give him my regards."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Niech* + third person gives instructions about a third party, or to *pan* and *pani* directly: *Niech pani spróbuje*, “Do try it,” *Niech wejdzie*, “Let him come in.”"
+    },
+    {
+      "type": "p",
+      "text": "A question is softer still, with the non-past of a perfective verb or the conditional: *Może usiądą państwo z nami?* “Would you like to sit with us?”, *Tomek, otworzysz butelkę?* “Tomek, will you open the bottle?”, *Mógłbyś…?* “Could you…?”"
+    },
+    {
+      "type": "p",
+      "text": "*Proszę* also softens an ordinary imperative (*podaj mi sól, proszę*), and so does a tag like *dobrze?* at the end."
+    },
+    {
+      "type": "h",
+      "text": "Let’s"
+    },
+    {
+      "type": "p",
+      "text": "The *-my* form is “let’s”: *Chodźmy!* “Let’s go!”, *Zróbmy przerwę*, “Let’s take a break.” In conversation, a question in the first person plural does the same job: *Przejdziemy na ty?* “Shall we use first names?”"
+    }
+  ]
+}
